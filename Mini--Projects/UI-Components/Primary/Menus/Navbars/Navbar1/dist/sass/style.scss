@@ -1,0 +1,149 @@
+@import "abstracts";
+
+
+//* -------- Generic -------- * //
+//* --------  -------- * //
+
+
+
+//* -------- Nav -------- * //
+
+.nav {
+    background-color: $clr-white;
+    box-shadow: $shadow-2;
+    line-height: 1;
+    padding: 2.3rem 0;
+
+
+    &-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 1rem;
+        margin-bottom: 3rem;
+
+        @include media-min(800px) {
+            padding: 0;
+            margin-bottom: 0;
+        }
+    }
+
+
+    &-center {
+
+        @include media-min(800px) {
+            max-width: $max-width;
+            @include center-mar;
+            @include center-flex;
+            justify-content: space-between;
+            padding: 1.5rem;
+        }
+
+    }
+
+
+    &-logo {
+        margin-bottom: 0;
+        font-weight: 700;
+        font-size: 4rem;
+
+        span {
+            color: $clr-primary-500;
+        }
+    }
+
+
+    &-toggle {
+        font-size: 3.5rem;
+        color: $clr-primary-500;
+        cursor: pointer;
+        background-color: transparent;
+        border-color: transparent;
+        transition: $transition;
+
+        &:hover {
+            transform: rotate(90deg);
+        }
+
+
+        @include media-min(800px) {
+            display: none;
+        }
+    }
+
+
+    // links
+    &-links {
+        height: 0;
+        overflow: hidden;
+        transition: $transition;
+
+        @include media-min(800px) {
+            display: flex;
+            justify-content: space-between;
+            flex-basis: 40%;
+            height: unset;
+        }
+
+        &__link {
+            color: $clr-grey-700;
+            font-size: 2rem;
+            text-transform: capitalize;
+            letter-spacing: $letterSpacing;
+            display: block;
+            padding: 2rem 1.3rem;
+            transition: $transition;
+
+            &:hover {
+                background-color: $clr-primary-300;
+                color: $clr-primary-500;
+                padding-left: 2rem;
+            }
+
+            @include media-min(800px) {
+                padding: 0;
+                margin: 0 .5rem;
+
+                &:hover {
+                    padding-left: 0;
+                    background-color: transparent;
+                }
+            }
+        }
+    }
+
+
+    .show-links {
+        height: 25rem;
+    }
+
+
+    // Social
+    &-social {
+        display: none;
+
+        @include media-min(800px) {
+            display: flex;
+            justify-content: space-between;
+            flex-basis: 18%;
+
+            &__item {
+                margin: 0 .5rem;
+            }
+
+            &__link {
+                font-size: 2.3rem;
+                color: $clr-primary-500;
+                transition: $transition;
+
+                &:hover {
+                    color: $clr-primary-300;
+                }
+            }
+        }
+    }
+}
+
+//* --------  -------- * //
+
+@include media-min(800px) {}

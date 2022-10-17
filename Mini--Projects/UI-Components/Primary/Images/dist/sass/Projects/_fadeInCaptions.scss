@@ -1,0 +1,264 @@
+@use '../Abstracts'as*;
+
+//$ --------------- fadeInCaption1 --------------- $//
+
+.fadeInCaption1 {
+
+
+    &__img-wrapper {
+        position: relative;
+
+        &::before {
+            content: '';
+            display: block;
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: linear-gradient(rgba(0, 0, 0, .3), rgba(0, 0, 0, .3));
+            z-index: 2;
+        }
+
+        &::after {
+            content: '';
+            display: block;
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: linear-gradient(rgba(151, 51, 11, 0.829), rgba(156, 120, 2, 0.842));
+            z-index: 4;
+            opacity: 0;
+            transition: all 1s ease;
+        }
+
+        &:hover::after {
+            opacity: 1;
+        }
+    }
+
+    &__img-wrapper:hover &__text {
+        opacity: 1;
+    }
+
+
+    &__text {
+        position: absolute;
+        @include center-pos;
+        color: #fff;
+        z-index: 10;
+        opacity: 0;
+        transition: all 1s ease;
+        font-size: fs(rg);
+    }
+}
+
+//$ --------------- End Of fadeInCaption1 --------------- $//
+
+
+
+//$ --------------- fadeInCaption2 --------------- $//
+
+.fadeInCaption2 {
+
+
+    &__img-wrapper {
+        position: relative;
+    }
+
+    &__img-wrapper:hover &__img {
+        opacity: .7;
+        border-radius: 1rem;
+    }
+
+
+    &__img-wrapper:hover &__text {
+        opacity: 1;
+    }
+
+    &__img {
+        transition: all 1s ease;
+    }
+
+    &__text {
+        position: absolute;
+        @include center-pos;
+        z-index: 10;
+        background-color: rgba(52, 65, 87, 0.753);
+        color: #fff;
+        padding: 4% 8%;
+        opacity: 0;
+        transition: all 1s ease;
+        letter-spacing: 2px;
+        font-size: calc(1.6rem + 10%);
+        text-transform: capitalize;
+    }
+
+}
+
+//$ --------------- End Of fadeInCaption2 --------------- $//
+
+
+
+//$ --------------- fadeInCaption3 --------------- $//
+
+.fadeInCaption3 {
+
+
+    &__img-wrapper {
+        position: relative;
+    }
+
+    &__img-wrapper:hover &__text {
+        opacity: 1;
+    }
+
+
+    &__img-wrapper:hover &__img {
+        transform: scale(1.3) rotate(15deg);
+    }
+
+    &__img {
+        transition: all 1s ease;
+    }
+
+    &__text {
+        @include pseudo;
+        @include center-flex;
+        flex-direction: column;
+        gap: 1.3rem;
+        background: linear-gradient(rgba(52, 65, 87, 0.753), rgba(52, 65, 87, 0.753));
+        opacity: 0;
+        transition: all 1s ease;
+
+
+
+        &--title {
+            text-transform: uppercase;
+            font-size: 2.5rem;
+            color: var(--clr-grey-light-8);
+        }
+
+
+        &--para {
+            color: var(--clr-grey-light-8);
+        }
+    }
+
+}
+
+//$ --------------- End Of fadeInCaption3 --------------- $//
+
+
+
+//$ --------------- fadeInCaption4 --------------- $//
+
+.fadeInCaption4 {
+
+
+    &__img-wrapper {
+        position: relative;
+        background-color: #2a293b;
+
+        &::before {
+            content: '';
+            @include pseudo;
+            background: linear-gradient(#183664, #8781a9);
+            z-index: 2;
+            transform: scale(0) rotate(-180deg);
+            transition: all .5s ease-in-out;
+        }
+
+
+        &:hover::before {
+            transform: scale(1) rotate(0);
+            transition-delay: .4s;
+        }
+    }
+
+
+    &__img-wrapper:hover &__text--title,
+    &__img-wrapper:hover &__text--para,
+    &__img-wrapper:hover &__text--link {
+        opacity: 1;
+        // transition: all .5s ease-in-out;
+    }
+
+
+    &__img-wrapper:hover &__text--title {
+        transition-delay: 1s;
+    }
+
+    &__img-wrapper:hover &__text--para {
+        transition-delay: 1.1s;
+    }
+
+    &__img-wrapper:hover &__text--link {
+        transition-delay: 1.3s;
+    }
+
+
+    &__img-wrapper:hover &__img {
+        transform: scale(0);
+        transition-delay: 0s;
+    }
+
+
+    &__img {
+        transition: all .5s ease-in-out;
+        transition-delay: .5s;
+    }
+
+
+
+    &__text {
+
+        @include pseudo;
+        @include center-flex;
+        flex-direction: column;
+        gap: 1.3rem;
+        z-index: 3;
+
+
+        &--title,
+        &--para,
+        &--link {
+            opacity: 0;
+            transition: all .5s ease-in-out;
+        }
+
+
+        &--title {
+            text-transform: capitalize;
+            font-size: 2.5rem;
+            color: var(--clr-grey-light-6);
+        }
+
+
+        &--para {
+            color: var(--clr-grey-light-5);
+            font-size: 1.8rem;
+            padding: 0 2rem;
+        }
+
+
+        &--link {
+            color: var(--clr-grey-light-7);
+            background-color: #324978db;
+            padding: 1rem 2.2rem;
+            font-size: 1.8rem;
+            transition: background-color .2s ease-in-out, opacity .5s ease-in-out;
+
+
+            &:hover {
+                background-color: darken(#324978db, 10%);
+                transition-delay: 0s !important;
+            }
+        }
+    }
+
+}
+
+//$ --------------- End Of fadeInCaption4 --------------- $//

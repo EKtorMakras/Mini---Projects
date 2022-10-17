@@ -1,0 +1,154 @@
+@use 'abstracts'as *;
+@use 'base'as *;
+
+
+//* -------- Generic -------- * //
+
+
+
+.heading {
+
+    &--main {
+        text-align: center;
+        margin-bottom: 5rem;
+
+        &::after {
+            content: '';
+            display: block;
+            margin-top: 2rem;
+            width: 100%;
+            height: 1px;
+            background-color: var(--clr-grey-generic-1);
+            @include center-mar;
+        }
+    }
+}
+
+
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(35rem, 100%), 1fr));
+    column-gap: 4rem;
+    row-gap: 8rem;
+}
+
+
+.project {
+    padding: 2rem 2.5rem;
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    min-height: 35rem;
+
+
+    &-title {
+        text-transform: capitalize;
+        text-align: center;
+        // margin-bottom: 1rem;
+
+        &::after {
+            content: '';
+            display: block;
+            height: 1px;
+            width: 100%;
+            background-color: hsla(44, 96%, 39%, 0.945);
+            @include center-mar;
+            margin-top: 1.5rem;
+        }
+    }
+
+
+    &-comment {
+        color: var(--clr-grey-light-2);
+        text-align: center;
+        font-style: italic;
+        font-size: 1.8rem;
+    }
+}
+
+
+%btn {
+    border: none;
+    outline: none;
+    padding: 2rem 3rem;
+    background-color: rgb(226, 102, 122);
+    border-radius: 1rem;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    box-shadow: .3rem .6rem 1rem 0 rgba(0, 0, 0, .3);
+    transition: all .3s ease;
+
+    p {
+        letter-spacing: 1.5px;
+    }
+}
+
+.btn-container {
+    height: 100%;
+    background-color: var(--clr-grey-light-3);
+    @include center-flex;
+}
+
+//* --------  -------- * //
+
+
+
+//* ------------------------- Toggle Buttons ------------------------- *//
+
+
+//$ --------------- toggleBtn1 --------------- $//
+
+.toggleBtn1 {
+
+
+    &__btn {
+        position: relative;
+        width: 10rem;
+        height: 5rem;
+        appearance: none;
+        outline: none;
+        background-color: #fff;
+        border-radius: 2.5rem;
+        box-shadow: inset 0 0 .5rem #505050;
+        cursor: pointer;
+        transition: all .5s ease;
+
+
+        &:checked {
+            background-color: #7cfc00;
+        }
+
+        &:not(:checked) {
+            background-color: #d82323;
+        }
+
+        &::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 5rem;
+            height: 5rem;
+            border-radius: 50%;
+            background-color: #c4db6e;
+            transform: scale(1.1);
+            box-shadow: 0 .1rem .3rem .1rem rgba(128, 128, 128, 0.35);
+            transition: all .5s ease;
+        }
+
+        &:checked::before {
+            left: 5rem;
+        }
+    }
+
+}
+
+//$ --------------- End Of toggleBtn1 --------------- $//
+
+
+//$ --------------- Project 1 --------------- $//
+//$ --------------- End Of Project 1 --------------- $//
+
+//* ------------------------- End Of Toggle Buttons ------------------------- *//

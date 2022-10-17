@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+    <!-- Font-awesome -->
+    <script src="https://kit.fontawesome.com/a9c97bd30a.js" crossorigin="anonymous"></script>
+
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Baloo+Tamma+2:wght@400;500;600;700;800&family=Indie+Flower&display=swap"
+        rel="stylesheet" />
+
+
+    <!-- CSS  -->
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Js -->
+    <script src="Js/main.js" defer></script>
+
+
+    <title>Image Carousel</title>
+
+</head>
+
+
+<body>
+
+
+    <section aria-label="Newest Photos" class="slider-section">
+
+        <div class="slider" data-slider>
+
+            <button class="slider__btn slider__btn--prev" data-slider-btn="prev">&#8656</button>
+            <button class="slider__btn slider__btn--next" data-slider-btn="next">&#8658</button>
+
+            <ul class="slider__list" data-slides>
+
+                <li class="slider__item">
+                    <div class="slider__img-wrapper">
+                        <img src="https://source.unsplash.com/random/?Nature&1/" alt="" class="slider__img">
+                    </div>
+                </li>
+
+                <li class="slider__item" data-active>
+                    <div class="slider__img-wrapper">
+                        <img src="https://source.unsplash.com/random/?Nature&2/" alt="" class="slider__img">
+                    </div>
+                </li>
+
+                <li class="slider__item">
+                    <div class="slider__img-wrapper">
+                        <img src="https://source.unsplash.com/random/?Nature&3/" alt="" class="slider__img">
+                    </div>
+                </li>
+
+                <li class="slider__item">
+                    <div class="slider__img-wrapper">
+                        <img src="https://source.unsplash.com/random/?Nature&4/" alt="" class="slider__img">
+                    </div>
+                </li>
+
+                <li class="slider__item">
+                    <div class="slider__img-wrapper">
+                        <img src="https://source.unsplash.com/random/?Nature&5/" alt="" class="slider__img">
+                    </div>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </section>
+
+
+</body>
+
+</html>

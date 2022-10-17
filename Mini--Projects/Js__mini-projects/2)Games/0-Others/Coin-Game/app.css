@@ -1,0 +1,20 @@
+img {
+	width: 100px;
+	height: 200px;
+	position: absolute;
+	top: 10%;
+	left: 10%;
+}
+
+.img-container {
+	position: relative;
+	height: 200px;
+}
+
+.coin {
+	height: 40px;
+	width: 40px;
+	object-fit: cover;
+	position: absolute;
+
+}

@@ -1,0 +1,607 @@
+// * --------------- Variables--------------- * //
+
+//& ----- COLORS ----- //
+
+$clr-black:#000;
+$clr-white:#fff;
+
+$clr-red-light: #f8d7da;
+$clr-red-dark: #842029;
+
+$clr-green-light: #d1e7dd;
+$clr-green-dark: #0f5132;
+
+
+
+//% Shades Of Grey //
+
+/* General ones */
+$clr-grey-50: #f8fafc;
+$clr-grey-100: #f1f5f9;
+$clr-grey-200: #e2e8f0;
+$clr-grey-300: #cbd5e1;
+$clr-grey-400: #94a3b8;
+$clr-grey-500: #64748b;
+$clr-grey-600: #475569;
+$clr-grey-700: #334155;
+$clr-grey-800: #1e293b;
+$clr-grey-900: #0f172a;
+
+
+/* darkest grey - used for headings */
+$clr-grey-dark-1: #102a42;
+$clr-grey-dark-2: #243a52;
+$clr-grey-dark-3: #324d67;
+$clr-grey-dark-4: #48647f;
+$clr-grey-dark-5: #617d98;
+
+
+/* lighter grey - used for paragraphs */
+$clr-grey-light-1: #829ab0;
+$clr-grey-light-2: #9eb2c7;
+$clr-grey-light-3: #bcccdc;
+$clr-grey-light-4: #dae2ec;
+$clr-grey-light-5: #f1f5f8;
+
+//% --- //
+
+
+//%  Primary Color //
+
+$clr-primary-100: #e2e0ff;
+$clr-primary-200: #c1beff;
+$clr-primary-300: #a29dff;
+$clr-primary-400: #837dff;
+$clr-primary-500: #645cff;
+$clr-primary-600: #504acc;
+$clr-primary-700: #3c3799;
+$clr-primary-800: #282566;
+$clr-primary-900: #141233;
+
+//% --- //
+
+
+//%  Secondary Color //
+
+// $clr-secondary:;
+
+// $clr-secondary-light:;
+
+// $clr-secondary-dark:;
+
+//% --- //
+
+
+//& ----- ----- //
+
+
+
+//& ----- FONTS ----- //
+
+// Text
+$fnt-small-1:1.2rem;
+$fnt-small-2:1.4rem;
+$fnt-small-3:1.5rem;
+$fnt-default:1.6rem;
+$fnt-big-1:1.7rem;
+$fnt-big-2:1.8rem;
+$fnt-big-3:1.9rem;
+$fnt-big-4:2rem;
+$fnt-big-5:2.1rem;
+$fnt-big-6:2.2rem;
+
+
+// Headings
+$fnt-head-1:4.5rem;
+$fnt-head-2:3.8rem;
+$fnt-head-3:3rem;
+$fnt-head-4:2.4rem;
+$fnt-head-5:2rem;
+
+
+// Font Families
+$ff-primary: 'Nunito',
+sans-serif;
+$ff-secondary : Arial,
+Helvetica,
+sans-serif;
+$ff-heading :'Roboto',
+sans-serif;
+
+//& ----- ----- //
+
+
+
+//& ----- SHADOWS ----- //
+
+$shadow-1: 0 1px 3px 0 rgba(0, 0, 0, 0.1),
+0 1px 2px 0 rgba(0, 0, 0, 0.06);
+
+$shadow-2: 0 4px 6px -1px rgba(0, 0, 0, 0.1),
+0 2px 4px -1px rgba(0, 0, 0, 0.06);
+
+$shadow-3: 0 10px 15px -3px rgba(0, 0, 0, 0.1),
+0 4px 6px -2px rgba(0, 0, 0, 0.05);
+
+$shadow-4: 0 20px 25px -5px rgba(0, 0, 0, 0.1),
+0 10px 10px -5px rgba(0, 0, 0, 0.04);
+
+//& ----- ----- //
+
+
+
+//& ----- OTHER----- //
+
+$letterSpacing: 1.5px;
+$borderRadius:3px;
+$transition:all .3s ease;
+$backgroundColor: $clr-grey-light-5;
+$textColor: $clr-grey-900;
+$max-width: 1120px;
+$fixed-width: 600px;
+
+//& ----- ----- //
+
+// * --------------- --------------- * //
+
+
+
+
+// * --------------- Mixins --------------- * //
+
+//% --- Center an element --- //
+
+// Center with position //
+@mixin center-pos {
+    position: absolute;
+    text-align: center;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+
+// Center with flexbox //
+@mixin center-flex {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+
+// Center with margins //
+@mixin center-mar {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+//% --- --- //
+
+// Pseudo Element
+@mixin pseudo {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+}
+
+
+//% ---------- Media Queries ---------- //
+
+//@ ----- All Widths ----- //
+
+@mixin media-min ($width) {
+    @media screen and (min-width:$width) {
+        @content;
+    }
+}
+
+@mixin media-max ($width) {
+    @media screen and (max-width:$width) {
+        @content;
+    }
+}
+
+@mixin media-min-max($min-width, $max-width) {
+    @media screen and (min-width:$min-width) and (max-width:$max-width) {
+        @content;
+    }
+}
+
+//@ -----  ----- //
+
+
+//@ ----- Custom Widths ----- //
+
+
+//# -- Breakpoint Choices --//
+
+// -- phone (0-600px)
+// -- tab-port (600-900px)
+// -- tab-land (900-1200px)
+// -- desktop  (1200-1800px)
+// -- desktop-big (1800px +)
+
+//# -- -- //
+
+
+@mixin respond($breakpoint) {
+
+    // 600px
+
+    @if $breakpoint==phone {
+        @media screen and (max-width:37.5em) {
+            @content;
+        }
+    }
+
+
+    // 900px
+
+    @if $breakpoint==tab-port {
+        @media screen and (max-width:56.25em) {
+            @content;
+        }
+    }
+
+
+    // 1200px
+
+    @if $breakpoint==tab-land {
+        @media screen and (max-width:75em) {
+            @content;
+        }
+    }
+
+
+    @if $breakpoint==desktop {
+        @media screen and (min-width:75em) {
+            @content;
+        }
+    }
+
+
+    // 1800px
+
+    @if $breakpoint==desktop-big {
+        @media screen and (min-width:112.5em) {
+            @content;
+        }
+    }
+}
+
+//@ -----  ----- //
+
+
+//% ----------   ---------- //
+
+//# -- Media -- //
+// @include respond (tab-port) {}
+
+
+// * --------------- --------------- * //
+
+
+
+// * --------------- Functions --------------- * //
+
+
+// * --------------- --------------- * //
+
+
+
+
+//* ---------------  Resets - Typography ---------------  * //
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600&family=Montserrat&display=swap');
+
+//^ ---- Resets ---- //
+
+*,
+*::after,
+*::before {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html {
+
+    font-size: 62.5%;
+
+
+    //# ---- Media ---- //
+
+    @include respond (desktop-big) {
+        font-size: 75%; // 1rem = 12px //
+    }
+
+    @include respond (tab-land) {
+        font-size: 56.25%; // 1rem = 9px //
+    }
+
+    @include respond (tab-port) {
+        font-size: 50%; // 1rem = 8px //
+    }
+
+    @include respond (phone) {
+        font-size: 43.75%; // 1rem = 7px //
+    }
+
+    //# ---- ---- //
+}
+
+//^ ---- ---- //
+
+
+
+//^ ---- Generic Styles ---- //
+
+body {
+    overflow-x: hidden;
+    background: $backgroundColor;
+    font-family: $ff-primary;
+    font-weight: 400;
+    line-height: 1.75;
+    color: $textColor;
+}
+
+
+ul,
+ol {
+    list-style-type: none;
+}
+
+
+a {
+    text-decoration: none;
+    transition: $transition;
+}
+
+
+img {
+    max-width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+p {
+    line-height: 1.5;
+    margin-bottom: 1.5rem;
+    max-width: 40em;
+}
+
+
+//% ------- Typography ------- //
+
+body {
+    font-family: $ff-primary;
+    font-size: $fnt-default;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+
+//^ --- Headings --- //
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+    margin: 0;
+    margin-bottom: 1.5rem;
+    font-family: $ff-heading;
+    font-weight: 400;
+    letter-spacing: $letterSpacing;
+    text-transform: capitalize;
+    line-height: 1.25;
+}
+
+
+h1 {
+    font-size: $fnt-head-1;
+}
+
+
+h2 {
+    font-size: $fnt-head-2;
+}
+
+
+h3 {
+    font-size: $fnt-head-3;
+}
+
+h4 {
+    font-size: $fnt-head-4;
+}
+
+h5 {
+    font-size: $fnt-head-5;
+}
+
+//% ------- ------- //
+
+
+//^ --- Other --- //
+
+/* buttons */
+
+.btn {
+
+    display: inline-block;
+    cursor: pointer;
+    text-transform: capitalize;
+    padding: 0.5rem 0.1rem;
+    color: $clr-white;
+    background: $clr-primary-500;
+    border: transparent;
+    border-radius: $borderRadius;
+    letter-spacing: $letterSpacing;
+    box-shadow: $shadow-1;
+    transition: $transition;
+
+
+    &:hover {
+        background: $clr-primary-700;
+        box-shadow: $shadow-3;
+    }
+
+
+    &-hipster {
+        color: $clr-primary-500;
+        background: $clr-primary-200;
+
+        &:hover {
+            color: $clr-primary-200;
+            background: $clr-primary-700;
+        }
+    }
+
+
+    &-block {
+        width: 100%;
+    }
+
+    &-close {
+        font-size: 3rem;
+        background-color: transparent;
+        border-color: transparent;
+        color: $clr-red-dark;
+        transition: $transition;
+        cursor: pointer;
+
+
+        &:hover {
+            transform: rotate(360deg);
+        }
+    }
+}
+
+
+/* alerts */
+.alert {
+    padding: 0.5rem 1rem;
+    margin-bottom: 1rem;
+    border-color: transparent;
+    border-radius: $borderRadius;
+
+
+    &-danger {
+        color: $clr-red-dark;
+        background: $clr-red-light;
+    }
+
+    &-success {
+        color: $clr-green-dark;
+        background: $clr-green-light;
+    }
+}
+
+
+/* form */
+
+.form {
+    width: 90vw;
+    max-width: $fixed-width;
+    background: $clr-white;
+    border-radius: $borderRadius;
+    box-shadow: $shadow-2;
+    padding: 2.5rem 3rem;
+    margin: 3.5rem auto;
+
+
+    &-label {
+        display: block;
+        font-size: $fnt-small-1;
+        margin-bottom: 0.7rem;
+        text-transform: capitalize;
+        letter-spacing: $letterSpacing;
+    }
+
+    &-input,
+    &-textarea {
+        width: 100%;
+        padding: 0.375rem 0.75rem;
+        border-radius: $borderRadius;
+        background: $backgroundColor;
+        border: 1px solid $clr-grey-200;
+    }
+
+
+    &-row {
+        margin-bottom: 1.5rem;
+    }
+
+
+    &-textarea {
+        height: 12rem;
+    }
+
+    ::placeholder {
+        font-family: inherit;
+        color: $clr-grey-400;
+    }
+
+
+    &-alert {
+        color: $clr-red-dark;
+        letter-spacing: $letterSpacing;
+        text-transform: capitalize;
+    }
+}
+
+
+/* Loader */
+
+@keyframes spinner {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.loading {
+    margin: 0 auto;
+    width: 6rem;
+    height: 6rem;
+    border: 5px solid $clr-grey-400;
+    border-radius: 50%;
+    border-top-color: $clr-primary-500;
+    animation: spinner 0.6s linear infinite;
+}
+
+
+/* title */
+
+.title {
+    text-align: center;
+
+    &-underline {
+        background: $clr-primary-500;
+        width: 12rem;
+        height: 0.4rem;
+        margin: 0 auto;
+        margin-top: -1.5rem;
+    }
+}
+
+
+/* Utilities */
+
+small,
+.text-small {
+    font-size: $fnt-small-1;
+}
+
+
+.container {
+    max-width: $max-width;
+    @include center-flex;
+}
+
+//^ --- --- //
+
+//* ---------------   ---------------  * //

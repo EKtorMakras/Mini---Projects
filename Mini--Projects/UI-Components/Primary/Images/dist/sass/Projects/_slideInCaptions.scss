@@ -1,0 +1,483 @@
+@use '../Abstracts'as *;
+
+
+//$ --------------- slideInCaption1 --------------- $//
+
+.slideInCaption1 {
+
+
+    &__img-wrapper {
+
+
+        &::before {
+            content: '';
+            display: block;
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 2;
+            background-image: linear-gradient(to bottom right, rgba(86, 64, 38, 0.87), rgba(21, 33, 18, 0.856));
+            transform: translateY(-100%);
+            transition: all 1s ease;
+        }
+    }
+
+    &__img-wrapper:hover::before {
+        transform: translateY(0) scale(1);
+    }
+
+    &__img-wrapper:hover &__text {
+        @include center-pos;
+        opacity: 1;
+    }
+
+    &__text {
+        position: absolute;
+        top: -4rem;
+        left: 50%;
+        transform: translateX(-50%);
+        z-index: 10;
+        color: rgb(197, 226, 191);
+        opacity: 0;
+        transition: all 1s ease;
+        letter-spacing: 2px;
+        font-size: 2.2rem;
+        text-transform: capitalize;
+    }
+}
+
+//$ --------------- End Of slideInCaption1 --------------- $//
+
+
+
+//$ --------------- slideInCaption2 --------------- $//
+
+.slideInCaption2 {
+
+
+    &__img-wrapper {
+
+
+        &::before {
+            content: '';
+            display: block;
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 2;
+            background-image: linear-gradient(to bottom right, rgba(86, 64, 38, 0.87), rgba(21, 33, 18, 0.856));
+            transform: scale(2) translateY(-75%) translateX(-75%) rotate(-28deg);
+            transition: all 1.3s ease;
+        }
+    }
+
+    &__img-wrapper:hover::before {
+        transform: scale(2) translateY(0) translateX(0) rotate(-28deg);
+    }
+
+    &__img-wrapper:hover &__text {
+        top: 50%;
+        left: 50%;
+        opacity: 1;
+        transform: translateX(-50%) translateY(-50%);
+    }
+
+    &__text {
+
+        position: absolute;
+        top: 0;
+        left: 0;
+        z-index: 10;
+        opacity: 0;
+        text-align: center;
+        color: var(--clr-grey-light-9);
+        transform: translateY(-75%) translateX(-75%);
+        transition: all 1s cubic-bezier(0.2, 1, 0.3, 1);
+        transition-delay: .2s;
+        margin-bottom: 0;
+        font-size: 2.5rem;
+    }
+}
+
+//$ --------------- End Of slideInCaption2 --------------- $//
+
+
+
+//$ --------------- slideInCaption3 --------------- $//
+
+.slideInCaption3 {
+
+
+    &__img-wrapper {
+        position: relative;
+    }
+
+
+
+    &__img-wrapper:hover &__text {
+        transform: translateX(0);
+    }
+
+    &__img-wrapper:hover &__img {
+        transform: translateX(100%);
+    }
+
+
+    &__img {
+        transition: all .8s ease;
+    }
+
+    &__text {
+        @include pseudo;
+        @include center-flex;
+        flex-direction: column;
+        gap: 1.3rem;
+        background: linear-gradient(rgba(12, 22, 39, 1), rgba(12, 22, 39, 1));
+        transform: translateX(-100%);
+        transition: all .8s ease;
+        padding: 0 2rem;
+
+
+
+        &--title {
+            text-transform: uppercase;
+            font-size: 2.3rem;
+            color: var(--clr-grey-light-8);
+        }
+
+
+        &--para {
+            color: var(--clr-grey-light-8);
+        }
+    }
+}
+
+//$ --------------- End Of slideInCaption3 --------------- $//
+
+
+
+//$ --------------- slideInCaption4 --------------- $//
+
+.slideInCaption4 {
+
+
+    &__img-wrapper {
+        position: relative;
+    }
+
+
+
+    &__img-wrapper:hover &__text {
+        transform: translateY(0);
+    }
+
+    &__img-wrapper:hover &__img {
+        transform: translateY(-30%);
+    }
+
+
+    &__img {
+        transition: all .8s ease;
+    }
+
+    &__text {
+        @include pseudo;
+        height: 30%;
+        top: unset;
+        bottom: 0;
+        @include center-flex;
+        flex-direction: column;
+        gap: 1.3rem;
+        background: linear-gradient(rgba(32, 89, 188, 1), rgba(32, 89, 188, 1));
+        transform: translateY(100%);
+        transition: all .8s ease;
+        padding: 0 2rem;
+
+
+
+        &--title {
+            text-transform: uppercase;
+            font-size: 2.3rem;
+            color: var(--clr-grey-light-8);
+        }
+
+
+        &--para {
+            color: var(--clr-grey-light-8);
+        }
+    }
+}
+
+//$ --------------- End Of slideInCaption4 --------------- $//
+
+
+
+//$ --------------- slideInCaption5 --------------- $//
+
+.slideInCaption5 {
+
+
+    &__img-wrapper {
+        position: relative;
+
+
+        &::before {
+            content: '';
+            @include pseudo;
+            background: linear-gradient(rgba(151, 51, 11, 0.829), rgba(156, 120, 2, 0.842));
+            transform: translateY(100%);
+            transition: all .5s ease-in-out;
+            transition-delay: .25s;
+        }
+
+
+        &:hover::before {
+            transform: translateY(0);
+            transition-delay: 0;
+        }
+    }
+
+
+    &__img-wrapper:hover &__text {
+        opacity: 1;
+        transform: translateY(0);
+        transition-delay: .32s;
+    }
+
+
+
+    &__img {
+        transition: all 1s ease;
+    }
+
+    &__text {
+        @include pseudo;
+        @include center-flex;
+        flex-direction: column;
+        gap: 1.3rem;
+        opacity: 0;
+        transform: translateY(-15%);
+        transition: all .3s ease;
+
+
+
+        &--title {
+            text-transform: capitalize;
+            font-size: 2.2rem;
+            color: var(--clr-grey-light-8);
+        }
+
+
+        &--para {
+            color: var(--clr-grey-light-8);
+            font-size: 1.6rem;
+        }
+    }
+
+}
+
+//$ --------------- End Of slideInCaption5 --------------- $//
+
+
+//$ --------------- slideInCaption6 --------------- $//
+
+.slideInCaption6 {
+
+
+    &__img-wrapper {
+        position: relative;
+
+
+        &::before {
+            content: '';
+            @include pseudo;
+            background-color: rgba(89, 87, 140, .8);
+            transform: translate(150%, 150%) rotate(45deg) scale(2, 2);
+            transition: all .5s ease-in-out;
+            z-index: 2;
+        }
+
+
+        &:hover::before {
+            transform: translate(-5%, -5%) rotate(45deg) scale(2, 2);
+            transition-delay: 0;
+        }
+    }
+
+
+    &__img-wrapper:hover &__text--title {
+        transform: translate(0);
+        transition-delay: .2s;
+    }
+
+
+    &__img-wrapper:hover &__text--para {
+        transform: translate(0);
+        transition-delay: .3s;
+
+    }
+
+
+    &__img-wrapper:hover &__text--link {
+        transform: translate(0);
+        transition-delay: .4s;
+    }
+
+
+    &__img {
+        transition: all 1s ease;
+        filter: sepia(10%);
+    }
+
+
+    &__text {
+        @include pseudo;
+        @include center-flex;
+        flex-direction: column;
+        gap: 1.3rem;
+        transition: all .3s ease;
+        z-index: 3;
+
+
+
+        &--title {
+            text-transform: capitalize;
+            font-size: 2.5rem;
+            color: var(--clr-grey-dark-3);
+            transform: translate(200px, -250px);
+            transition: all .2s ease-in-out;
+            width: 60%;
+        }
+
+
+        &--para {
+            color: var(--clr-grey-light-8);
+            font-size: 1.8rem;
+            padding: 1rem 2.5rem;
+            letter-spacing: .5px;
+            transform: translate(-200px, 300px);
+            transition: all .3s ease;
+        }
+
+
+        &--link {
+            background-color: rgba(24, 24, 75, 0.802);
+            padding: 1rem 2.3rem;
+            color: var(--clr-grey-light-8);
+            transform: translateY(400%);
+            transition: all .3s ease-in-out;
+
+            &:hover {
+                background-color: darken(rgba(24, 24, 75, 0.802), 10%);
+            }
+        }
+    }
+
+}
+
+//$ --------------- End Of slideInCaption6 --------------- $//
+
+
+
+//$ --------------- slideInCaption7 --------------- $//
+
+.slideInCaption7 {
+
+
+    &__img-wrapper {
+        position: relative;
+        // overflow: visible !important;
+
+
+        &::before {
+            content: '';
+            @include pseudo;
+            background-color: rgba(89, 87, 140, .8);
+            transform: translate(200%, -150%) rotate(180deg) scale(1.5);
+            transition: all .5s ease-in-out;
+            z-index: 2;
+        }
+
+
+        &:hover::before {
+            transform: translate(0) rotate(0) scale(2, 2);
+            transition-delay: 0;
+        }
+    }
+
+
+    &__img-wrapper:hover &__text--title {
+        transform: translate(0);
+        transition-delay: .5s;
+    }
+
+
+    &__img-wrapper:hover &__text--para {
+        transform: translate(0) rotate(0);
+        transition-delay: .4s;
+
+    }
+
+
+    &__img-wrapper:hover &__text--link {
+        transform: translate(0);
+        transition-delay: .3s;
+    }
+
+
+    &__img {
+        transition: all 1s ease;
+        filter: sepia(10%);
+    }
+
+
+    &__text {
+        @include pseudo;
+        @include center-flex;
+        flex-direction: column;
+        gap: 1.3rem;
+        transition: all .3s ease;
+        z-index: 3;
+
+
+
+        &--title {
+            text-transform: capitalize;
+            font-size: 2.5rem;
+            color: var(--clr-grey-dark-3);
+            transform: translateY(-500%);
+            transition: all .2s ease-in-out;
+            width: 60%;
+        }
+
+
+        &--para {
+            color: var(--clr-grey-light-8);
+            font-size: 1.8rem;
+            padding: 1rem 2.5rem;
+            letter-spacing: .5px;
+            transform: translateX(400%) rotate(90deg);
+            transition: all .3s ease;
+        }
+
+
+        &--link {
+            background-color: rgba(24, 24, 75, 0.802);
+            padding: 1rem 2.3rem;
+            color: var(--clr-grey-light-8);
+            transform: translateY(400%);
+            transition: all .3s ease-in-out;
+
+            &:hover {
+                background-color: darken(rgba(24, 24, 75, 0.802), 10%);
+            }
+        }
+    }
+
+}
+
+//$ --------------- End Of slideInCaption7 --------------- $//

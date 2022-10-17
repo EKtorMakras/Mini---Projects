@@ -1,0 +1,393 @@
+@use '../Abstracts'as *;
+
+
+//$ --------------- borderBtn1 --------------- $//
+
+.borderBtn1 {
+
+
+    &__btn {
+        background-color: #8b955c;
+        padding: 1.5rem 4rem;
+        transition: all .5s ease-in-out;
+
+
+        &::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            height: 2rem;
+            width: 2rem;
+            border-top: 0.2rem solid #503e04d5;
+            border-left: 0.2rem solid #503e04d5;
+            transition: all .5s ease-in-out;
+        }
+
+
+        &::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            right: 0;
+            height: 2rem;
+            width: 2rem;
+            border-bottom: 0.2rem solid #503e04d5;
+            border-right: 0.2rem solid #503e04d5;
+            transition: all .5s ease-in-out;
+        }
+
+
+        &:hover {
+            background-color: #6e7649;
+        }
+
+        &:hover::before,
+        &:hover::after {
+            width: 100%;
+            height: 100%;
+        }
+    }
+}
+
+//$ --------------- End Of borderBtn1 --------------- $//
+
+
+
+//$ --------------- borderBtn2 --------------- $//
+
+.borderBtn2 {
+
+
+    &__btn {
+        background-color: transparent;
+        padding: 1rem 4rem;
+        box-shadow: none;
+        transition-delay: .2s;
+
+
+        &::before {
+            content: '';
+            @include pseudo;
+            height: 1px;
+            left: -100%;
+            background-color: #333;
+        }
+
+
+        &::after {
+            content: '';
+            @include pseudo;
+            height: 1px;
+            bottom: 0;
+            right: -100%;
+            left: unset;
+            top: unset;
+            background-color: #333;
+        }
+
+
+        &:hover::before {
+            left: 0;
+        }
+
+        &:hover::after {
+            right: 0;
+        }
+
+        &:hover {
+            background-color: var(--clr-grey-light-4);
+            box-shadow: shadow(sm-3);
+        }
+    }
+
+
+    &__text {
+        font-size: 2.7rem;
+        letter-spacing: 1.5px;
+        color: #333;
+
+
+        &::before {
+            content: '';
+            @include pseudo;
+            width: 1px;
+            right: 0;
+            left: unset;
+            top: -100%;
+            background-color: #333;
+        }
+
+
+        &::after {
+            content: '';
+            @include pseudo;
+            width: 1px;
+            top: 100%;
+            background-color: #333;
+        }
+    }
+
+
+    &__btn:hover &__text::before {
+        top: 0
+    }
+
+    &__btn:hover &__text::after {
+        top: 0
+    }
+}
+
+//$ --------------- End Of borderBtn2 --------------- $//
+
+
+
+//$ --------------- borderBtn3 --------------- $//
+
+.borderBtn3 {
+
+    $clr-primary: rgb(188, 136, 136);
+    --border-size: 2px;
+
+    &__btn {
+        background-color: $clr-primary;
+        overflow: visible;
+
+        &::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            // z-index: -1;
+            border: var(--border-size) solid $clr-primary;
+            transition: $transition;
+        }
+
+        &:hover::before {
+            top: calc(var(--border-size) * -2);
+            right: calc(var(--border-size) * -2);
+            bottom: calc(var(--border-size) * -2);
+            left: calc(var(--border-size) * -2);
+        }
+    }
+}
+
+//$ --------------- End Of borderBtn3 --------------- $//
+
+
+
+//$ --------------- borderBtn4 --------------- $//
+
+.borderBtn4 {
+
+    $clr-primary: rgb(146, 143, 142);
+    --border-size: 3px;
+
+    &__btn {
+        background-color: $clr-primary;
+
+
+        &::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            height: var(--border-size);
+            background-color: rgb(79, 68, 65);
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform .4s ease-in-out;
+        }
+
+        &:hover::before {
+            transform: scaleX(1);
+        }
+    }
+
+
+    &__text {
+        font-size: 1.6rem;
+    }
+}
+
+//$ --------------- End Of borderBtn3 --------------- $//
+
+
+
+//$ --------------- borderBtn7 --------------- $//
+
+.borderBtn7 {
+
+    .btn-container {
+        background-color: #333;
+    }
+
+    &__btn {
+        background-color: transparent;
+        letter-spacing: 2px;
+        box-shadow: none;
+        // border: 1px solid red;
+        overflow: visible;
+
+
+        &::before {
+            content: '';
+            @include pseudo;
+            height: 135%;
+            top: -16%;
+            border-left: 2px solid #b91b1b;
+            border-right: 2px solid #fdc518;
+            transition: all .8s ease-out;
+        }
+
+
+        &::after {
+            content: '';
+            @include pseudo;
+            width: 114%;
+            left: -7%;
+            border-top: 2px solid #b91b1b;
+            border-bottom: 2px solid #fdc518;
+            transition: all .8s ease-out;
+            transition-delay: .1s;
+        }
+
+
+        &:hover::before {
+            transform: rotateY(180deg);
+        }
+
+        &:hover::after {
+            transform: rotateX(180deg);
+        }
+    }
+
+
+    &__text {
+        color: #fdc518;
+        text-transform: uppercase;
+        font-size: 1.8rem;
+    }
+}
+
+//$ --------------- End Of borderBtn7 --------------- $//
+
+
+
+//$ --------------- borderBtn10 --------------- $//
+
+.borderBtn10 {
+
+
+    &__btn {
+        padding: 1.5rem 5rem;
+        background-image: linear-gradient(135deg, #abdcff 5%, #0396ff 100%);
+
+
+        &__text {
+            font-size: 3rem;
+            letter-spacing: 2px;
+        }
+
+        &__span {
+
+            position: absolute;
+
+            &:nth-of-type(1) {
+                height: .2rem;
+                width: 100%;
+                top: 0;
+                left: 0;
+                background-image: linear-gradient(to left, #43cbff, #9708cc);
+                animation: line1 1s linear infinite;
+
+
+                @keyframes line1 {
+
+                    0% {
+                        transform: translateX(-100%);
+                    }
+
+                    100% {
+                        transform: translateX(100%);
+                    }
+                }
+            }
+
+
+            &:nth-of-type(2) {
+                width: .2rem;
+                height: 100%;
+                top: 0;
+                right: 0;
+                background-image: linear-gradient(to bottom, #43cbff, #9708cc);
+                animation: line2 1s linear infinite;
+                animation-delay: 1.5s;
+
+
+                @keyframes line2 {
+
+                    0% {
+                        transform: translateY(-100%);
+                    }
+
+                    100% {
+                        transform: translateY(100%);
+                    }
+                }
+            }
+
+
+            &:nth-of-type(3) {
+                width: 100%;
+                height: .2rem;
+                bottom: 0;
+                right: 0;
+                background-image: linear-gradient(to right, #43cbff, #9708cc);
+                animation: line3 1s linear infinite;
+
+
+                @keyframes line3 {
+
+                    0% {
+                        transform: translateX(100%);
+                    }
+
+                    100% {
+                        transform: translateX(-100%);
+                    }
+                }
+            }
+
+
+            &:nth-of-type(4) {
+                width: .2rem;
+                height: 100%;
+                bottom: 0;
+                left: 0;
+                background-image: linear-gradient(to top, #43cbff, #9708cc);
+                animation: line4 1s linear infinite;
+                animation-delay: 1.5s;
+
+
+
+                @keyframes line4 {
+
+                    0% {
+                        transform: translateY(100%);
+                    }
+
+                    100% {
+                        transform: translateY(-100%);
+                    }
+                }
+
+            }
+        }
+    }
+}
+
+//$ --------------- End Of borderBtn10 --------------- $//

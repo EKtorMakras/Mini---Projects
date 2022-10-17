@@ -1,0 +1,219 @@
+*,
+*::after,
+*::before {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: calc(60% + 0.8vmin);
+}
+@media screen and (min-width: 112.5em) {
+  html {
+    font-size: calc(70% + 0.8vmin);
+  }
+}
+@media screen and (min-width: 62.5em) {
+  html {
+    font-size: calc(55% + 0.8vmin);
+  }
+}
+@media screen and (max-width: 50em) {
+  html {
+    font-size: calc(50% + 0.8vmin);
+  }
+}
+@media screen and (max-width: 37.5em) {
+  html {
+    font-size: calc(45% + 0.8vmin);
+  }
+}
+
+body {
+  font-family: "Lato", sans-serif;
+  font-size: calc(1.5rem + 0.4vw);
+  font-weight: 400;
+  line-height: 1.5;
+  overflow-x: hidden;
+}
+
+ul {
+  list-style-type: none;
+}
+
+a {
+  text-decoration: none;
+  transition: all 0.3s ease;
+  display: inline-block;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+p {
+  font-size: calc(1.5rem + 0.4vw);
+  line-height: 1.7;
+  color: var(--clr-grey-light-2);
+  margin-bottom: 1.25rem;
+  max-width: 40em;
+}
+
+input {
+  font: inherit;
+  color: inherit;
+  border: none;
+  outline: none;
+}
+
+button,
+input[type=submit] {
+  border: none;
+  outline: none;
+  cursor: pointer;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  letter-spacing: 2.5px;
+  text-transform: capitalize;
+  line-height: 1.25;
+  margin-bottom: 0.75rem;
+  text-align: center;
+  color: var(--clr-grey-dark-3);
+}
+
+h1 {
+  font-size: 5.5rem;
+  font-weight: 100;
+}
+
+h2 {
+  font-size: 4.2rem;
+  font-weight: 300;
+}
+
+h3 {
+  font-size: 3.5rem;
+  font-weight: 300;
+}
+
+h4 {
+  font-size: 2.8rem;
+  font-weight: 300;
+}
+
+:root {
+  --clr-black-1: #000;
+  --clr-black-2: #1c2b2d;
+  --clr-white-1: #fff;
+  --clr-red-dark: #842029;
+  --clr-red-light: #f8d7da;
+  --clr-green-dark: #0f5132;
+  --clr-green-light: #d1e7dd;
+  --clr-blue: #31326f;
+  --clr-blue-light: #005490;
+  --clr-primary: #1168a6;
+  --clr-primary-light: #398ac5;
+  --clr-primary-light-2: #8fcaf4;
+  --clr-primary-dark: #053f68;
+  --clr-secondary: #db6400;
+  --clr-grey-light: #eee;
+  --clr-grey-dark: #222831;
+  --clr-grey-generic-1: #777;
+  --clr-grey-generic-2: #999;
+  --clr-grey-generic-3: #333;
+  --clr-grey-dark-1: #0f172a;
+  --clr-grey-dark-2: #1e293b;
+  --clr-grey-dark-3: #102a42;
+  --clr-grey-dark-4: #243a52;
+  --clr-grey-dark-5: #334155;
+  --clr-grey-dark-6: #324d67;
+  --clr-grey-dark-7: #475569;
+  --clr-grey-light-1: #64748b;
+  --clr-grey-light-2: #617d98;
+  --clr-grey-light-3: #829ab0;
+  --clr-grey-light-4: #94aeb8;
+  --clr-grey-light-5: #bcccdc;
+  --clr-grey-light-6: #dae2ec;
+  --clr-grey-light-7: #e2e8f0;
+  --clr-grey-light-8: #eaf1f8;
+  --clr-grey-light-9: #f1f5f8;
+}
+
+.container {
+  max-width: 59.375em;
+  margin-inline: auto;
+  padding: 0 2rem;
+}
+
+.nav {
+  position: sticky;
+  top: 0;
+  left: 0;
+  background-color: #fff;
+  height: 15vh;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.3rem 3rem;
+  width: 100%;
+  transition: all 0.4s ease-in-out;
+}
+.nav__logo {
+  font-family: cursive;
+  color: var(--clr-primary);
+  font-size: 3rem;
+  line-height: 1;
+  letter-spacing: 2px;
+}
+.nav__list {
+  display: flex;
+  gap: 2rem;
+}
+.nav__link {
+  color: var(--clr-primary);
+}
+.nav__link:hover {
+  color: var(--clr-primary-dark);
+}
+.nav.active {
+  background-color: #151f2e;
+}
+.nav.active .nav__link {
+  color: var(--clr-grey-light-5);
+}
+.nav.active .nav__logo {
+  color: var(--clr-grey-light-9);
+}
+
+.hero {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("https://images.unsplash.com/photo-1542831371-29b0f74f9713?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=870&q=80");
+  min-height: 85vh;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.main-heading {
+  color: rgb(201, 201, 201);
+  font-size: 4rem;
+}
+
+.main {
+  padding: 2rem;
+}
+.main__para {
+  padding: 1.2rem 2rem;
+  font-size: 1.6rem;
+  color: var(--clr-grey-generic-3);
+  margin-bottom: 0;
+}/*# sourceMappingURL=style.css.map */

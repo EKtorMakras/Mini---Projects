@@ -1,0 +1,263 @@
+//* -------- Generic -------- * //
+
+body {
+    padding: 3rem;
+}
+
+.container {
+    padding: 2rem 6rem;
+    border: 2px solid $clr-grey-3;
+    background-color: $clr-grey-8;
+}
+
+
+.heading {
+
+    &--main {
+        text-align: center;
+        margin-bottom: 5rem;
+
+        &::after {
+            content: '';
+            display: block;
+            margin-top: 2rem;
+            width: 100%;
+            height: 1px;
+            background-color: $clr-grey-dark-1;
+            @include center-mar;
+        }
+    }
+}
+
+
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(25rem, 1fr));
+    column-gap: 4rem;
+    row-gap: 8rem;
+}
+
+
+.project {
+    padding: 1.5rem 2rem;
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    min-height: 35rem;
+
+    &-title {
+        text-transform: capitalize;
+        text-align: center;
+        font-size: 2.4rem;
+        word-break: break-all;
+        letter-spacing: 1px;
+        // margin-bottom: 1rem;
+
+        &::after {
+            content: '';
+            display: block;
+            height: 1px;
+            width: 100%;
+            background-color: rgba(194, 143, 4, 0.945);
+            @include center-mar;
+            margin-top: 1.5rem;
+        }
+    }
+
+    &-comment {
+        color: $clr-grey-5;
+        text-align: center;
+        font-style: italic;
+        font-size: 1.3rem;
+    }
+}
+
+
+.icon-center {
+    background-color: $clr-grey-9;
+    padding: 2rem 1.5rem;
+    height: 100%;
+    display: grid;
+    place-items: center;
+}
+
+//* --------  -------- * //
+
+
+
+
+//* ------------------------- Flipping Cards ------------------------- *//
+
+
+//$ --------------- Project 1 --------------- $//
+
+
+
+
+
+//$ --------------- End Of Project 1 --------------- $//
+
+
+
+//$ --------------- Project 1 --------------- $//
+//$ --------------- End Of Project 1 --------------- $//
+
+
+
+//$ --------------- Project 1 --------------- $//
+//$ --------------- End Of Project 1 --------------- $//
+
+
+
+//$ --------------- Project 1 --------------- $//
+//$ --------------- End Of Project 1 --------------- $//
+
+
+//* ------------------------- End Of Flipping Cards ------------------------- *//
+
+
+
+//* ------------------------- Glowing Icons ------------------------- *//
+
+
+//$ --------------- glowingIcon1 --------------- $//
+
+.glowingIcon1 {
+
+
+    .icon-center {
+        background-color: #1b1b1b;
+    }
+
+
+    &__item-wrapper {
+        position: relative;
+    }
+
+
+    &__label {
+        position: relative;
+        cursor: pointer;
+    }
+
+
+    &__checkbox {
+        position: absolute;
+        opacity: 0;
+        cursor: pointer;
+    }
+
+
+    &__icon {
+        font-size: 4rem;
+        padding: 2.5rem;
+        background-color: $clr-grey-dark-2;
+        border: 0.3rem solid transparent;
+        border-radius: 1rem;
+        transition: all .5s ease-in-out;
+
+        i {
+            color: #0044b1;
+            transition: all .5s ease-in-out;
+        }
+    }
+
+
+    &__checkbox:checked~&__icon {
+        background-color: #333;
+        border: .3rem solid $clr-grey-10;
+        transform: scale(1.1);
+        box-shadow: 0 0 1rem #44f32180, 0 0 2rem #44f32180, 0 0 3rem #44f32180, inset 0 0 1rem #44f32180;
+    }
+
+    &__checkbox:checked~&__icon i {
+        color: $clr-grey-10;
+        text-shadow: 0 0 1rem #44f32180, 0 0 2rem #44f32180;
+    }
+}
+
+//$ --------------- End Of glowingIcon1 --------------- $//
+
+
+
+//$ --------------- Project 1 --------------- $//
+//$ --------------- End Of Project 1 --------------- $//
+
+//* ------------------------- End Of Glowing Icons ------------------------- *//
+
+
+
+//* ------------------------- End Of Neomorphic Icons ------------------------- *//
+
+
+//$ --------------- neomorphicIcon1 --------------- $//
+
+.neomorphicIcon1 {
+
+    min-width: 36rem;
+
+    .icon-center {
+        padding: 4rem 1.5rem;
+        background-color: rgba(0, 0, 0, .1);
+    }
+
+
+    &__item-wrapper {
+        position: relative;
+        background-color: #ebf5fc;
+        box-shadow: -.2rem -.2rem .5rem #ffffff, .3rem .3rem .5rem rgba(0, 0, 0, .1);
+        height: 100%;
+        min-height: 20rem;
+        width: 85%;
+        padding: 2rem;
+        display: grid;
+        place-items: center;
+    }
+
+
+    &__label {
+        position: relative;
+        cursor: pointer;
+    }
+
+
+    &__checkbox {
+        position: absolute;
+        opacity: 0;
+        cursor: pointer;
+    }
+
+
+    &__icon {
+        font-size: 4rem;
+        padding: 2.5rem;
+        background-color: #ebf5fc;
+        box-shadow: -.2rem -.2rem .5rem #ffffff, .3rem .3rem .5rem rgba(0, 0, 0, .2);
+        border: 0.3rem solid transparent;
+        border-radius: 1rem;
+        transition: all .3s ease-in-out;
+
+        i {
+            color: #4c77bd;
+            transition: all .2s ease-in-out;
+        }
+    }
+
+
+    &__checkbox:checked~&__icon {
+        box-shadow: inset -.2rem -.2rem .5rem #ffffff, inset .3rem .3rem .5rem rgba(0, 0, 0, .2);
+    }
+
+    &__checkbox:checked~&__icon i {
+        transform: scale(.9);
+    }
+}
+
+//$ --------------- End Of neomorphicIcon1 --------------- $//
+
+
+//$ --------------- Project 1 --------------- $//
+//$ --------------- End Of Project 1 --------------- $//
+
+//* ------------------------- End Of Neomorphic Icons ------------------------- *//
