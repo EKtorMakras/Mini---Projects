@@ -1,0 +1,140 @@
+@use "abstracts"as *;
+
+
+body {
+    background-color: #ebebeb;
+}
+
+
+p {
+
+    color: var(--clr-grey-dark-7);
+}
+
+
+.section-center {
+    width: 90vw;
+    margin: 6rem auto 0;
+    max-width: 70rem;
+    display: flex;
+    flex-direction: column;
+    gap: 4rem;
+}
+
+.question {
+    background: #fff;
+    padding: 1rem 3rem;
+    border-radius: .5rem;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, .2);
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+
+
+
+
+    &__header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: .5rem 0;
+
+    }
+
+    &__title {
+        color: yellowgreen;
+        font-weight: bolder;
+        text-transform: capitalize;
+    }
+
+
+    &__btn {
+        background-color: transparent;
+        cursor: pointer;
+
+        &.show {
+
+            .question__icon--minus {
+                display: inline;
+            }
+
+            .question__icon--plus {
+                display: none;
+            }
+        }
+    }
+
+    &__icon {
+        font-size: 1.7rem;
+        color: yellowgreen;
+        transition: $transition;
+
+
+        &--minus {
+            display: none;
+        }
+
+        &:hover {
+            color: darken(yellowgreen, 10%);
+        }
+    }
+
+
+    &__text {
+        display: none;
+        padding-bottom: 1rem;
+        border-top: 1px solid rgba(128, 128, 128, 0.794);
+        padding-top: 2rem;
+
+        &.show {
+            display: block;
+        }
+
+        &-para {
+            font-size: 1.2rem;
+        }
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// -------------------------------------------- Comments --------------------------------------------------- //
+
+
+//* ***************************************   Comment  *************************************** //
+//* ***************************************  End Of Comment  *************************************** //
+
+
+//& ********************************  Comment  ******************************** //
+//& ********************************  End Of Comment  ******************************** //
+
+
+//$ *******************  Comment  ******************* $//
+//$ *******************  End Of Comment  ******************* $//
+
+
+//% ***************  Comment  *************** //
+//% ***************  End Of Comment  *************** //
+
+
+//@ ************  Comment  ************ //
+//@ ************  End Of Comment  ************ //
+
+
+//# ********  Comment  ******** //
+//# ********  End Of Comment  ******** //
+
+
+//^ *****  Comment  ***** //
+//^ *****  End Of Comment  ***** //

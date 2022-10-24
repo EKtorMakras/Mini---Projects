@@ -26,10 +26,15 @@ updateImg();
 function updateImg()
 {
     if (currentImg > imgsEl.length) {
+        imgContainer.style.transition = 'none';
         currentImg = 1;
     } else if (currentImg < 1) {
+        imgContainer.style.transition = 'none';
         currentImg = imgsEl.length
+    } else {
+    imgContainer.style.transition = 'transform .5s ease-in-out';
     }
+    
     imgContainer.style.transform = `translateX(-${(currentImg - 1) * 600}px)`
     
     timeout = setTimeout(() =>
