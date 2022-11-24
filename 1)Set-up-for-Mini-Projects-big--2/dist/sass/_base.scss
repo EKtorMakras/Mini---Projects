@@ -93,6 +93,7 @@ input[type="submit"] {
     border: none;
     outline: none;
     cursor: pointer;
+    transition: $transition;
 }
 
 
@@ -105,7 +106,6 @@ h4 {
     letter-spacing: $spacing;
     text-transform: capitalize;
     line-height: 1.25;
-    margin-bottom: 0.75rem;
     text-align: center;
     color: var(--clr-grey-dark-3);
 }
@@ -155,6 +155,8 @@ h4 {
 
 // container
 .container {
+    @include flex;
+    height: 100vh;
     max-width: $max-width;
     margin-inline: auto;
     padding: 0 2rem;

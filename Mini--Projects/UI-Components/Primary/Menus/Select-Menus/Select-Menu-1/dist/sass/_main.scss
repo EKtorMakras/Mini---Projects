@@ -1,0 +1,158 @@
+@use "abstracts"as *;
+
+
+.items-container {
+    width: 25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    color: #555;
+}
+
+.menu {
+    padding: .5rem 1.2rem;
+    background-color: var(--clr-grey-light-6);
+    border-radius: 12px;
+    cursor: pointer;
+    transition: $transition;
+
+
+    & .social__group {
+        padding-block: 0;
+
+        &:hover {
+            background-color: transparent !important;
+            padding-left: .7rem !important;
+        }
+    }
+
+
+    &:hover {
+        background-color: rgb(213, 213, 213);
+    }
+
+    &.rotate {
+
+        i[class*='angle'] {
+            rotate: 180deg;
+        }
+    }
+
+
+    &__icon {
+        @include flex;
+    }
+
+    &__para {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-size: 1.4rem;
+        color: inherit;
+    }
+}
+
+
+.social {
+    padding: 1rem 1.2rem;
+    background-color: var(--clr-grey-light-6);
+    border-radius: 12px;
+
+
+    &.hide {
+        visibility: hidden;
+    }
+
+    &__list {
+        display: flex;
+        flex-direction: column;
+    }
+
+    &__group {
+        display: flex;
+        align-items: center;
+        gap: 1.5rem;
+        padding: .5rem .7rem;
+        transition: padding .2s ease-in-out, background-color .3s ease-in-out;
+        cursor: pointer;
+        border-radius: 10px;
+
+        &:hover {
+            background-color: rgb(199, 199, 199);
+            padding-left: 1rem;
+        }
+    }
+
+    &__item {}
+
+
+    &__text {
+        font-size: 1.3rem;
+        color: inherit;
+    }
+
+
+}
+
+
+i {
+    flex-basis: 2rem;
+    @include flex;
+    font-size: 1.2rem;
+
+    &[class*='facebook'] {
+        color: #3b5998;
+    }
+
+    &[class*='twitter'] {
+        color: #1DA1F2;
+    }
+
+    &[class*='youtube'] {
+        color: #FF0000;
+    }
+
+    &[class*='linkedin'] {
+        color: #0072b1;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+// -------------------------------------------- Comments --------------------------------------------------- //
+
+
+//* ***************************************   Comment  *************************************** //
+//* ***************************************  End Of Comment  *************************************** //
+
+
+//& ********************************  Comment  ******************************** //
+//& ********************************  End Of Comment  ******************************** //
+
+
+//$ *******************  Comment  ******************* $//
+//$ *******************  End Of Comment  ******************* $//
+
+
+//% ***************  Comment  *************** //
+//% ***************  End Of Comment  *************** //
+
+
+//@ ************  Comment  ************ //
+//@ ************  End Of Comment  ************ //
+
+
+//# ********  Comment  ******** //
+//# ********  End Of Comment  ******** //
+
+
+//^ *****  Comment  ***** //
+//^ *****  End Of Comment  ***** //

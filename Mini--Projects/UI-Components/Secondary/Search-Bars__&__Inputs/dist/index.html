@@ -23,7 +23,12 @@
 
     <link rel="stylesheet" href="css/style.css">
 
-    <title>Search Bars & Inputs</title>
+
+    <!-- Js -->
+    <script src="Js/main.js" defer></script>
+
+
+    <title>Search Bars & Input Fields</title>
 
 </head>
 
@@ -34,30 +39,39 @@
     <div class="container">
 
         <h1 class="heading--main">
-            Search Bars & Inputs
+            Search Bars & Input Fields
         </h1>
 
         <div class="projects-container">
 
+            <div class="separator">Expanding Search Bars</div>
 
-            <!--* -------------- Flipping Cards -------------- *-->
+            <!--* -------------- Expanding Search Bars -------------- *-->
 
-            <!--& ----- Start Of Project-1 ----- -->
+            <!--& ----- Start Of expandingSearchBar1 ----- -->
 
-            <div class="project project1">
+            <div class="project expandingSearchBar1">
 
                 <h2 class="project-title">
-                    Flipping card
+                    expandingSearchBar1
                 </h2>
 
-                <p class="project-comment">
-                    &raquo; Lorem ipsum dolor sit amet.
-                </p>
+                <div class="expandingSearchBar1__container">
+                    <div class="expandingSearchBar1__items-wrapper active">
 
-                Lorem ipsum dolor sit, amet consectetur adipisicing elit. Porro impedit libero, omnis pariatur ducimus
-                enim
-                tempore cumque excepturi harum dignissimos? Tempora, repellat id animi cum laborum at eaque optio
-                eligendi?
+                        <img src="img/magnifier.svg" alt=""
+                            class="expandingSearchBar1__icon expandingSearchBar1__icon--magnifier">
+
+                        <input type="text" class="expandingSearchBar1__input" placeholder="Search...">
+
+                        <img src="img/Mic.svg" alt="" class="expandingSearchBar1__icon expandingSearchBar1__icon--mic">
+
+                    </div>
+                </div>
+
+
+
+
             </div>
 
             <!--& ----- End Of Project-1 ----- -->
@@ -68,7 +82,7 @@
 
             <!--& ----- End Of Project-1 ----- -->
 
-            <!--* -------------- End Of Flipping Cards -------------- *-->
+            <!--* -------------- End Of Expanding Search Bars -------------- *-->
 
 
 
@@ -91,9 +105,6 @@
         </div>
 
     </div>
-
-
-    <script src="Js/main.js"></script>
 
 </body>
 

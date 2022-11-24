@@ -1,0 +1,248 @@
+*,
+*::after,
+*::before {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: calc(60% + 0.8vmin);
+}
+@media screen and (min-width: 112.5em) {
+  html {
+    font-size: calc(70% + 0.8vmin);
+  }
+}
+@media screen and (min-width: 62.5em) {
+  html {
+    font-size: calc(55% + 0.8vmin);
+  }
+}
+@media screen and (max-width: 50em) {
+  html {
+    font-size: calc(50% + 0.8vmin);
+  }
+}
+@media screen and (max-width: 37.5em) {
+  html {
+    font-size: calc(45% + 0.8vmin);
+  }
+}
+
+body {
+  font-family: "Lato", sans-serif;
+  font-size: calc(1.5rem + 0.4vw);
+  font-weight: 400;
+  line-height: 1.5;
+  overflow-x: hidden;
+  background-image: linear-gradient(135deg, rgba(159, 27, 159, 0.855) 20%, rgba(223, 149, 11, 0.935) 80%);
+}
+
+ul {
+  list-style-type: none;
+}
+
+a {
+  text-decoration: none;
+  transition: all 0.3s ease;
+  display: inline-block;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+p {
+  font-size: calc(1.5rem + 0.4vw);
+  line-height: 1.7;
+  color: var(--clr-grey-light-2);
+  max-width: 40em;
+}
+
+input {
+  font: inherit;
+  color: inherit;
+  border: none;
+  outline: none;
+}
+
+button,
+input[type=submit] {
+  border: none;
+  outline: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  letter-spacing: 2.5px;
+  text-transform: capitalize;
+  line-height: 1.25;
+  text-align: center;
+  color: var(--clr-grey-dark-3);
+}
+
+h1 {
+  font-size: 5.5rem;
+  font-weight: 100;
+}
+
+h2 {
+  font-size: 4.2rem;
+  font-weight: 300;
+}
+
+h3 {
+  font-size: 3.5rem;
+  font-weight: 300;
+}
+
+h4 {
+  font-size: 2.8rem;
+  font-weight: 300;
+}
+
+:root {
+  --clr-black-1: #000;
+  --clr-black-2: #1c2b2d;
+  --clr-white-1: #fff;
+  --clr-red-dark: #842029;
+  --clr-red-light: #f8d7da;
+  --clr-green-dark: #0f5132;
+  --clr-green-light: #d1e7dd;
+  --clr-blue: #31326f;
+  --clr-blue-light: #005490;
+  --clr-primary: #9d0190;
+  --clr-secondary: #db6400;
+  --clr-grey-light: #eee;
+  --clr-grey-dark: #222831;
+  --clr-grey-generic-1: #777;
+  --clr-grey-generic-2: #999;
+  --clr-grey-generic-3: #333;
+  --clr-grey-dark-1: #0f172a;
+  --clr-grey-dark-2: #1e293b;
+  --clr-grey-dark-3: #102a42;
+  --clr-grey-dark-4: #243a52;
+  --clr-grey-dark-5: #334155;
+  --clr-grey-dark-6: #324d67;
+  --clr-grey-dark-7: #475569;
+  --clr-grey-light-1: #64748b;
+  --clr-grey-light-2: #617d98;
+  --clr-grey-light-3: #829ab0;
+  --clr-grey-light-4: #94aeb8;
+  --clr-grey-light-5: #bcccdc;
+  --clr-grey-light-6: #dae2ec;
+  --clr-grey-light-7: #e2e8f0;
+  --clr-grey-light-8: #eaf1f8;
+  --clr-grey-light-9: #f1f5f8;
+}
+
+.container {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  max-width: 59.375em;
+  margin-inline: auto;
+  padding: 0 2rem;
+}
+
+.items-container {
+  width: 25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  color: #555;
+}
+
+.menu {
+  padding: 0.5rem 1.2rem;
+  background-color: var(--clr-grey-light-6);
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.menu .social__group {
+  padding-block: 0;
+}
+.menu .social__group:hover {
+  background-color: transparent !important;
+  padding-left: 0.7rem !important;
+}
+.menu:hover {
+  background-color: rgb(213, 213, 213);
+}
+.menu.rotate i[class*=angle] {
+  rotate: 180deg;
+}
+.menu__icon {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+.menu__para {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.4rem;
+  color: inherit;
+}
+
+.social {
+  padding: 1rem 1.2rem;
+  background-color: var(--clr-grey-light-6);
+  border-radius: 12px;
+}
+.social.hide {
+  visibility: hidden;
+}
+.social__list {
+  display: flex;
+  flex-direction: column;
+}
+.social__group {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 0.5rem 0.7rem;
+  transition: padding 0.2s ease-in-out, background-color 0.3s ease-in-out;
+  cursor: pointer;
+  border-radius: 10px;
+}
+.social__group:hover {
+  background-color: rgb(199, 199, 199);
+  padding-left: 1rem;
+}
+.social__text {
+  font-size: 1.3rem;
+  color: inherit;
+}
+
+i {
+  flex-basis: 2rem;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.2rem;
+}
+i[class*=facebook] {
+  color: #3b5998;
+}
+i[class*=twitter] {
+  color: #1DA1F2;
+}
+i[class*=youtube] {
+  color: #FF0000;
+}
+i[class*=linkedin] {
+  color: #0072b1;
+}/*# sourceMappingURL=style.css.map */
