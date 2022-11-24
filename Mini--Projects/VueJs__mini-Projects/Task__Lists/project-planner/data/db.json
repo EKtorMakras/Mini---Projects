@@ -1,0 +1,28 @@
+{
+  "projects": [
+    {
+      "id": 1,
+      "title": "Create new homepage banner23",
+      "details": "Lorem ipsum",
+      "complete": false
+    },
+    {
+      "id": 2,
+      "title": "Make marketing email",
+      "details": "Lorem ipsum",
+      "complete": true
+    },
+    {
+      "title": "title3",
+      "details": "bla bla",
+      "complete": true,
+      "id": 3
+    },
+    {
+      "title": "title345",
+      "details": "hahah",
+      "complete": false,
+      "id": 4
+    }
+  ]
+}
