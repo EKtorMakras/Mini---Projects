@@ -1,0 +1,85 @@
+@use "abstracts"as *;
+
+
+
+.stats {
+  padding: 4rem;
+  background-color: var(--clr-slate-50);
+  box-shadow: shadow(rg-1);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  column-gap: 5rem;
+  row-gap: 3rem;
+  border-radius: 12px;
+}
+
+
+.stat {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: shadow(sm-3);
+  border-radius: 12px;
+  padding: 2rem 4rem;
+  background-color: var(--clr-green-light);
+
+  &__icon {
+    color: var(--clr-blue);
+    font-size: 2.5rem;
+  }
+
+  &__number {
+    font-size: 4rem;
+    color: var(--clr-blue-light);
+  }
+
+  &__text{
+    font-size: 1.4rem;
+    text-align: center;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// -------------------------------------------- Comments --------------------------------------------------- //
+
+
+//* ***************************************   Comment  *************************************** //
+//* ***************************************  End Of Comment  *************************************** //
+
+
+//& ********************************  Comment  ******************************** //
+//& ********************************  End Of Comment  ******************************** //
+
+
+//$ *******************  Comment  ******************* $//
+//$ *******************  End Of Comment  ******************* $//
+
+
+//% ***************  Comment  *************** //
+//% ***************  End Of Comment  *************** //
+
+
+//@ ************  Comment  ************ //
+//@ ************  End Of Comment  ************ //
+
+
+//# ********  Comment  ******** //
+//# ********  End Of Comment  ******** //
+
+
+//^ *****  Comment  ***** //
+//^ *****  End Of Comment  ***** //

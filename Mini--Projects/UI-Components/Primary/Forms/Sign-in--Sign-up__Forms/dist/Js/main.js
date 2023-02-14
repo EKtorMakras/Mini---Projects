@@ -1,3 +1,11 @@
+
+document.querySelectorAll('form').forEach(form => {
+    form.addEventListener('submit', (evt) => {
+        evt.preventDefault();
+    })
+})
+
+
 //% ***************  Dynamic Forms  *************** //
 
 //$ --------------- slidingForm1 --------------- $//
@@ -5,8 +13,6 @@
 const slidingForm1Container = document.getElementById('slidingForm1__form-container');
 const slidingForm1Link = document.querySelectorAll('.slidingForm1__form-link');
 
-console.log(slidingForm1Container)
-console.log(slidingForm1Link)
 
 slidingForm1Link.forEach(item => {
     item.addEventListener('click', () => {
@@ -24,8 +30,6 @@ slidingForm1Link.forEach(item => {
 const slidingForm2Container = document.getElementById('slidingForm2__form-container');
 const slidingForm2Btn = document.querySelector('.slidingForm2__form-overlay__btn');
 
-console.log(slidingForm2Container)
-console.log(slidingForm2Btn)
 
 slidingForm2Btn.addEventListener('click', () => {
     slidingForm2Container.classList.toggle('active');
