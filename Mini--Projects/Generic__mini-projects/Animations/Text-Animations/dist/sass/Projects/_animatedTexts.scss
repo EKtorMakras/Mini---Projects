@@ -1,0 +1,112 @@
+@use '../Abstracts'as *;
+
+
+//$ --------------- animatedText1 --------------- $//
+
+.animatedText1 {
+
+  &__bg {
+    @include flex;
+    background: linear-gradient(to right bottom, rgb(12, 226, 112),rgb(95, 171, 142));
+    height: 100%;
+    padding-block: 10rem;
+  }
+
+  &__text {
+    font-size: 12rem;
+    letter-spacing: 15px;
+    line-height: 1.2;
+    text-align: center;
+    color: #fff;
+    font-weight: bold;
+    text-shadow: 0 1px 0 #efefef,
+				 0 2px 0 #efefef,
+				 0 3px 0 #efefef,
+				 0 4px 0 #efefef,
+				 0 30px 5px rgba(0,0,0,.1);
+
+    animation: float 3s linear infinite;
+    animation-direction: alternate;
+  }
+
+
+
+  @keyframes float {
+
+    from {
+      transform: rotate(5deg);
+    }
+
+    to {
+      transform: rotate(-5deg);
+    }
+  }
+}
+
+
+
+
+//$ --------------- End Of animatedText1 --------------- $//
+
+
+
+//$ --------------- animatedText2 --------------- $//
+
+.animatedText2 {
+
+
+  &__bg{
+    @include flex;
+    background: linear-gradient(to right bottom, 
+    rgba(226, 123, 12, 0.861),
+    rgba(215, 74, 111, 0.883));
+    height: 100%;
+  }
+
+
+  &__text {
+    font-size: 6rem;
+    color: #fff;
+
+
+    &--dynamic{
+
+      &::before{
+        content:'transitions';
+        text-transform: capitalize;
+        color: rgb(77, 18, 180);
+        animation: word-switch 5s infinite linear;
+      }
+    }
+
+
+    @keyframes word-switch {
+
+      0%{
+        content: 'transitions'
+      }
+
+      50%{
+        content: 'animations'
+      }
+
+      100%{
+        content: 'transforms'
+      }
+    }
+  }
+}
+
+//$ --------------- End Of animatedText2 --------------- $//
+
+
+
+//$ --------------- animatedText1 --------------- $//
+
+.animatedText1 {
+
+}
+
+//$ --------------- End Of animatedText1 --------------- $//
+
+

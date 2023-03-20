@@ -5,15 +5,13 @@ const loadingBar1LineFront = document.querySelector('.loadingBar1__loader-line--
 
 let loadingBar1AnimFinished = true;
 
-function loadingBar1()
-{
+function loadingBar1() {
     loadingBar1AnimFinished = false;
     let idx = 21;
 
     updateNum();
 
-    function updateNum()
-    {
+    function updateNum(){
         loadingBar1Counter.innerText = `${idx}%`;
         loadingBar1LineFront.style.width = `${idx}%`
         idx++

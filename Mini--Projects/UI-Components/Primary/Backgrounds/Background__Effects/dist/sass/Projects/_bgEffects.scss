@@ -1,0 +1,38 @@
+@use '../Abstracts'as *;
+
+
+
+//$ --------------- backgroundEff1 --------------- $//
+
+.backgroundEff1 {
+  
+
+  &__bg{
+    @include darkenOverlay;
+    height: 100%;
+    width: 100%;
+    background: url(../images/bg.png);
+    background-position: 0 0 ;
+    animation: animated-pattern 10s linear infinite;
+
+
+    @keyframes animated-pattern {
+      from {
+        background-position: 0 0 ;
+      }
+
+      to {
+        background-position: 0 100%;
+      }
+    }
+  }
+}
+
+
+
+//$ --------------- End Of backgroundEff1 --------------- $//
+
+
+
+//$ --------------- backgroundEff1 --------------- $//
+//$ --------------- End Of backgroundEff1 --------------- $//
