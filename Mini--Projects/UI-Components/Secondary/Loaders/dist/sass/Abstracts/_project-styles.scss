@@ -125,10 +125,10 @@
 }
 
 
-.loader-container {
-    @include center-flex;
+[class$="__bg"] {
+    @include flex;
     background-color: rgb(212, 212, 212);
-    height: 90%;
+    height: 100%;
 }
 
 

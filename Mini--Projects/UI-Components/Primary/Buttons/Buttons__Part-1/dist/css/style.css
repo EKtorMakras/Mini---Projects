@@ -120,16 +120,16 @@ h4 {
   --clr-grey-light-7: #e2e8f0;
   --clr-grey-light-8: #eaf1f8;
   --clr-grey-light-9: #f1f5f8;
-  --clr-primary: hsl(173deg, 58%, 39%);
-  --clr-primary-light-1: hsl(173deg, 38%, 78%);
-  --clr-primary-light-2: hsl(173deg, 37%, 73%);
-  --clr-primary-light-3: hsl(173deg, 37%, 58%);
-  --clr-primary-light-4: hsl(173deg, 39%, 49%);
-  --clr-primary-light-5: hsl(173deg, 47%, 44%);
-  --clr-primary-dark-1: hsl(173deg, 58%, 33%);
-  --clr-primary-dark-2: hsl(172deg, 57%, 27%);
-  --clr-primary-dark-3: hsl(172deg, 58%, 20%);
-  --clr-primary-dark-4: hsl(171deg, 58%, 14%);
+  --clr-primary: hsl(173, 58%, 39%);
+  --clr-primary-light-1: hsl(173, 38%, 78%);
+  --clr-primary-light-2: hsl(173, 37%, 73%);
+  --clr-primary-light-3: hsl(173, 37%, 58%);
+  --clr-primary-light-4: hsl(173, 39%, 49%);
+  --clr-primary-light-5: hsl(173, 47%, 44%);
+  --clr-primary-dark-1: hsl(173, 58%, 33%);
+  --clr-primary-dark-2: hsl(172, 57%, 27%);
+  --clr-primary-dark-3: hsl(172, 58%, 20%);
+  --clr-primary-dark-4: hsl(171, 58%, 14%);
 }
 
 .container {
@@ -169,7 +169,7 @@ h4 {
 
 .projects-container {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(27rem, 100%), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(32rem, 100%), 1fr));
   column-gap: 4rem;
   row-gap: 8rem;
 }
@@ -246,7 +246,7 @@ h4 {
 p {
   font-size: 2rem;
   letter-spacing: 1px;
-  transition: all 0.5s ease;
+  transition: all 0.3s ease;
 }
 
 :where(.project > .btn-container > *[class*=__btn]) {
@@ -1043,6 +1043,42 @@ p {
   color: #333;
 }
 
+.fillOnHoverBtn13 .btn-container {
+  background-color: #2c4870;
+}
+.fillOnHoverBtn13__btn {
+  background-color: transparent;
+  border: 2px solid #fff;
+  isolation: isolate;
+}
+.fillOnHoverBtn13__btn::before {
+  content: "";
+  background-color: #ba3119;
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 105%;
+  width: 40%;
+  z-index: -1;
+  transform: skew(-15deg);
+  transition: all 0.3s ease;
+  animation: fillOnHoverBtn13 1.2s linear infinite;
+}
+.fillOnHoverBtn13__btn:hover::before {
+  animation: none;
+  width: 100%;
+  transform: skew(0);
+  background-color: #8d2513;
+}
+@keyframes fillOnHoverBtn13 {
+  from {
+    left: -45%;
+  }
+  to {
+    left: 100%;
+  }
+}
+
 .GenericBtn1__btn {
   background-color: var(--clr-grey-light-9);
   padding: 1.5rem 3.5rem;
@@ -1169,6 +1205,35 @@ p {
 .GenericBtn3__text {
   color: transparent;
   text-transform: uppercase;
+}
+
+.shakingButton1 .btn-container {
+  background-color: #29254d;
+}
+.shakingButton1__btn {
+  background-color: transparent;
+  border: 1px solid #fff;
+}
+.shakingButton1__btn:hover {
+  border-color: #caca9b;
+  animation: shakingButton1 0.3s linear 1;
+}
+.shakingButton1__btn:hover p {
+  color: #caca9b;
+}
+.shakingButton1__text {
+  color: #fff;
+}
+@keyframes shakingButton1 {
+  33% {
+    transform: rotate(10deg);
+  }
+  66% {
+    transform: rotate(-10deg);
+  }
+  100% {
+    transform: rotate(10deg);
+  }
 }
 
 .rippleBtn1__btn {

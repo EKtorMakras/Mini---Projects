@@ -2,7 +2,6 @@
 
 
 //$ --------------- fillOnHoverBtn1 --------------- $//
-
 .fillOnHoverBtn1 {
 
 
@@ -34,13 +33,11 @@
         font-weight: 500;
     }
 }
-
 //$ --------------- End Of fillOnHoverBtn1 --------------- $//
 
 
 
 //$ --------------- fillOnHoverBtn2 --------------- $//
-
 .fillOnHoverBtn2 {
 
 
@@ -76,13 +73,11 @@
         color: var(--clr-grey-light-9)
     }
 }
-
 //$ --------------- End Of fillOnHoverBtn2 --------------- $//
 
 
 
 //$ --------------- fillOnHoverBtn3 --------------- $//
-
 .fillOnHoverBtn3 {
 
 
@@ -130,13 +125,11 @@
         color: var(--clr-grey-light-9)
     }
 }
-
 //$ --------------- End Of fillOnHoverBtn3 --------------- $//
 
 
 
 //$ --------------- fillOnHoverBtn4 --------------- $//
-
 .fillOnHoverBtn4 {
 
 
@@ -167,13 +160,11 @@
         transform: translateY(0);
     }
 }
-
 //$ --------------- End Of fillOnHoverBtn4 --------------- $//
 
 
 
 //$ --------------- fillOnHoverBtn5 --------------- $//
-
 .fillOnHoverBtn5 {
 
 
@@ -208,13 +199,11 @@
     }
 
 }
-
 //$ --------------- End Of fillOnHoverBtn5 --------------- $//
 
 
 
 //$ --------------- fillOnHoverBtn6 --------------- $//
-
 .fillOnHoverBtn6 {
 
 
@@ -250,13 +239,11 @@
     }
 
 }
-
 //$ --------------- End Of fillOnHoverBtn6 --------------- $//
 
 
 
 //$ --------------- fillOnHoverBtn7 --------------- $//
-
 .fillOnHoverBtn7 {
 
 
@@ -350,13 +337,11 @@
         right: 0;
     }
 }
-
 //$ --------------- End Of fillOnHoverBtn7 --------------- $//
 
 
 
 //$ --------------- fillOnHoverBtn8 --------------- $//
-
 .fillOnHoverBtn8 {
 
 
@@ -409,13 +394,11 @@
         color: var(--clr-grey-light-9);
     }
 }
-
 //$ --------------- End Of fillOnHoverBtn8 --------------- $//
 
 
 
 //$ --------------- fillOnHoverBtn9 --------------- $//
-
 .fillOnHoverBtn9 {
 
 
@@ -498,13 +481,11 @@
     }
 
 }
-
 //$ --------------- End Of fillOnHoverBtn9 --------------- $//
 
 
 
 //$ --------------- fillOnHoverBtn10 --------------- $//
-
 .fillOnHoverBtn10 {
 
 
@@ -557,13 +538,11 @@
         transform: translate(-50%, -50%) rotate(60deg);
     }
 }
-
 //$ --------------- End Of fillOnHoverBtn10 --------------- $//
 
 
 
 //$ --------------- fillOnHoverBtn11 --------------- $//
-
 .fillOnHoverBtn11 {
 
 
@@ -607,13 +586,11 @@
         color: var(--clr-grey-light-9);
     }
 }
-
 //$ --------------- End Of fillOnHoverBtn11 --------------- $//
 
 
 
-//$ --------------- fillOnHoverBtn11 --------------- $//
-
+//$ --------------- fillOnHoverBtn12 --------------- $//
 .fillOnHoverBtn12 {
 
 
@@ -655,5 +632,56 @@
         color: #333;
     }
 }
+//$ --------------- End Of fillOnHoverBtn12 --------------- $//
 
-//$ --------------- End Of fillOnHoverBtn11 --------------- $//
+
+
+//$ --------------- fillOnHoverBtn12 --------------- $//
+.fillOnHoverBtn13 {
+
+    .btn-container {
+        background-color: #2c4870;
+    }
+
+    &__btn {
+
+        background-color: transparent;
+        border: 2px solid #fff;
+        isolation: isolate;
+
+
+        &::before {
+            content: '';
+            background-color: #ba3119;
+            position: absolute;
+            top: 0;
+            left: 0;
+            height: 105%;
+            width: 40%;
+            z-index: -1;
+            transform: skew(-15deg);
+            transition: $transition;
+            animation: fillOnHoverBtn13 1.2s linear infinite;
+        }
+
+
+        &:hover::before {
+            animation: none;
+            width: 100%;
+            transform: skew(0);
+            background-color: darken(#ba3119,10%);
+        }
+    }
+
+
+    @keyframes fillOnHoverBtn13 {
+        from {
+            left: -45%;
+        }
+
+        to {
+            left: 100%;
+        }
+    }
+}
+//$ --------------- End Of fillOnHoverBtn12 --------------- $//

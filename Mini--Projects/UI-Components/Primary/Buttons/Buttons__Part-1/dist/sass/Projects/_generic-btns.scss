@@ -148,3 +148,53 @@
 }
 
 //$ --------------- End Of GenericBtn3 --------------- $//
+
+
+
+//$ --------------- shakingButton1 --------------- $//
+
+.shakingButton1 {
+
+    $clr-primary: #caca9b;
+
+    .btn-container {
+        background-color: #29254d;
+    }
+
+    &__btn {
+        background-color: transparent;
+        border: 1px solid #fff;
+
+        &:hover {
+            border-color: $clr-primary;
+            animation: shakingButton1 .3s linear 1;
+        }
+
+        &:hover p{
+            color: $clr-primary;
+        }
+    }
+
+
+    &__text {
+        color: #fff;
+    }
+
+
+    @keyframes shakingButton1 {
+
+        33% {
+            transform: rotate(10deg);
+        }
+
+        66% {
+            transform: rotate(-10deg);
+        }
+
+        100% {
+            transform: rotate(10deg);
+        }
+    }
+}
+
+//$ --------------- End Of shakingButton1 --------------- $//

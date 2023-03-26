@@ -2,16 +2,12 @@
 
 
 //$ --------------- loadingBar1 --------------- $//
-
 .loadingBar1 {
 
     min-height: 50rem;
 
-    // &:hover &__loader {
-    //     // animation: loadingBar1 .5s linear infinite;
-    // }
 
-    .loader-container {
+    &__bg {
         background-color: #333;
         color: lightgray;
     }
@@ -51,5 +47,4 @@
         }
     }
 }
-
 //$ --------------- End Of loadingBar1 --------------- $//
