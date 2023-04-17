@@ -15,7 +15,7 @@
     &-text {
         text-align: center;
         @include center-flex;
-        background-color: rgb(212, 212, 212);
+        background-color: rgba(240, 240, 240, 0.875);
         height: 90%;
         color: rgb(124, 0, 124);
 
@@ -26,7 +26,7 @@
         &__letter {
             letter-spacing: 2rem;
             text-align: center;
-            font-size: 3rem;
+            font-size: 4rem;
 
 
             &:nth-child(1) {

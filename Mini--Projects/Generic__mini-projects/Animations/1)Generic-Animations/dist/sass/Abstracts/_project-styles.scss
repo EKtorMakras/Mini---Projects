@@ -79,6 +79,7 @@
 
     &-l {
         grid-column: 1/-1;
+        min-height: 60rem;
 
         @include respond(desktop) {
             grid-column: span 2;
@@ -87,6 +88,7 @@
 
 
     &-xl {
+        min-height: 80rem;
         grid-column: 1/-1;
         max-width: 170rem;
         position: relative;
@@ -140,4 +142,9 @@
 }
 
 
+[class$="__bg"] {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
 //* --------  -------- * //

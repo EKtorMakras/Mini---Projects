@@ -1,5 +1,45 @@
 @forward './circular-loaders';
 @forward './square-loaders';
+@forward './line-loaders';
 @forward './ball-loaders';
 @forward './text-loaders';
 @forward './loading-bars';
+@forward './loading-bars';
+@forward './creative-loaders';
+
+
+
+
+
+// //$ --------------- loader --------------- $//
+// .loader {
+
+
+
+//   &:hover &__ring {
+//       animation: loader .8s linear infinite;
+//   }
+
+
+//   &__bg {
+//   }
+
+
+//   &__wrapper {
+//       position: relative;
+//       width: 130px;
+//       height: 130px;
+//   }
+
+
+
+//   @keyframes loader {
+      
+//       0% {
+//       }
+
+//       100%{
+//       }
+//   }
+// }
+// //$ --------------- End Of loader --------------- $//

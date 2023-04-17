@@ -210,6 +210,7 @@ h4 {
 }
 .project-l {
   grid-column: 1/-1;
+  min-height: 60rem;
 }
 @media screen and (min-width: 81.25em) {
   .project-l {
@@ -217,6 +218,7 @@ h4 {
   }
 }
 .project-xl {
+  min-height: 80rem;
   grid-column: 1/-1;
   max-width: 170rem;
   position: relative;
@@ -259,37 +261,40 @@ h4 {
   text-transform: none;
 }
 
-.genericAnimation1 {
+[class$=__bg] {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.racingAnimation {
   min-height: 80rem;
   margin-bottom: 5rem;
 }
-.genericAnimation1:hover .genericAnimation1__bg {
-  animation: genericAnimation1 12s linear infinite;
+.racingAnimation:hover .racingAnimation__bg {
+  animation: racingAnimation 12s linear infinite;
 }
-.genericAnimation1__bg {
-  position: relative;
-  height: 100%;
-  width: 100%;
-  background: url(../images/bg.jpg);
+.racingAnimation__bg {
+  background: url(../images/racingAnimation/bg.jpg);
   background-position: bottom left;
   background-repeat: no-repeat;
   background-size: cover;
 }
-.genericAnimation1__img {
+.racingAnimation__img {
   position: absolute;
 }
-.genericAnimation1__img--car {
+.racingAnimation__img--car {
   width: 23rem;
   left: 25%;
   bottom: -5rem;
   z-index: 2;
 }
-.genericAnimation1__img--motorbike {
+.racingAnimation__img--motorbike {
   width: 15rem;
   left: 50%;
   bottom: 5rem;
 }
-@keyframes genericAnimation1 {
+@keyframes racingAnimation {
   from {
     background-position: bottom left;
   }
@@ -352,5 +357,24 @@ h4 {
   }
   100% {
     transform: rotate(45deg) scale(1);
+  }
+}
+
+.rainAnimation__bg {
+  background: url(../images/rainAnimation/bg.jpg) no-repeat;
+  background-size: cover;
+}
+.rainAnimation__rain {
+  height: 100%;
+  width: 100%;
+  background: url(../images/rainAnimation/rain.png);
+  animation: rainAnimation 0.2s ease infinite;
+}
+@keyframes rainAnimation {
+  0% {
+    background-position: 0% 0%;
+  }
+  100% {
+    background-position: 10% -100%;
   }
 }/*# sourceMappingURL=style.css.map */

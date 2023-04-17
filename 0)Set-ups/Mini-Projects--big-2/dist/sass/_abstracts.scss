@@ -23,7 +23,7 @@
 
 //& *********************** Colors  ***********************//
 
-$colors: ( //
+$colors: ( 
 
 
     //% ***************  General  *************** //
@@ -79,7 +79,7 @@ $colors: ( //
     "grey-light-8": #eaf1f8,
     "grey-light-9": #f1f5f8,
 
-    // Tailwind Greys
+    // Tailwind Colors
     "slate-50": #f8fafc,
     "slate-100": #f1f5f9,
     "slate-200": #e2e8f0,
@@ -89,6 +89,56 @@ $colors: ( //
     "slate-600": #475569,
     "slate-700": #334155,
     "slate-800": #1e293b,
+
+    "zinc-50": #fafafa,
+    "zinc-100": #f4f4f5,
+    "zinc-200": #e4e4e7,
+    "zinc-300": #d4d4d8,
+    "zinc-400": #a1a1aa,
+    "zinc-500": #71717a,
+    "zinc-600": #52525b,
+    "zinc-700": #3f3f46,
+    "zinc-800": #27272a,
+
+    "teal-50": #f0fdfa,
+    "teal-100": #ccfbf1,
+    "teal-200": #99f6e4,
+    "teal-300": #5eead4,
+    "teal-400": #2dd4bf,
+    "teal-500": #14b8a6,
+    "teal-600": #0d9488,
+    "teal-700": #0f766e,
+    "teal-800": #115e59,
+
+    "cyan-50": #ecfeff,
+    "cyan-100": #cffafe,
+    "cyan-200": #a5f3fc,
+    "cyan-300": #67e8f9,
+    "cyan-400": #22d3ee,
+    "cyan-500": #06b6d4,
+    "cyan-600": #0891b2,
+    "cyan-700": #0e7490,
+    "cyan-800": #155e75,
+
+    "indigo-50": #eef2ff,
+    "indigo-100": #e0e7ff,
+    "indigo-200": #c7d2fe,
+    "indigo-300": #a5b4fc,
+    "indigo-400": #818cf8,
+    "indigo-500": #6366f1,
+    "indigo-600": #4f46e5,
+    "indigo-700": #4338ca,
+    "indigo-800": #3730a3,
+
+    "rose-50": #fff1f2,
+    "rose-100": #ffe4e6,
+    "rose-200": #fecdd3,
+    "rose-300": #fda4af,
+    "rose-400": #fb7185,
+    "rose-500": #f43f5e,
+    "rose-600": #e11d48,
+    "rose-700": #be123c,
+    "rose-800": #9f1239,
 
     //% ***************    *************** //
 );
@@ -192,7 +242,7 @@ $shadows: ( //
 $spacing: 2.5px;
 $radius: 3px;
 $transition: all 0.3s ease;
-$max-width: em(950);
+$max-width: em(1170);
 
 //& ********************************  End Of Other  ******************************** //
 

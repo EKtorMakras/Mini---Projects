@@ -2,23 +2,19 @@
 
 
 
-//$ --------------- genericAnimation1 --------------- $//
-
-.genericAnimation1 {
+//$ --------------- racingAnimation --------------- $//
+.racingAnimation {
 
   min-height: 80rem;
   margin-bottom: 5rem;
 
   &:hover &__bg {
-    animation: genericAnimation1 12s linear infinite;
+    animation: racingAnimation 12s linear infinite;
   }
 
 
   &__bg {
-    position: relative;
-    height: 100%;
-    width: 100%;
-    background: url(../images/bg.jpg);
+    background: url(../images/racingAnimation/bg.jpg);
     background-position: bottom left;
     background-repeat: no-repeat;
     background-size: cover;
@@ -43,7 +39,7 @@
   }
 
 
-  @keyframes genericAnimation1 {
+  @keyframes racingAnimation {
 
     from {
       background-position: bottom left;
@@ -54,13 +50,11 @@
     }
   }
 }
-
-//$ --------------- End Of genericAnimation1 --------------- $//
+//$ --------------- End Of racingAnimation --------------- $//
 
 
 
 //$ --------------- heartBeatAnimation --------------- $//
-
 .heartBeatAnimation {
 
   &:hover &__heart {
@@ -134,7 +128,41 @@
 
   }
 }
-
 //$ --------------- End Of heartBeatAnimation --------------- $//
+
+
+
+//$ --------------- rainAnimation --------------- $//
+.rainAnimation {
+
+
+  &__bg {
+    background: url(../images/rainAnimation/bg.jpg) no-repeat; 
+    background-size: cover;
+  }
+
+
+  &__rain {
+    height: 100%;
+    width: 100%;
+    background: url(../images/rainAnimation/rain.png);
+    animation: rainAnimation .2s ease infinite;
+  }
+
+
+  @keyframes rainAnimation {
+
+    0% {
+      background-position: 0% 0%;
+    }
+
+    100% {
+      background-position: 10% -100%;
+    }
+  }
+}
+//$ --------------- End Of rainAnimation --------------- $//
+
+
 
 
