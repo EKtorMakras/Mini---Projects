@@ -27,7 +27,7 @@
 
 .projects-container {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100rem, 100%), 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(80rem, 100%), 1fr));
     column-gap: 4rem;
     row-gap: 8rem;
 }
@@ -139,5 +139,11 @@
     }
 }
 
+
+[class$="__bg"] {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
 
 //* --------  -------- * //

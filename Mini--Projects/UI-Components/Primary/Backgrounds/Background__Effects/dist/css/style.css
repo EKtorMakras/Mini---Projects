@@ -167,7 +167,7 @@ h4 {
 
 .projects-container {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100rem, 100%), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(80rem, 100%), 1fr));
   column-gap: 4rem;
   row-gap: 8rem;
 }
@@ -259,13 +259,19 @@ h4 {
   text-transform: none;
 }
 
+[class$=__bg] {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.backgroundEff1:hover .backgroundEff1__bg {
+  animation: animated-pattern 8s linear infinite;
+}
 .backgroundEff1__bg {
   position: relative;
-  height: 100%;
-  width: 100%;
   background: url(../images/bg.png);
   background-position: 0 0;
-  animation: animated-pattern 10s linear infinite;
 }
 .backgroundEff1__bg::after {
   content: "";
@@ -288,5 +294,127 @@ h4 {
   }
   to {
     background-position: 0 100%;
+  }
+}
+
+.backgroundEff2:hover .square {
+  animation: backgroundEff2 10s infinite ease-in-out;
+}
+.backgroundEff2__bg {
+  background-color: #444;
+  overflow: hidden;
+}
+.backgroundEff2 .text {
+  position: absolute;
+  text-align: center;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 70%;
+  color: #fff;
+  font-size: 4rem;
+  border-top: 5px solid #fff;
+  border-bottom: 5px solid #fff;
+  text-transform: uppercase;
+}
+.backgroundEff2 .square {
+  position: absolute;
+  bottom: -100px;
+  background-color: #f2f2f2;
+}
+@keyframes backgroundEff2 {
+  0% {
+    bottom: -100px;
+  }
+  100% {
+    bottom: 100%;
+    transform: rotate(180deg);
+    opacity: 0;
+  }
+}
+
+.backgroundEff3:hover .box {
+  animation: backgroundEff3 8s infinite ease-in;
+}
+.backgroundEff3:hover .box:nth-child(1) {
+  top: calc(10% * 1 * 1.1);
+  left: calc(5% * 1 * 2);
+  animation-delay: calc(0.1s * 1 * 8);
+}
+.backgroundEff3:hover .box:nth-child(2) {
+  top: calc(10% * 2 * 1.1);
+  left: calc(5% * 2 * 2);
+  animation-delay: calc(0.1s * 2 * 8);
+}
+.backgroundEff3:hover .box:nth-child(3) {
+  top: calc(10% * 3 * 1.1);
+  left: calc(5% * 3 * 2);
+  animation-delay: calc(0.1s * 3 * 8);
+}
+.backgroundEff3:hover .box:nth-child(4) {
+  top: calc(10% * 4 * 1.1);
+  left: calc(5% * 4 * 2);
+  animation-delay: calc(0.1s * 4 * 8);
+}
+.backgroundEff3:hover .box:nth-child(5) {
+  top: calc(10% * 5 * 1.1);
+  left: calc(5% * 5 * 2);
+  animation-delay: calc(0.1s * 5 * 8);
+}
+.backgroundEff3:hover .box:nth-child(6) {
+  top: calc(10% * 6 * 1.1);
+  left: calc(5% * 6 * 2);
+  animation-delay: calc(0.1s * 6 * 8);
+}
+.backgroundEff3:hover .box:nth-child(7) {
+  top: calc(10% * 7 * 1.1);
+  left: calc(5% * 7 * 2);
+  animation-delay: calc(0.1s * 7 * 8);
+}
+.backgroundEff3:hover .box:nth-child(8) {
+  top: calc(10% * 8 * 1.1);
+  left: calc(5% * 8 * 2);
+  animation-delay: calc(0.1s * 8 * 8);
+}
+.backgroundEff3__bg {
+  background-color: #032353;
+  overflow: hidden;
+}
+.backgroundEff3 .text {
+  position: absolute;
+  text-align: center;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 70%;
+  color: #fff;
+  font-size: 5rem;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+.backgroundEff3 .box {
+  position: absolute;
+  top: 80%;
+  left: 45%;
+  width: 10px;
+  height: 10px;
+  border: 1px solid #003298;
+  opacity: 0;
+}
+.backgroundEff3 .box:nth-child(even) {
+  border-color: red;
+}
+@keyframes backgroundEff3 {
+  0% {
+    transform: scale(1) rotate(0);
+    opacity: 0;
+  }
+  10% {
+    transform: scale(1) rotate(0);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(20) rotate(960deg);
+    opacity: 0;
   }
 }/*# sourceMappingURL=style.css.map */
