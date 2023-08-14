@@ -1,0 +1,75 @@
+@use "01-Abstracts/"as *;
+
+
+body {
+  background-image: linear-gradient(to right bottom, getColor(teal-50), getColor(teal-100));
+}
+
+
+.calculator {
+  background-color: getColor(teal-600);
+  color: getColor(slate-50);
+  min-width: 40rem;
+  padding-bottom: 4rem;
+
+
+  &__title {
+    color: inherit;
+    margin-bottom: 1rem;
+  }
+
+
+  &__result {
+    color: inherit;
+  }
+
+
+  .input {
+    @include focus-state(getColor(slate-500));
+    width: 100%;
+
+    &-group {
+      margin-bottom: 1.5rem;
+      gap: .6rem;
+      width: 100%;
+    }
+  }
+}
+
+
+
+
+
+
+
+
+
+// -------------------------------------------- Comments --------------------------------------------------- //
+
+
+//* ***************************************   Comment  *************************************** //
+//* ***************************************  End Of Comment  *************************************** //
+
+
+//& ********************************  Comment  ******************************** //
+//& ********************************  End Of Comment  ******************************** //
+
+
+//$ *******************  Comment  ******************* $//
+//$ *******************  End Of Comment  ******************* $//
+
+
+//% ***************  Comment  *************** //
+//% ***************  End Of Comment  *************** //
+
+
+//@ ************  Comment  ************ //
+//@ ************  End Of Comment  ************ //
+
+
+//# ********  Comment  ******** //
+//# ********  End Of Comment  ******** //
+
+
+//^ *****  Comment  ***** //
+//^ *****  End Of Comment  ***** //

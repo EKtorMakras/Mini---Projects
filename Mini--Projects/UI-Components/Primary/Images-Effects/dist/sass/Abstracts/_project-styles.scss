@@ -25,7 +25,7 @@
 
 .projects-container {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(35rem, 100%), 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(40rem, 100%), 1fr));
     column-gap: 4rem;
     row-gap: 8rem;
 }

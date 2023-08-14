@@ -3,6 +3,7 @@
 const navbar = document.querySelector('#nav')
 const topLink = document.querySelector('.top-link')
 
+
 // ********** Set Date ************ //
 const date = document.querySelector(".date");
 date.innerHTML = new Date().getFullYear();
@@ -29,7 +30,6 @@ navToggle.addEventListener('click', () => {
 
 
 // ********** Fixed navbar / Scroll to top ************ //
-
 window.addEventListener('scroll', () => {
   const scrollHeight = window.scrollY;
   const navHeight = navbar.getBoundingClientRect().height;
@@ -42,7 +42,7 @@ window.addEventListener('scroll', () => {
     navbar.classList.remove('fixed-nav');
   }
 
-  // Top link
+  // Back to Top link
   if (scrollHeight > 500) {
     topLink.classList.add('show-link');
   }

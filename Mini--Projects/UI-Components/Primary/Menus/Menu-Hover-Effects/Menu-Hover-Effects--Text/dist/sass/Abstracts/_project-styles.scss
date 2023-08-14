@@ -79,6 +79,11 @@ ul {
     flex-wrap: wrap;
     padding: 3rem 1rem;
     background-color: var(--clr-grey-light-6);
+
+    &.column {
+        flex-direction: column;
+        align-items: center;
+    }
 }
 
 

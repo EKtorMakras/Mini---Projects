@@ -79,7 +79,7 @@
 
     &-l {
         grid-column: 1/-1;
-        min-height: 45rem;
+        min-height: 50rem;
 
         @include respond(desktop) {
             grid-column: span 2;

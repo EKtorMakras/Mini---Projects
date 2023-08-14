@@ -215,11 +215,12 @@ $max-width: em(1600);
 
 
 // Flexbox
-@mixin flex($direction:row, $justifycontent:center, $alignitems:center) {
+@mixin flex($direction:row, $justify:center, $align:center,$gap: 2rem) {
     display: flex;
     flex-direction: $direction;
-    justify-content: $justifycontent;
-    align-items: $alignitems;
+    justify-content: $justify;
+    align-items: $align;
+    gap: $gap;
 }
 
 

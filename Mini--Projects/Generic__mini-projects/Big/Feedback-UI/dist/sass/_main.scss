@@ -1,0 +1,119 @@
+@use "01-Abstracts/"as *;
+
+
+body {
+  background-image: linear-gradient(to right bottom, getColor(slate-400), getColor(cyan-300));
+}
+
+
+.feedback {
+  background-color: rgba(color('white'), .5);
+  padding-bottom: 4rem;
+  max-width: 40rem;
+
+
+  &__title {
+    color: getColor(cyan-700);
+  }
+
+  &__ratings {
+    @include flex($gap: 2rem);
+  }
+
+  &__rating {
+    @include flex(column, $gap:.5rem);
+    color: getColor(slate-500);
+    width: 100px;
+    padding: 1.5rem;
+    border-radius: var(--radius-2);
+    cursor: pointer;
+    transition: $transition;
+
+    &:hover {
+      background-color: getColor(cyan-500);
+      color: getColor(slate-50);
+    }
+
+    &.active {
+      background-color: getColor(cyan-600);
+      color: getColor(slate-50);
+      transform: scale(.9);
+    }
+
+    span{
+      font-size: fs(sm-2);
+    }
+  }
+
+  &__img {
+    width: 40px;
+  }
+
+
+  &__btn {
+    @include btn(color('cyan-600'));
+    margin-top: 1.5rem;
+  }
+
+
+  &__result {
+
+    &-thanks {
+      font-size: fs(lg-1);
+      font-weight: fw(semibold);
+      color: getColor(cyan-600);
+    }
+
+    &-rating {
+      font-weight: fw(medium);
+
+      span {
+        color: getColor(cyan-500);
+      }
+    }
+
+    &-desc {
+      text-align: center;
+      font-size: fs(sm-3);
+    }
+  }
+}
+
+
+
+
+
+
+
+
+
+
+// -------------------------------------------- Comments --------------------------------------------------- //
+
+
+//* ***************************************   Comment  *************************************** //
+//* ***************************************  End Of Comment  *************************************** //
+
+
+//& ********************************  Comment  ******************************** //
+//& ********************************  End Of Comment  ******************************** //
+
+
+//$ *******************  Comment  ******************* $//
+//$ *******************  End Of Comment  ******************* $//
+
+
+//% ***************  Comment  *************** //
+//% ***************  End Of Comment  *************** //
+
+
+//@ ************  Comment  ************ //
+//@ ************  End Of Comment  ************ //
+
+
+//# ********  Comment  ******** //
+//# ********  End Of Comment  ******** //
+
+
+//^ *****  Comment  ***** //
+//^ *****  End Of Comment  ***** //

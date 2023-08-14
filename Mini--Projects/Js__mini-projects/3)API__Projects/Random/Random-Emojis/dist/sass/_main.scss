@@ -1,0 +1,81 @@
+@use "01-Abstracts/"as *;
+
+
+body {
+  background-image: linear-gradient(to right bottom, getColor(orange-200), getColor(rose-300));
+}
+
+
+.emojiCard {
+  background-color: rgba(color('white'), .4);
+  padding-bottom: 6rem;
+
+  &__title {
+    margin-bottom: 2rem;
+  }
+
+
+  &__desc {
+    text-transform: capitalize;
+  }
+
+
+  &__box{
+    @include flex;
+    @include focus-state(getColor(orange-700));
+    font-size: fs(lg-3);
+    letter-spacing: 2px;
+    text-transform: capitalize;
+    background-color: rgba(color('white'), .6);
+    color: getColor(orange-700);
+    border-radius: var(--radius-2);
+    box-shadow: var(--shadow-dark);
+    width: 80%;
+    height: 10rem;
+    cursor: pointer;
+    transition: $transition;
+
+    &:hover {
+      background-color: rgba(color('white'), .8);
+    }
+  }
+}
+
+
+
+
+
+
+
+
+
+
+// -------------------------------------------- Comments --------------------------------------------------- //
+
+
+//* ***************************************   Comment  *************************************** //
+//* ***************************************  End Of Comment  *************************************** //
+
+
+//& ********************************  Comment  ******************************** //
+//& ********************************  End Of Comment  ******************************** //
+
+
+//$ *******************  Comment  ******************* $//
+//$ *******************  End Of Comment  ******************* $//
+
+
+//% ***************  Comment  *************** //
+//% ***************  End Of Comment  *************** //
+
+
+//@ ************  Comment  ************ //
+//@ ************  End Of Comment  ************ //
+
+
+//# ********  Comment  ******** //
+//# ********  End Of Comment  ******** //
+
+
+//^ *****  Comment  ***** //
+//^ *****  End Of Comment  ***** //

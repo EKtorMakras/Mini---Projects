@@ -1,0 +1,97 @@
+@use "01-Abstracts/"as *;
+
+body {
+  background: linear-gradient(to right bottom, getColor(cyan-200), getColor(indigo-500) 90%);
+} 
+
+
+.anime-card {
+
+  &__title {}
+
+
+  &__btn {
+    @include flex;
+    width: 16rem;
+    height: 4.5rem;
+
+    &.loading {
+      background-color: getColor(primary-100);
+    }
+
+    &-loader{
+      height: 3rem;
+    }
+  }
+
+
+  &__results {
+    margin-top: 3rem;
+    width: 100%;
+    @include flex(column, start, center, 3rem);
+  }
+
+
+  &__img {
+   
+
+    img{
+      --size: 30rem;
+
+      height: var(--size);
+      width: var(--size);
+      border: 3px solid getColor(primary-base);
+      border-radius: 50%;
+    }
+  }
+
+
+  &__artist {
+    background-color: getColor(primary-base);
+    color: getColor(slate-100);
+    padding: .7rem 1.5rem;
+    width: 100%;
+    border-radius: var(--radius-3);
+    text-align: center;
+    box-shadow: var(--shadow-light);
+  }
+}
+
+
+
+
+
+
+
+
+
+
+// -------------------------------------------- Comments --------------------------------------------------- //
+
+
+//* ***************************************   Comment  *************************************** //
+//* ***************************************  End Of Comment  *************************************** //
+
+
+//& ********************************  Comment  ******************************** //
+//& ********************************  End Of Comment  ******************************** //
+
+
+//$ *******************  Comment  ******************* $//
+//$ *******************  End Of Comment  ******************* $//
+
+
+//% ***************  Comment  *************** //
+//% ***************  End Of Comment  *************** //
+
+
+//@ ************  Comment  ************ //
+//@ ************  End Of Comment  ************ //
+
+
+//# ********  Comment  ******** //
+//# ********  End Of Comment  ******** //
+
+
+//^ *****  Comment  ***** //
+//^ *****  End Of Comment  ***** //

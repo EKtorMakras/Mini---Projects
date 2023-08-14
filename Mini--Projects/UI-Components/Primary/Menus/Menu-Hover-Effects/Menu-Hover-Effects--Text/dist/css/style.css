@@ -222,6 +222,10 @@ ul {
   padding: 3rem 1rem;
   background-color: var(--clr-grey-light-6);
 }
+ul.column {
+  flex-direction: column;
+  align-items: center;
+}
 
 li {
   transition: all 0.4s ease-in-out;
@@ -851,7 +855,7 @@ a {
   transition: all 0.4s ease-in-out;
 }
 .menu12__link::before {
-  background-color: rgba(239, 239, 239, 0.7137254902);
+  background-color: rgba(197, 197, 197, 0.7137254902);
   transform: scaleX(0);
   transform-origin: right;
   transition: transform 0.5s ease-in-out;
@@ -958,4 +962,70 @@ a {
 .menu15__link:hover {
   color: var(--clr-grey-light-8);
   -webkit-text-stroke: 1px #191919;
+}
+
+.menu16__item {
+  position: relative;
+  overflow: hidden;
+}
+.menu16__item::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 100%;
+  height: 1px;
+  background-color: #262626;
+  left: -100%;
+  transition: all 0.4s ease-in-out;
+}
+.menu16__item:hover::before {
+  left: 100%;
+}
+.menu16__link {
+  text-transform: uppercase;
+  font-size: 5rem;
+  font-weight: bold;
+  padding: 0 20px;
+  color: transparent;
+  position: relative;
+  position: relative;
+}
+.menu16__link::before {
+  content: attr(data-text);
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  transition: all 0.4s ease-in-out;
+}
+.menu16__link::after {
+  content: attr(data-text);
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  transition: all 0.4s ease-in-out;
+}
+.menu16__link:hover::before {
+  color: #a00000;
+  transform: translate(10px, -3px);
+}
+.menu16__link:hover::after {
+  color: #a00000;
+  transform: translate(-10px, 3px);
+}
+.menu16__link::before, .menu16__link::after {
+  padding: 0 20px;
+  transition-delay: 0.25s;
+  color: #262626;
+  transition: all 0.4s ease-in-out;
+}
+.menu16__link::before {
+  clip-path: polygon(0 0, 100% 0, 100% 50%, 0 50%);
+}
+.menu16__link::after {
+  clip-path: polygon(0 50%, 100% 50%, 100% 100%, 0 100%);
 }/*# sourceMappingURL=style.css.map */

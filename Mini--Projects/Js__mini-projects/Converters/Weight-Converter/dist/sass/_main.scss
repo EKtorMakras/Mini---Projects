@@ -1,0 +1,70 @@
+@use "01-Abstracts/"as *;
+
+
+body {
+  background-image: linear-gradient(to right bottom, getColor(rose-100), getColor(indigo-200));
+}
+
+
+.converter {
+  background-color: rgba(color('white'), .4);
+  color: getColor(slate-600);
+  padding-bottom: 3rem;
+
+  &__title {
+    margin-bottom: 1.5rem;
+  }
+
+  &__result {
+    
+    span {
+      color: getColor(indigo-400);
+    }
+  }
+
+  .input {
+    @include focus-state(getColor(indigo-300));
+
+    &-label {
+      color: getColor(indigo-700);
+    }
+  }
+}
+
+
+
+
+
+
+
+
+
+// -------------------------------------------- Comments --------------------------------------------------- //
+
+
+//* ***************************************   Comment  *************************************** //
+//* ***************************************  End Of Comment  *************************************** //
+
+
+//& ********************************  Comment  ******************************** //
+//& ********************************  End Of Comment  ******************************** //
+
+
+//$ *******************  Comment  ******************* $//
+//$ *******************  End Of Comment  ******************* $//
+
+
+//% ***************  Comment  *************** //
+//% ***************  End Of Comment  *************** //
+
+
+//@ ************  Comment  ************ //
+//@ ************  End Of Comment  ************ //
+
+
+//# ********  Comment  ******** //
+//# ********  End Of Comment  ******** //
+
+
+//^ *****  Comment  ***** //
+//^ *****  End Of Comment  ***** //

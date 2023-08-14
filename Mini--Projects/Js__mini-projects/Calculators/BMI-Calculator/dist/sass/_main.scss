@@ -1,0 +1,92 @@
+@use "01-Abstracts/"as *;
+
+body {
+  background: linear-gradient(to right bottom,getColor(lime-100), getColor(indigo-600));
+}
+
+
+.bmi {
+  justify-content: start;
+  background-color: rgba(color('slate.100'), .4);
+
+  &__title {
+    margin-bottom: 1.2rem;
+  }
+
+  &__input {
+    padding: .5rem 1rem;
+    border-radius: var(--radius-1);
+    color: getColor(slate-600);
+    font-size: fs(sm-3);
+
+    &::placeholder {
+      font-size: fs(sm-1);
+      color: getColor(slate-400);
+    }
+
+    &-group {
+      @include flex(column, center, start, 1rem);
+      margin-bottom: .5rem;
+    }
+  }
+
+  &__label {
+    color: getColor(slate-500);
+  }
+
+  &__btn {
+    margin-top: 1rem;
+  }
+
+  &__result {
+    margin-top: 1rem;
+
+    &-text,&-number{
+      color: getColor(slate-700);
+
+      span{
+        font-size: fs(sm-3);
+        color: getColor(slate-500);
+      }
+    }
+  }
+}
+
+
+
+
+
+
+
+
+
+
+// -------------------------------------------- Comments --------------------------------------------------- //
+
+
+//* ***************************************   Comment  *************************************** //
+//* ***************************************  End Of Comment  *************************************** //
+
+
+//& ********************************  Comment  ******************************** //
+//& ********************************  End Of Comment  ******************************** //
+
+
+//$ *******************  Comment  ******************* $//
+//$ *******************  End Of Comment  ******************* $//
+
+
+//% ***************  Comment  *************** //
+//% ***************  End Of Comment  *************** //
+
+
+//@ ************  Comment  ************ //
+//@ ************  End Of Comment  ************ //
+
+
+//# ********  Comment  ******** //
+//# ********  End Of Comment  ******** //
+
+
+//^ *****  Comment  ***** //
+//^ *****  End Of Comment  ***** //

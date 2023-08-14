@@ -905,6 +905,64 @@ h4 {
   }
 }
 
+.textLoader3:hover .textLoader3__text--top {
+  animation: textLoader3 2.5s linear infinite;
+}
+.textLoader3:hover .textLoader3__text--bottom {
+  animation: textLoader3 2.5s linear infinite reverse;
+}
+.textLoader3__bg {
+  background-color: rgba(225, 253, 255, 0.802);
+}
+.textLoader3__loader {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  width: 25rem;
+  height: 10rem;
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
+}
+.textLoader3__text {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  font-size: 4.5rem;
+  text-transform: uppercase;
+  font-weight: 600;
+  text-align: center;
+}
+.textLoader3__text--top {
+  color: #ee5253;
+  clip-path: polygon(0 0, 100% 1%, 100% 50%, 0 50%);
+}
+.textLoader3__text--bottom {
+  color: #0e5d96;
+  clip-path: polygon(0 100%, 100% 100%, 100% 50%, 0 50%);
+}
+@keyframes textLoader3 {
+  0% {
+    transform: translateX(100%);
+  }
+  40% {
+    transform: translateX(0);
+  }
+  60% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
 .loadingBar1 {
   min-height: 50rem;
 }
