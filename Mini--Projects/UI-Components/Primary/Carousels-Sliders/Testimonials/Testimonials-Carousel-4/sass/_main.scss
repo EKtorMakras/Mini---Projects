@@ -1,0 +1,82 @@
+@use "01-Abstracts/"as *;
+
+
+body {
+  background-image: linear-gradient(to right bottom, getColor(slate-50), getColor(slate-100));
+}
+
+
+.testimonial {
+  position: relative;
+  background-image: linear-gradient(to right bottom, getColor(indigo-300), getColor(indigo-400) 10%, getColor(indigo-500) 95%);
+  color: getColor(slate-50);
+
+
+  &__img {
+    --size: 100px;
+    position: absolute;
+    left: 50%;
+    top: 0;
+    transform: translate(-50%, -50%);
+    width: var(--size);
+    height: var(--size);
+    border-radius: 50%;
+    object-position: top;
+    border: 5px solid getColor(indigo-500);
+  }
+
+
+  &__text {
+    margin-top: 5rem;
+  }
+
+  &__para {
+    color: inherit;
+  }
+
+  &__author {
+    margin-top: 1.5rem;
+    color: getColor(slate-200);
+    font-style: italic;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+// -------------------------------------------- Comments --------------------------------------------------- //
+
+
+//* ***************************************   Comment  *************************************** //
+//* ***************************************  End Of Comment  *************************************** //
+
+
+//& ********************************  Comment  ******************************** //
+//& ********************************  End Of Comment  ******************************** //
+
+
+//$ *******************  Comment  ******************* $//
+//$ *******************  End Of Comment  ******************* $//
+
+
+//% ***************  Comment  *************** //
+//% ***************  End Of Comment  *************** //
+
+
+//@ ************  Comment  ************ //
+//@ ************  End Of Comment  ************ //
+
+
+//# ********  Comment  ******** //
+//# ********  End Of Comment  ******** //
+
+
+//^ *****  Comment  ***** //
+//^ *****  End Of Comment  ***** //

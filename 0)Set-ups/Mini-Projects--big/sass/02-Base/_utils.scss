@@ -6,7 +6,7 @@
 // container
 .container {
     @include center-mar;
-    @include flex;
+    @include flex(column);
     max-width: var(--max-width);
     min-height: 100vh;
     padding: 5rem 3rem;

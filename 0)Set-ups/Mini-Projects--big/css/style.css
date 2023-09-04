@@ -46,6 +46,78 @@
   --clr-slate-700: #334155;
   --clr-slate-800: #1e293b;
   --clr-slate-900: #0f172a;
+  --clr-zinc-50: #fafafa;
+  --clr-zinc-100: #f4f4f5;
+  --clr-zinc-200: #e4e4e7;
+  --clr-zinc-300: #d4d4d8;
+  --clr-zinc-400: #a1a1aa;
+  --clr-zinc-500: #71717a;
+  --clr-zinc-600: #52525b;
+  --clr-zinc-700: #3f3f46;
+  --clr-zinc-800: #27272a;
+  --clr-orange-50: #fff7ed;
+  --clr-orange-100: #ffedd5;
+  --clr-orange-200: #fed7aa;
+  --clr-orange-300: #fdba74;
+  --clr-orange-400: #fb923c;
+  --clr-orange-500: #f97316;
+  --clr-orange-600: #ea580c;
+  --clr-orange-700: #c2410c;
+  --clr-orange-800: #9a3412;
+  --clr-yellow-50: #fefce8;
+  --clr-yellow-100: #fef9c3;
+  --clr-yellow-200: #fef08a;
+  --clr-yellow-300: #fde047;
+  --clr-yellow-400: #facc15;
+  --clr-yellow-500: #eab308;
+  --clr-yellow-600: #ca8a04;
+  --clr-yellow-700: #a16207;
+  --clr-yellow-800: #854d0e;
+  --clr-lime-50: #f7fee7;
+  --clr-lime-100: #ecfccb;
+  --clr-lime-200: #d9f99d;
+  --clr-lime-300: #bef264;
+  --clr-lime-400: #a3e635;
+  --clr-lime-500: #84cc16;
+  --clr-lime-600: #65a30d;
+  --clr-lime-700: #4d7c0f;
+  --clr-lime-800: #3f6212;
+  --clr-teal-50: #f0fdfa;
+  --clr-teal-100: #ccfbf1;
+  --clr-teal-200: #99f6e4;
+  --clr-teal-300: #5eead4;
+  --clr-teal-400: #2dd4bf;
+  --clr-teal-500: #14b8a6;
+  --clr-teal-600: #0d9488;
+  --clr-teal-700: #0f766e;
+  --clr-teal-800: #115e59;
+  --clr-cyan-50: #ecfeff;
+  --clr-cyan-100: #cffafe;
+  --clr-cyan-200: #a5f3fc;
+  --clr-cyan-300: #67e8f9;
+  --clr-cyan-400: #22d3ee;
+  --clr-cyan-500: #06b6d4;
+  --clr-cyan-600: #0891b2;
+  --clr-cyan-700: #0e7490;
+  --clr-cyan-800: #155e75;
+  --clr-indigo-50: #eef2ff;
+  --clr-indigo-100: #e0e7ff;
+  --clr-indigo-200: #c7d2fe;
+  --clr-indigo-300: #a5b4fc;
+  --clr-indigo-400: #818cf8;
+  --clr-indigo-500: #6366f1;
+  --clr-indigo-600: #4f46e5;
+  --clr-indigo-700: #4338ca;
+  --clr-indigo-800: #3730a3;
+  --clr-rose-50: #fff1f2;
+  --clr-rose-100: #ffe4e6;
+  --clr-rose-200: #fecdd3;
+  --clr-rose-300: #fda4af;
+  --clr-rose-400: #fb7185;
+  --clr-rose-500: #f43f5e;
+  --clr-rose-600: #e11d48;
+  --clr-rose-700: #be123c;
+  --clr-rose-800: #9f1239;
   --clr-primary-base: hsl(173, 58%, 39%);
   --clr-primary-50: hsl(175, 35%, 94%);
   --clr-primary-100: hsl(173, 38%, 82%);
@@ -2694,7 +2766,19 @@ input[type=submit] {
 .container {
   margin-left: auto;
   margin-right: auto;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: center;
+  align-items: center;
   max-width: var(--max-width);
+  min-height: 100vh;
+  padding: 5rem 3rem;
+}
+@media screen and (max-width: 50em) {
+  .container {
+    padding: 0;
+  }
 }
 
 .bust-out {
@@ -2726,9 +2810,27 @@ input[type=submit] {
   text-align: center;
 }
 
+.hidden {
+  visibility: hidden;
+  opacity: 0;
+  z-index: -1;
+}
+
+.shown {
+  visibility: visible;
+  opacity: 1;
+  z-index: 1;
+}
+
+.d-none {
+  display: none !important;
+}
+
 .error {
   color: var(--clr-slate-50);
   background-color: var(--clr-error);
+  padding: 4px 8px;
+  border-radius: var(--radius-2);
 }
 
 .sharp {
@@ -5022,15 +5124,56 @@ h4 {
 }
 
 .card {
-  min-height: 40rem;
+  min-height: 20rem;
   background-color: #fff;
   border-radius: var(--radius-3);
   box-shadow: var(--shadow-dark);
-  padding: 2rem 3rem;
+  padding: 2rem 3rem 3.5rem;
   display: flex;
   flex-direction: column;
   flex-wrap: nowrap;
-  justify-content: space-around;
+  justify-content: start;
   align-items: center;
   gap: 2rem;
+}
+.card-title {
+  margin-bottom: 1.5rem;
+}
+
+.input {
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-1);
+  color: var(--clr-slate-600);
+  font-size: clamp(1.6rem, 1.3rem + 0.4vw, 2rem);
+}
+.input:focus-visible {
+  outline: 3px solid transparent;
+  outline-offset: 4px;
+  box-shadow: 0 0 3px 2px #ffffff, 0 0 4px 4px hsl(173, 58%, 39%);
+}
+.input::placeholder {
+  font-size: clamp(1.2rem, 1.1rem + 0.3vw, 1.6rem);
+  color: var(--clr-slate-400);
+}
+.input-group {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  justify-content: center;
+  align-items: start;
+  gap: 0.8rem;
+  margin-bottom: 1.5rem;
+}
+.input-group--horizontal {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+  width: 100%;
+}
+.input-label {
+  color: var(--clr-slate-500);
+  font-size: clamp(1.6rem, 1.3rem + 0.4vw, 2rem);
 }/*# sourceMappingURL=style.css.map */

@@ -1,0 +1,116 @@
+@use "01-Abstracts/"as *;
+
+
+body {
+   @include gradient(slate-800, slate-900);
+}
+
+.project {
+    flex-direction: column;
+    justify-content: start;
+    gap: 4rem;
+
+    &__img {
+      border-radius: var(--radius-3);
+      height: 100%;
+
+      &-wrapper {
+        height: 50vh;
+      }
+    }
+
+    &__text {
+      color: getColor(slate-300);
+    }
+
+    &__title,&__para {
+      color: inherit;
+    }
+
+    &__para {
+      padding-inline: 2rem;
+    }
+
+    &__btn {
+      @include btn (color('orange-800'));
+    }
+}
+
+
+.popup {
+  @include center-pos(fixed);
+  @include flex;
+  background-color: getColor(slate-900);
+  height: 100%;
+  width: 100%;
+  transition: $transition;
+
+  &.hidden {
+    transition: none;
+  }
+
+  &__video {
+    position: relative;
+    max-width: 80%;
+    height: 75%;
+    border-radius: var(--radius-3);
+
+    @include respond(md) {
+      max-width: 90%;
+      height: 60%;
+    }
+  }
+
+  &__close-icon {
+    position: absolute;
+    color: getColor(slate-300);
+    top: 30px;
+    right: 30px;
+    cursor: pointer;
+    transition: $transition;
+
+    &:hover {
+      color: getColor(slate-50);
+    }
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+// -------------------------------------------- Comments --------------------------------------------------- //
+
+
+//* ***************************************   Comment  *************************************** //
+//* ***************************************  End Of Comment  *************************************** //
+
+
+//& ********************************  Comment  ******************************** //
+//& ********************************  End Of Comment  ******************************** //
+
+
+//$ *******************  Comment  ******************* $//
+//$ *******************  End Of Comment  ******************* $//
+
+
+//% ***************  Comment  *************** //
+//% ***************  End Of Comment  *************** //
+
+
+//@ ************  Comment  ************ //
+//@ ************  End Of Comment  ************ //
+
+
+//# ********  Comment  ******** //
+//# ********  End Of Comment  ******** //
+
+
+//^ *****  Comment  ***** //
+//^ *****  End Of Comment  ***** //

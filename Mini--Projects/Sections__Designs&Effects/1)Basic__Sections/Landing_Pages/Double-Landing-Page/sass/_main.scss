@@ -1,0 +1,114 @@
+@use "01-Abstracts/"as *;
+
+
+body {
+  @include flex();
+  min-height: 100vh;
+  text-align: center;
+}
+
+.wrapper {
+  @include flex();
+  width: 100%;
+
+  &.active-left .part--left{
+    width: 75%;
+    z-index: 10;
+  }
+  &.active-right .part--right{
+    width: 75%;
+    z-index: 10;
+  }
+}
+
+
+.part {
+  width: 50%;
+  height: 100%;
+  position: absolute;
+  background-size: cover;
+  background-repeat: no-repeat;
+  transition: width .7s ease-in-out;
+
+
+  &::before {
+    content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 1;
+        background: rgba(0,0,0,.18);
+        pointer-events: none;
+        user-select: none;
+        backface-visibility: hidden;
+  }
+
+  &--left {
+    left: 0;
+    background-color: getColor(rose-100);
+    background-image: url('../images/iphone.jpg');
+    
+  }
+
+  &--right {
+    right: 0;
+    background-color: getColor(cyan-100);
+    background-image: url('../images/samsung.jpg');
+  }
+
+  &__title {
+    margin-block: 7rem;
+    padding-block: 1.5rem;
+    font-size: 8rem;
+    backdrop-filter: brightness(.3);
+    line-height: 1.3;
+    color: getColor(slate-100);
+    letter-spacing: 4px;
+  }
+
+  &__btn {
+    @include btn(color('indigo-700'));
+    padding: 1.6rem 4rem !important;
+    font-size: fs(rg) !important;
+  }
+}
+
+
+
+
+
+
+
+
+
+// -------------------------------------------- Comments --------------------------------------------------- //
+
+
+//* ***************************************   Comment  *************************************** //
+//* ***************************************  End Of Comment  *************************************** //
+
+
+//& ********************************  Comment  ******************************** //
+//& ********************************  End Of Comment  ******************************** //
+
+
+//$ *******************  Comment  ******************* $//
+//$ *******************  End Of Comment  ******************* $//
+
+
+//% ***************  Comment  *************** //
+//% ***************  End Of Comment  *************** //
+
+
+//@ ************  Comment  ************ //
+//@ ************  End Of Comment  ************ //
+
+
+//# ********  Comment  ******** //
+//# ********  End Of Comment  ******** //
+
+
+//^ *****  Comment  ***** //
+//^ *****  End Of Comment  ***** //
