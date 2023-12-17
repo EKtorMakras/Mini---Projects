@@ -4,13 +4,11 @@
 @use 'themes' as *;
 
 
-
 //% ***************  General  *************** //
 // Transition
 @mixin transition($property:all, $time:.3s, $function:ease-in-out) {
     transition: $property $time $function;
 }
-
 
 // Bg-Image
 @mixin bg-image($image) {
@@ -20,12 +18,10 @@
     background-repeat: no-repeat;
 }
 
-
 // Gradient
 @mixin gradient ($color1,$color2, $direction: to right bottom) {
     background-image: linear-gradient($direction, getColor($color1), getColor($color2));
 }
-
 
 // Clearfix
 @mixin clearfix {
@@ -37,7 +33,6 @@
         clear: both;
     }
 }
-
 
 // Generate Color Custom Props
 @mixin generate-color-custom-props ($map: $colors, $prefix: clr) {
@@ -60,7 +55,6 @@
 //% ***************    *************** //
 
 
-
 //% ***************  Colors *************** //
 // Adjust bg color
 @mixin adjustBgColor ($adjustment: darken, $bgColor,$color, $amount: 6%) {
@@ -78,7 +72,6 @@
 //% ***************   *************** //
 
 
-
 //% ***************  Units *************** //
 // Dynamic Viewport Units
 @mixin dvw($value: 100) {
@@ -93,7 +86,6 @@
 //% ***************   *************** //
 
 
-
 //% ***************  Link States *************** //
 // Focus State
 @mixin focus-state($color: color('primary.base')){
@@ -105,7 +97,6 @@
           0 0 4px 4px $color;
     }
 }
-
 
 // Link Underline
 @mixin link-underline($color: currentColor, $origin: center) {
@@ -132,7 +123,6 @@
 //% ***************    *************** //
 
 
-
 //% ***************  Centering  *************** //
 // Center with position //
 @mixin center-pos {
@@ -143,14 +133,12 @@
     transform: translate(-50%, -50%);
 }
 
-
 // Center with margins //
 @mixin center-mar {
     margin-left: auto;
     margin-right: auto;
 }
 //% ***************    *************** //
-
 
 
 //% ***************  Layout Tools *************** //
@@ -167,7 +155,6 @@
     }
 }
 
-
 // Responsive Grid
 @mixin responsive-grid ($size: 35rem, $gap: 2rem) {
     display: grid;
@@ -175,7 +162,6 @@
     gap: $gap;
 }
 //% ***************    *************** //
-
 
 
 //% ***************  Overlays  *************** //
@@ -232,9 +218,7 @@
 //% ***************    *************** //
 
 
-
 //% ***************  Components  *************** //
-
 // Button //
 %btn-standard-props {
     @include transition(all, .4s, ease);
@@ -280,7 +264,6 @@
     }
 }
 
-
 // Card
 @mixin card($bgColor: #fff,$min-height: 20rem, $radius: var(--radius-3), $shadow: var(--shadow-dark)) {
     min-height: $min-height;
@@ -288,4 +271,69 @@
     border-radius: $radius;
     box-shadow: $shadow;
     padding: 2rem 3rem 3.5rem;
+}
+
+// Social Icons 
+@mixin socialIcons($official: false, $officialOnHover: false, $color: getColor(socials), $hoverColor: getColor(socialsHover) ) {
+
+    $socials: facebook,twitter,linkedin,youtube,instagram;
+
+    
+    @if $official {
+
+        @if $officialOnHover {
+            color: $color;
+
+            @each $icon in $socials {
+                @include fillIconsColor(true,$icon);
+            }
+        }
+
+        @else {
+            @each $icon in $socials {
+                @include fillIconsColor(false,$icon);
+            }
+        }
+    }
+
+    @else {
+        color: $color;
+
+        &:hover {
+            color: $hoverColor;
+        }
+    }
+}
+
+@mixin fillIconsColor($hover,$icon) {
+    
+    @if $hover {
+        @if $icon == instagram {
+            &--#{$icon}:hover {
+                background-image: getColor(#{$icon});
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+            }
+        }
+        @else {
+            &--#{$icon}:hover {
+                color: getColor(#{$icon})
+            }
+        }
+    }
+
+    @else {
+        @if $icon == instagram {
+            &--#{$icon} {
+                background-image: getColor(#{$icon});
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+            }
+        }
+        @else {
+            &--#{$icon} {
+                color: getColor(#{$icon})
+            }
+        }
+    }
 }

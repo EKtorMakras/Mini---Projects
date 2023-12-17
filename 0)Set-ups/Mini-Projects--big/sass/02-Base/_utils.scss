@@ -2,18 +2,17 @@
 
 
 //& ******* Generic ******* //
-
 // container
 .container {
-    @include center-mar;
-    @include flex(column);
-    max-width: var(--max-width);
-    min-height: 100vh;
-    padding: 5rem 3rem;
+  @include center-mar;
+  @include flex(column);
+  max-width: var(--max-width);
+  min-height: 100vh;
+  padding: 5rem 3rem;
 
-    @include respond(md) {
-        padding: 0;
-    }
+  @include respond(md) {
+      padding: 0;
+  }
 }
 
 // Break out of a container 
@@ -31,29 +30,6 @@
 // clearfix
 .clearfix {
     @include clearfix;
-}
-
-
-// section set-up
-.section {
-    padding: 5rem 0;
-
-
-    &-center {
-        width: 90vw;
-        @include center-mar;
-        max-width: $max-width;
-
-        @include mq-min(992px) {
-            width: 95vw;
-        }
-    }
-
-
-    &-title {
-        margin-bottom: 4rem;
-        text-align: center;
-    }
 }
 
 
@@ -113,7 +89,6 @@
 
 
 //& ******* Spacing ******* //
-
 $subtractStep: 0.03rem;
 $vwStep: 0.15vw;
 $reduceAdjustment: 0.85;
@@ -121,63 +96,60 @@ $increaseAdjustment: 1.6;
 
 
 @for $i from 1 through 35 {
+  $baseValue: calc(#{$baseGutter} * #{$i});
+  $subtractedValue: calc(#{$baseValue} * #{$reduceAdjustment});
+  $middleValue: calc(#{$subtractedValue}  + (#{$vwStep} * #{$i}));
+  $afterValue: calc(#{$baseValue} * #{$increaseAdjustment});
+  $clampValue: clamp( $baseValue, $middleValue, $afterValue);
 
-    $baseValue: calc(#{$baseGutter} * #{$i});
-    $subtractedValue: calc(#{$baseValue} * #{$reduceAdjustment});
-    $middleValue: calc(#{$subtractedValue}  + (#{$vwStep} * #{$i}));
-    $afterValue: calc(#{$baseValue} * #{$increaseAdjustment});
-    $clampValue: clamp( $baseValue, $middleValue, $afterValue);
+  // Margins
+  .ma-#{$i}{
+      margin: $clampValue;
+  }
+  .mt-#{$i}{
+      margin-top: $clampValue;
+  }
+  .mb-#{$i}{
+      margin-bottom: $clampValue;
+  }
+  .mr-#{$i}{
+      margin-right: $clampValue;
+  }
+  .ml-#{$i}{
+      margin-left: $clampValue;
+  }
+  .mx-#{$i}{
+      margin-inline: $clampValue;
+  }
+  .my-#{$i}{
+      margin-block: $clampValue;
+  }
+  .mx-auto {
+      margin-inline: auto;
+  }
 
-
-    // Margins
-    .ma-#{$i}{
-        margin: $clampValue;
-    }
-    .mt-#{$i}{
-        margin-top: $clampValue;
-    }
-    .mb-#{$i}{
-        margin-bottom: $clampValue;
-    }
-    .mr-#{$i}{
-        margin-right: $clampValue;
-    }
-    .ml-#{$i}{
-        margin-left: $clampValue;
-    }
-    .mx-#{$i}{
-        margin-inline: $clampValue;
-    }
-    .my-#{$i}{
-        margin-block: $clampValue;
-    }
-    .mx-auto {
-        margin-inline: auto;
-    }
-
-
-    // Paddings
-    .pa-#{$i}{
-        padding: $baseValue;
-    }
-    .pt-#{$i}{
-        padding-top: $baseValue;
-    }
-    .pb-#{$i}{
-        padding-bottom: $baseValue;
-    }
-    .pr-#{$i}{
-        padding-right: $baseValue;
-    }
-    .pl-#{$i}{
-        padding-left: $baseValue;
-    }
-    .px-#{$i}{
-        padding-inline: $baseValue;
-    }
-    .py-#{$i}{
-        padding-block: $baseValue;
-    }
+  // Paddings
+  .pa-#{$i}{
+      padding: $baseValue;
+  }
+  .pt-#{$i}{
+      padding-top: $baseValue;
+  }
+  .pb-#{$i}{
+      padding-bottom: $baseValue;
+  }
+  .pr-#{$i}{
+      padding-right: $baseValue;
+  }
+  .pl-#{$i}{
+      padding-left: $baseValue;
+  }
+  .px-#{$i}{
+      padding-inline: $baseValue;
+  }
+  .py-#{$i}{
+      padding-block: $baseValue;
+  }
 }
 
 

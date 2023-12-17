@@ -1,0 +1,127 @@
+@use "01-Abstracts/"as *;
+
+@mixin bg() {
+  background-image: linear-gradient(to right bottom, rgba(color('black'), .3),  rgba(color('black'), .2)), url(../images/bg.jpg);
+  background-repeat: no-repeat;
+  background-position: center center;
+}
+
+
+body {
+  @include bg;
+}
+
+$radius: var(--radius-4);
+
+.card-wrapper {
+  @include bg;
+  height: 66rem;
+  width: 45rem;
+  border: 1px solid #fff;
+  border-radius: $radius;
+  transition: box-shadow 1s;
+  overflow: hidden;
+
+  &:hover {
+    box-shadow: 0 0 30px #fff;
+  }
+
+  &:hover .card {
+    top: 0;
+    transition: top .3s 1.5s;
+  }
+}
+
+.card {
+  // display: none;
+  position: relative;
+  top: -100%;
+  background-image: linear-gradient(to right bottom, rgba(color('primary.base'), .8), rgba(color('secondary.400'), .7));
+  background-color: rgba(color('white'), .7);
+  color: getColor(slate-200);
+  border-radius: $radius;
+  padding-top: 3rem;
+  height: 100%;
+  width: 100%;
+  transition: top .4s;
+  transition-delay: 0;
+
+  &__img {
+    $size: 20rem;
+    height: $size;
+    width: $size;
+    border-radius: 50%;
+    outline: 2px solid #fff;
+    outline-offset: 10px;
+  }
+
+  &__heading {
+    margin-top: 2rem;
+    color: inherit;
+    font-size: fs(head-4);
+    width: 70%;
+    padding: 8px 0;
+    background-image: linear-gradient(to right bottom, rgba(color('primary.base'), .8), rgba(color('secondary.400'), .6));
+    border-radius: var(--radius-4);
+    transform: perspective(1000px) skew(-20deg) rotateY(20deg);
+  }
+
+  &__para {
+    text-align: center;
+    color: inherit;
+    max-width: 65rem;
+    font-size: fs(sm-3);
+
+    i{
+      font-size: 2.4rem;
+      color: rgba(color('primary.100'), .6);
+    }
+  }
+
+  &__social-link {
+    font-size: 2.3rem;
+  }
+
+  &__btn {
+    margin-top: 1rem;
+    @include btn($bgColor: color('secondary.200'));
+  }
+}
+
+
+
+
+
+
+
+
+
+// -------------------------------------------- Comments --------------------------------------------------- //
+
+
+//* ***************************************   Comment  *************************************** //
+//* ***************************************  End Of Comment  *************************************** //
+
+
+//& ********************************  Comment  ******************************** //
+//& ********************************  End Of Comment  ******************************** //
+
+
+//$ *******************  Comment  ******************* $//
+//$ *******************  End Of Comment  ******************* $//
+
+
+//% ***************  Comment  *************** //
+//% ***************  End Of Comment  *************** //
+
+
+//@ ************  Comment  ************ //
+//@ ************  End Of Comment  ************ //
+
+
+//# ********  Comment  ******** //
+//# ********  End Of Comment  ******** //
+
+
+//^ *****  Comment  ***** //
+//^ *****  End Of Comment  ***** //

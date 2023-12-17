@@ -34,9 +34,9 @@ themeBtn.addEventListener('click', () => {
 
 // Functions
 function getCurrentTheme() {
-  let theme = window.matchMedia('(prefers-color-scheme: dark)').matches
+  let prefersDark  = window.matchMedia('(prefers-color-scheme: dark)').matches
   
-  theme = theme ? 'dark' : 'light'
+  let theme = prefersDark ? 'dark' : 'light'
 
   localStorage.getItem('canabrey.theme') ? theme = localStorage.getItem('canabrey.theme') : null;
 

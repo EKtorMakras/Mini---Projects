@@ -4,7 +4,6 @@
 @use 'themes' as *;
 
 
-
 :root {
 
     //@ ********* Colors  *********//
@@ -15,7 +14,6 @@
     @for $i from 1 through 5 {
         --radius-#{$i}: calc(#{$baseRadius} * #{$i});
     }
-
     --pilled: 25rem;
     --circle: 50%;
 

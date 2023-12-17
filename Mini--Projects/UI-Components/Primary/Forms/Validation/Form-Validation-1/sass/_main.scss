@@ -1,0 +1,86 @@
+@use "01-Abstracts/"as *;
+
+
+.form {
+  min-width: 35rem;
+
+  &__title {
+    margin-bottom: 3rem;
+  }
+
+  .input {
+    width: 100%;
+  }
+
+  .input-group {
+
+    &.success {
+      .input {
+        border-color: getColor(success);
+      }
+    }
+
+    &.error {
+      .input{
+        border-color: getColor(error);
+      }
+
+      small {
+        visibility: visible;
+      }
+    }
+
+    small{
+      color: getColor(error);
+      visibility: hidden;
+    }
+  }
+
+  &__btn {
+    width: 100%;
+    padding: 1.3rem 4.5rem;
+    margin: auto;
+    font-size: fs(sm-3);
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+// -------------------------------------------- Comments --------------------------------------------------- //
+
+
+//* ***************************************   Comment  *************************************** //
+//* ***************************************  End Of Comment  *************************************** //
+
+
+//& ********************************  Comment  ******************************** //
+//& ********************************  End Of Comment  ******************************** //
+
+
+//$ *******************  Comment  ******************* $//
+//$ *******************  End Of Comment  ******************* $//
+
+
+//% ***************  Comment  *************** //
+//% ***************  End Of Comment  *************** //
+
+
+//@ ************  Comment  ************ //
+//@ ************  End Of Comment  ************ //
+
+
+//# ********  Comment  ******** //
+//# ********  End Of Comment  ******** //
+
+
+//^ *****  Comment  ***** //
+//^ *****  End Of Comment  ***** //
