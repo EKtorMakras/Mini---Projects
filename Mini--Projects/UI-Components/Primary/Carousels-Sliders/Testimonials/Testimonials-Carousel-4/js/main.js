@@ -9,7 +9,7 @@ let timeout;
 
 
 //  ================ Init ================ //
-document.addEventListener('DOMContentLoaded', initApp());
+document.addEventListener('DOMContentLoaded', initApp);
 
 
 function initApp() { 

@@ -5,7 +5,7 @@ import { dom } from './DOM.js';
 
 
 //  ================ Init ================ //
-document.addEventListener('DOMContentLoaded', initApp());
+document.addEventListener('DOMContentLoaded', initApp);
 
 function initApp() { 
   loadEventListeners();

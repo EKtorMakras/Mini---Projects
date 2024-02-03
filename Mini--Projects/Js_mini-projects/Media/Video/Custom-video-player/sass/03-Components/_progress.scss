@@ -1,0 +1,95 @@
+@use '../01-Abstracts'as *;
+
+$border: 1px solid #000000;
+$box-shadow: 1px 1px 1px #000000, 0px 0px 1px #0d0d0d;
+$height: 36px;
+$width: 16px;
+$border-radius: 3px;
+$background: #ffffff;
+$cursor: pointer;
+
+input[type='range'] {
+	-webkit-appearance: none;
+	width: 100%;
+	background: transparent;
+
+	&::-webkit-slider-thumb {
+		-webkit-appearance: none;
+		border: $border;
+		height: $height;
+		width: $width;
+		border-radius: $border-radius;
+		background: $background;
+		cursor: $cursor;
+		margin-top: -14px;
+		box-shadow: $box-shadow;
+	}
+
+	&:focus {
+		outline: none;
+	}
+
+	&::-ms-track {
+		width: 100%;
+		cursor: $cursor;
+		background: transparent;
+		border-color: transparent;
+		color: transparent;
+	}
+
+	&::-webkit-slider-runnable-track {
+		width: 100%;
+		height: 8.4px;
+		cursor: $cursor;
+		box-shadow: $box-shadow;
+		background: #3071a9;
+		border-radius: 1.3px;
+		border: 0.2px solid #010101;
+	}
+
+	&:focus::-webkit-slider-runnable-track {
+		background: #367ebd;
+	}
+
+	&::-moz-range-track {
+		width: 100%;
+		height: 8.4px;
+		cursor: $cursor;
+		box-shadow: $box-shadow;
+		background: #3071a9;
+		border-radius: 1.3px;
+		border: 0.2px solid #010101;
+	}
+
+	&::-ms-track {
+		width: 100%;
+		height: 8.4px;
+		cursor: $cursor;
+		background: transparent;
+		border-color: transparent;
+		border-width: 16px 0;
+		color: transparent;
+	}
+
+	&::-ms-fill-lower {
+		background: #2a6495;
+		border: 0.2px solid #010101;
+		border-radius: 2.6px;
+		box-shadow: $box-shadow;
+	}
+
+	&:focus::-ms-fill-lower {
+		background: #3071a9;
+	}
+
+	&::-ms-fill-upper {
+		background: #3071a9;
+		border: 0.2px solid #010101;
+		border-radius: 2.6px;
+		box-shadow: $box-shadow;
+	}
+
+	&:focus::-ms-fill-upper {
+		background: #367ebd;
+	}
+}

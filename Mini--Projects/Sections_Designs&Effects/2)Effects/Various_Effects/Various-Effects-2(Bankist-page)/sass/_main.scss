@@ -1,0 +1,364 @@
+@use "01-Abstracts/"as *;
+
+
+//& ********************************  Features  ******************************** //
+.features {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  margin: 0 12rem;
+
+  &__img {
+    width: 100%;
+  }
+
+  &__feature {
+    align-self: center;
+    justify-self: center;
+    width: 70%;
+    font-size: 1.5rem;
+  }
+
+  &__icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: getColor(primary-opacity);
+    height: 5.5rem;
+    width: 5.5rem;
+    border-radius: 50%;
+    margin-bottom: 2rem;
+
+    svg {
+      height: 2.5rem;
+      width: 2.5rem;
+      fill: getColor(primary);
+    }
+  }
+
+  &__header {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+  }
+}
+//& ********************************  End Of Features  ******************************** //
+
+
+//& ********************************  Operations  ******************************** //
+.operations {
+  max-width: 100rem;
+  margin: 12rem auto 0 auto;
+  background-color: #fff;
+
+  &__tab-container {
+    @include flex($justify: center);
+  }
+
+  &__tab {
+    margin-right: 2.5rem;
+    transform: translateY(-50%);
+
+    span {
+      margin-right: 1rem;
+      font-weight: 600;
+      display: inline-block;
+    }
+
+    &--1 {
+      background-color: getColor(secondary);
+
+      &:hover {
+       background-color: getColor(secondary-darker);
+      }
+    }
+
+    &--3 {
+      background-color: getColor(tertiary);
+
+      &:hover {
+       background-color: getColor(tertiary-darker);
+      }
+    }
+
+    &--active {
+      transform: translateY(-66%);
+    }
+  }
+
+  &__content {
+    display: none;
+
+    /* JUST PRESENTATIONAL */
+    font-size: 1.7rem;
+    padding: 2.5rem 7rem 6.5rem 7rem;
+
+    &--active {
+      display: grid;
+      grid-template-columns: 7rem 1fr;
+      column-gap: 3rem;
+      row-gap: 0.5rem;
+    }
+
+    p{
+     grid-column: 2;
+    }
+  }
+
+  &__header {
+    font-size: 2.25rem;
+    font-weight: 500;
+    align-self: center;
+  }
+
+  &__icon {
+    @include flex;
+    height: 7rem;
+    width: 7rem;
+    border-radius: 50%;
+
+    svg {
+      height: 2.75rem;
+      width: 2.75rem;
+    }
+
+    &--1 {
+      background-color: getColor(secondary-opacity);
+
+      svg{
+        fill:getColor(secondary-darker);
+      }
+    }
+
+    &--2 {
+      background-color: getColor(primary-opacity);
+
+      svg{
+        fill:getColor(primary-darker);
+      }
+    }
+
+    &--3 {
+      background-color: getColor(tertiary-opacity);
+
+      svg{
+        fill:getColor(tertiary-darker);
+      }
+    }
+  }
+
+}
+//& ********************************  End Of Operations  ******************************** //
+
+
+//& ********************************  Slider  ******************************** //
+.slider {
+  max-width: 100rem;
+  height: 50rem;
+  margin: 0 auto;
+  position: relative;
+
+  /* IN THE END */
+  overflow: hidden;
+
+  &__btn {
+    @include flex;
+    position: absolute;
+    top: 50%;
+    z-index: 10;
+
+    border: none;
+    background: rgba(255, 255, 255, 0.7);
+    font-family: inherit;
+    color: #333;
+    border-radius: 50%;
+    height: 5.5rem;
+    width: 5.5rem;
+    font-size: 2rem;
+    cursor: pointer;
+
+    &--left {
+      left: 6%;
+      transform: translate(-50%, -50%);
+    }
+
+    &--right {
+      right: 6%;
+      transform: translate(50%, -50%);
+    }
+  }
+}
+
+.slide {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  height: 50rem;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  /* THIS creates the animation! */
+  transition: transform 1s;
+
+  img{
+    /* Only for images that have different size than slide */
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
+
+.dots {
+    position: absolute;
+    bottom: 5%;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+
+    &__dot {
+      border: none;
+      background-color: #b9b9b9;
+      opacity: 0.7;
+      height: 1rem;
+      width: 1rem;
+      border-radius: 50%;
+      margin-right: 1.75rem;
+      cursor: pointer;
+      transition: all 0.5s;
+
+      /* Only necessary when overlying images */
+      /* box-shadow: 0 0.6rem 1.5rem rgba(0, 0, 0, 0.7); */
+
+      &:last-child {
+        margin: 0;
+      }
+
+      &--active {
+        /* background-color: #fff; */
+        background-color: #5a5a5a;
+        opacity: 1;
+      }
+    }
+}
+//& ********************************  End Of Slider  ******************************** //
+
+
+//& ********************************  Testimonials  ******************************** //
+.testimonial {
+  width: 65%;
+  position: relative;
+
+  &::before {
+    content: '\201C';
+    position: absolute;
+    top: -5.7rem;
+    left: -6.8rem;
+    line-height: 1;
+    font-size: 20rem;
+    font-family: inherit;
+    color: getColor(primary);
+    z-index: -1;
+  }
+
+  &__header {
+    font-size: 2.25rem;
+    font-weight: 500;
+    margin-bottom: 1.5rem;
+  }
+
+  &__text {
+    font-size: 1.7rem;
+    margin-bottom: 3.5rem;
+    color: #666;
+  }
+
+  &__author {
+    margin-left: 3rem;
+    font-style: normal;
+
+    display: grid;
+    grid-template-columns: 6.5rem 1fr;
+    column-gap: 2rem;
+  }
+
+  &__photo {
+    grid-row: 1 / span 2;
+    width: 6.5rem;
+    border-radius: 50%;
+  }
+
+  &__name {
+    font-size: 1.7rem;
+    font-weight: 500;
+    align-self: end;
+    margin: 0;
+  }
+
+  &__location {
+    font-size: 1.5rem;
+  }
+}
+
+.section__title--testimonials {
+  margin-bottom: 4rem;
+}
+//& ********************************  End Of Testimonials  ******************************** //
+
+//& ********************************  Sign up  ******************************** //
+.section--sign-up {
+  background-color: #37383d;
+  border-top: none;
+  border-bottom: 1px solid #444;
+  text-align: center;
+  padding: 10rem 3rem;
+
+  .section__header {
+    color: #fff;
+    text-align: center;
+  }
+
+  .section__title {
+    margin-bottom: 6rem;
+  }
+
+  .btn {
+    font-size: 1.9rem;
+    padding: 2rem 5rem;
+  }
+}
+//& ********************************  End Of Sign up  ******************************** //
+
+
+
+
+
+// -------------------------------------------- Comments --------------------------------------------------- //
+
+
+//* ***************************************   Comment  *************************************** //
+//* ***************************************  End Of Comment  *************************************** //
+
+
+//& ********************************  Comment  ******************************** //
+//& ********************************  End Of Comment  ******************************** //
+
+
+//$ *******************  Comment  ******************* $//
+//$ *******************  End Of Comment  ******************* $//
+
+
+//% ***************  Comment  *************** //
+//% ***************  End Of Comment  *************** //
+
+
+//@ ************  Comment  ************ //
+//@ ************  End Of Comment  ************ //
+
+
+//# ********  Comment  ******** //
+//# ********  End Of Comment  ******** //
+
+
+//^ *****  Comment  ***** //
+//^ *****  End Of Comment  ***** //

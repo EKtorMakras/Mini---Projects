@@ -7,7 +7,7 @@ let currentChecked = 1;
 
 
 //  ================ Init ================ //
-document.addEventListener('DOMContentLoaded', initApp());
+document.addEventListener('DOMContentLoaded', initApp);
 
 function initApp() { 
   loadEventListeners();

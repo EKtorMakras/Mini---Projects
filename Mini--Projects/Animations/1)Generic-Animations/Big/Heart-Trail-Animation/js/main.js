@@ -6,7 +6,7 @@ import { randomNumberBetween } from './utils.js';
 
 
 //  ================ Init ================ //
-document.addEventListener('DOMContentLoaded', initApp());
+document.addEventListener('DOMContentLoaded', initApp);
 
 
 function initApp() { 
