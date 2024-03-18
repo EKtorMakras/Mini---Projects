@@ -1,18 +1,13 @@
 @use 'sass:math';
 
-
 //& ******* Custom props ******* //
-
 // Return custom prop with prefix
 @function getColor($name, $prefix: clr) {
     @return var(--#{$prefix}-#{$name});
 }
 
 
-
-
 //& ******* Px Conversions ******* //
-
 // Convert px to em
 @function em($pixels, $context: 16) {
     @return (math.div($pixels, $context)) * 1em;
@@ -25,13 +20,9 @@
 }
 
 
-
-
 //& ******* Other ******* //
-
 // Separates string to arguments by delimiter
 @function str-explode($string, $delimiter: '') {
-
     @if type-of($string) !='string' {
         @error 'The argument $string: `#{$string}` is of incorrect type: `#{type-of($string)}`. Type of `String` is required!';
     }
@@ -39,7 +30,6 @@
     @else if type-of($delimiter) !='string' {
         @error 'The argument $string: `#{$string}` is of incorrect type: `#{type-of($string)}`. Type of `String` is required!';
     }
-
 
     $result: ();
     $running: true;
@@ -72,7 +62,6 @@
 
 // Get values of nested map
 @function deep-map-get($map, $keys...) {
-
     @if type-of($map) !='map' {
         @error "The argument $map: '#{$map}' is of incorrect type: #{type-of($map)}.Type of 'map' is required.";
     }
@@ -83,7 +72,6 @@
 
     @return $map;
 }
-
 
 
 @function colorTest($color-name, $color-variant: null, $true-val: false) { //https://codepen.io/jakealbaugh/post/css4-variables-and-sass

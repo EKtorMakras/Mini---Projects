@@ -1,26 +1,23 @@
-@use 'abstracts'as *;
-@use 'base'as *;
-
+@use '../01-Abstracts'as *;
 
 //* -------- Generic -------- * //
-
-
+body {
+    padding: 3rem;
+}
 
 .heading {
 
     &--main {
         text-align: center;
-        margin-bottom: 5rem;
+        margin-bottom: 3rem;
+        margin-top: 0;
         padding-block: 2rem;
-
 
         & span.part {
             font-size: 3.2rem;
             vertical-align: middle;
             text-transform: capitalize;
         }
-
-
     }
 }
 
@@ -32,20 +29,18 @@
     row-gap: 8rem;
 }
 
-
 .project {
     padding: 2rem 2.5rem;
     background-color: #fff;
-    @include flex;
-    flex-direction: column;
+    @include flex(column, $justify:start, $align:center);
     gap: 2rem;
     min-height: 35rem;
 
-
     &-title {
+        font-size: 2.5rem;
         text-transform: capitalize;
         text-align: center;
-        // margin-bottom: 1rem;
+        word-break: break-all;
 
         &::after {
             content: '';
@@ -57,10 +52,9 @@
             margin-top: 1.5rem;
         }
 
-
         &-comment {
             font-size: 1.5rem;
-            color: var(--clr-grey-dark-4);
+            color: getColor(gray-blue-4);
             line-height: 2;
             vertical-align: middle;
             display: inline-block;
@@ -68,23 +62,21 @@
         }
     }
 
-
     &-comment {
-        color: var(--clr-grey-light-2);
+        color: getColor(slate-400);
         text-align: center;
         font-style: italic;
         font-size: 1.8rem;
     }
 
-
     &-l {
         grid-column: 1/-1;
+        min-height: 45rem;
 
         @include respond(desktop) {
             grid-column: span 2;
         }
     }
-
 
     &-xl {
         grid-column: 1/-1;
@@ -92,19 +84,18 @@
         position: relative;
         left: 50%;
         transform: translateX(-50%);
+        min-height: 60rem;
     }
 }
-
 
 .separator {
     grid-column: 1/-1;
     text-align: center;
     overflow: hidden;
     font-size: fs(lg-3);
-    color: var(--clr-grey-light-1);
+    color: getColor(slate-500);
     margin-top: 6rem;
     text-transform: capitalize;
-
 
     &::before,
     &::after {
@@ -113,10 +104,9 @@
         vertical-align: middle;
         height: 1.2px;
         width: 45%;
-        background-color: var(--clr-grey-light-1);
+        background-color: getColor(slate-500);
         position: relative;
     }
-
 
     &::before {
         margin-left: -50%;
@@ -128,10 +118,9 @@
         left: 2rem;
     }
 
-
     &-comment {
         font-size: 1.5rem;
-        color: var(--clr-grey-dark-4);
+        color: getColor(gray-blue-4);
         line-height: 2;
         vertical-align: middle;
         display: inline-block;
@@ -139,5 +128,10 @@
     }
 }
 
-
+[class$="__bg"] {
+    @include flex;
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
 //* --------  -------- * //

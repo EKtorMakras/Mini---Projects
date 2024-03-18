@@ -1,28 +1,22 @@
 @use '../01-Abstracts'as *;
 
-
 //* -------- Generic -------- * //
 body {
     padding: 3rem;
 }
 
-
 .heading {
-
     &--main {
         text-align: center;
         margin-bottom: 3rem;
         margin-top: 0;
         padding-block: 2rem;
 
-
         & span.part {
             font-size: 3.2rem;
             vertical-align: middle;
             text-transform: capitalize;
         }
-
-
     }
 }
 
@@ -34,15 +28,12 @@ body {
     row-gap: 8rem;
 }
 
-
 .project {
     padding: 2rem 2.5rem;
     background-color: #fff;
-    display: flex;
-    flex-direction: column;
+    @include flex(column, $justify:start, $align:center);
     gap: 2rem;
     min-height: 35rem;
-
 
     &-title {
         font-size: 2.5rem;
@@ -60,7 +51,6 @@ body {
             margin-top: 1.5rem;
         }
 
-
         &-comment {
             font-size: 1.5rem;
             color: getColor(gray-blue-4);
@@ -71,14 +61,12 @@ body {
         }
     }
 
-    
     &-comment {
         color: getColor(slate-400);
         text-align: center;
         font-style: italic;
         font-size: 1.8rem;
     }
-
 
     &-l {
         grid-column: 1/-1;
@@ -88,7 +76,6 @@ body {
             grid-column: span 2;
         }
     }
-
 
     &-xl {
         grid-column: 1/-1;
@@ -100,7 +87,6 @@ body {
     }
 }
 
-
 .separator {
     grid-column: 1/-1;
     text-align: center;
@@ -109,7 +95,6 @@ body {
     color: getColor(slate-500);
     margin-top: 6rem;
     text-transform: capitalize;
-
 
     &::before,
     &::after {
@@ -122,7 +107,6 @@ body {
         position: relative;
     }
 
-
     &::before {
         margin-left: -50%;
         right: 2rem;
@@ -133,7 +117,6 @@ body {
         left: 2rem;
     }
 
-
     &-comment {
         font-size: 1.5rem;
         color: getColor(gray-blue-4);
@@ -143,7 +126,6 @@ body {
         text-transform: none;
     }
 }
-
 
 [class$="__bg"] {
     @include flex;

@@ -1,9 +1,7 @@
 @use "functions"as *;
 
-
 //& **********************************  Colors  ********************************** //
 $colors: ( 
-
     //% ***************  General  *************** //
     "black": #000,
     "white": #fff,
@@ -17,11 +15,9 @@ $colors: (
     'error':#d32752, 
 
     //% ***************    *************** //
-    
 
     //% ***************  Gray  *************** //
     'gray': ( 
-
         /* General ones */
         "generic-1": #999,
         "generic-2": #777,
@@ -184,11 +180,9 @@ $colors: (
     "rose-800": #9f1239,
     "rose-900": #881337,
 
-
     //@ ***************************** Project Colors *****************************//
     //# ******** Primary ******** //
     primary: ( 
-
     "base": hsl(173, 58%, 39%),
 
     // Light Shades
@@ -209,7 +203,6 @@ $colors: (
 
     //# ******** Secondary  ******** //
     secondary: ( 
-
     "base": hsl(10, 58%, 39%),
 
     // Light Shades
@@ -226,27 +219,19 @@ $colors: (
     "800": hsl(10, 59%, 20%),
     "900": hsl(10, 58%, 16%),
     ),
-
     //@ *****************************   ***************************** //
 );
 
-
-// Get Color Function
 @function color($key, $map: $colors) {
-
     $keys: str-explode($key, '.');
-
     @return deep-map-get($map, $keys...);
 }
 //& **********************************  End Of Colors  ********************************** //
 
 
-
-
 //& **********************************  Fonts  ********************************** //
 //% ***************  Font-Size  *************** //
 $font-sizes: ( 
-
     // Text
     "sm-1": clamp(1.2rem, 1.1rem + 0.3vw, 1.6rem),
     "sm-2": clamp(1.45rem, 1.2rem + 0.3vw, 1.8rem),
@@ -267,7 +252,6 @@ $font-sizes: (
     "head-xxl": 12rem,
 );
 
-
 @function fs($font-size) {
     @return map-get($font-sizes, $font-size);
 }
@@ -285,7 +269,6 @@ $font-weights: (
     "black": 900
 );
 
-
 @function fw($font-weight-style) {
     @return map-get($font-weights, $font-weight-style);
 }
@@ -302,10 +285,8 @@ sans-serif;
 //& **********************************  End Of Fonts  ********************************** //
 
 
-
 //& **********************************  Shadows  ********************************** //
 $shadows: ( 
-
     // Small
     sm-1: 0 0.2rem 0.5rem rgba(color('black'), 0.05),
     sm-2: 0 0.3rem 0.8rem rgba(color('black'), 0.05),
@@ -326,7 +307,6 @@ $shadows: (
     @return map-get($shadows, $shadow);
 }
 //& **********************************  End Of Shadows  ********************************** //
-
 
 
 //& **********************************  Other  ********************************** //

@@ -1,7 +1,5 @@
 @use 'variables' as *;
 
-
-
 //% ***************  Light Theme  *************** //
 $colors-light: (
 
@@ -9,7 +7,6 @@ $colors-light: (
     'title': color('gray.blue-5'),
     'bg': color('slate-50')
 );
-
 
 
 //% ***************  Dark Theme  *************** //

@@ -1,0 +1,54 @@
+body {
+  height: 100vh;
+  color: #fff;
+  background-color: rgb(25, 25, 35);
+}
+
+button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  margin: 2em;
+  float: right;
+
+  i {
+  font-size: 1.6rem;
+  color: #fff;
+  }
+}
+
+nav {
+  width: 30%;
+  left: auto;
+  bottom: auto;
+  border: none;
+  height: 100vh;
+  background-color: rgb(36, 36, 52);
+  translate: 100% 0;
+  transition: translate .4s ease-in, display .4s ease-out allow-discrete;
+
+  &:popover-open {
+    translate: 0 0;
+
+    @starting-style {
+      translate: 100% 0;
+    }
+  }
+}
+
+ul {
+  margin-top: 7rem;
+
+  li {
+    padding: .5em 0;
+
+    a {
+      font-size: 1.5rem;
+      color: #fff;
+
+      &:hover {
+        color: #bababa;
+      }
+    }
+  }
+}

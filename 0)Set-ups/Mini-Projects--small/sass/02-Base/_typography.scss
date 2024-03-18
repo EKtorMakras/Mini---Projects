@@ -1,6 +1,5 @@
 @use '../01-Abstracts'as *;
 
-
 body {
     font-family: $ff-primary;
     font-size: fs(rg);
@@ -8,14 +7,12 @@ body {
     line-height: $lineHeightText;
 }
 
-
 p {
     font-size: fs(rg);
     color: getColor(text);
     max-width: $paraMaxWidth;
     letter-spacing: var(--letterSpacing-2);
 }
-
 
 //^ --- Headings --- //
 h1,

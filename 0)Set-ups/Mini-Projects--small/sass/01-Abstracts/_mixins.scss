@@ -4,13 +4,11 @@
 @use 'themes' as *;
 
 
-
 //% ***************  General  *************** //
 // Transition
 @mixin transition($property:all, $time:.3s, $function:ease-in-out) {
     transition: $property $time $function;
 }
-
 
 // Bg-Image
 @mixin bg-image($image) {
@@ -20,12 +18,10 @@
     background-repeat: no-repeat;
 }
 
-
 // Gradient
 @mixin gradient ($color1,$color2, $direction: to right bottom) {
     background-image: linear-gradient($direction, getColor($color1), getColor($color2));
 }
-
 
 // Clearfix
 @mixin clearfix {
@@ -38,12 +34,9 @@
     }
 }
 
-
 // Generate Color Custom Props
 @mixin generate-color-custom-props ($map: $colors, $prefix: clr) {
-
     @each $color,$shades in $map{
-
         @if type-of($shades)=='map' {
 
             @each $shade,
@@ -58,7 +51,6 @@
     }
 }
 //% ***************    *************** //
-
 
 
 //% ***************  Colors *************** //
@@ -78,7 +70,6 @@
 //% ***************   *************** //
 
 
-
 //% ***************  Units *************** //
 // Dynamic Viewport Units
 @mixin dvw($value: 100) {
@@ -93,11 +84,9 @@
 //% ***************   *************** //
 
 
-
 //% ***************  Link States *************** //
 // Focus State
 @mixin focus-state($color: color('primary.base')){
-
     &:focus-visible {
         outline: 3px solid transparent;
         outline-offset: 4px;
@@ -132,7 +121,6 @@
 //% ***************    *************** //
 
 
-
 //% ***************  Centering  *************** //
 // Center with position //
 @mixin center-pos {
@@ -143,14 +131,12 @@
     transform: translate(-50%, -50%);
 }
 
-
 // Center with margins //
 @mixin center-mar {
     margin-left: auto;
     margin-right: auto;
 }
 //% ***************    *************** //
-
 
 
 //% ***************  Layout Tools *************** //
@@ -177,7 +163,6 @@
 //% ***************    *************** //
 
 
-
 //% ***************  Overlays  *************** //
 // Pseudo element overlay
 @mixin pseudo ($loc: before, $content: '', $bgColor: rgba(color('black'),.3)) {
@@ -198,7 +183,7 @@
 }
 
 // Cover parent element
-@mixin cover ($radius: 0){
+@mixin cover ($radius: inherit){
     position: absolute;
     width: 100%;
     height: 100%;
@@ -208,7 +193,7 @@
 }
 
 // Darken Overlay
-@mixin darkenOverlay ($bg: rgb(0,0,0), $opacity: 0.15, $radius:0) {
+@mixin darkenOverlay ($bg: rgb(0,0,0), $opacity: 0.15, $radius: inherit) {
     position: relative;
     isolation: isolate;
 
@@ -232,9 +217,7 @@
 //% ***************    *************** //
 
 
-
 //% ***************  Components  *************** //
-
 // Button //
 %btn-standard-props {
     @include transition(all, .4s, ease);
@@ -249,19 +232,15 @@
 }
 
 @mixin btn($bgColor: color('primary.base'), $textColor: color('gray.50'),$padding: 1rem 2rem, $fontSize: fs(sm-2), $adjustment: darken, $type: normal){
-
     &,
     &:link,
     &:visited {
-
         @extend %btn-standard-props;
         @include focus-state($bgColor);
 
         padding: $padding;
         color: $textColor;
-
         font-size: $fontSize;
-
 
         @if $type == normal {
             @include adjustBgColor($adjustment, $bgColor, $textColor);
@@ -279,7 +258,6 @@
         }
     }
 }
-
 
 // Card
 @mixin card($bgColor: #fff,$min-height: 20rem, $radius: var(--radius-3), $shadow: var(--shadow-dark)) {

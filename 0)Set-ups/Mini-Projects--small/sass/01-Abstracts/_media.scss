@@ -10,16 +10,11 @@ $break-points: (
     "xxl": em(1800),
 );
 
-
 @function break-points($break-point-limit) {
     @return map-get($break-points, $break-point-limit);
 }
 
-
-
 //@ ************  All Widths  ************ //
-
-
 @mixin mq-min ($width) {
     @media screen and (min-width:$width) {
         @content;
@@ -37,22 +32,17 @@ $break-points: (
         @content;
     }
 }
-
 //@ ************    ************ //
 
 
-
 //@ ************  Custom Widths  ************ //
-
 @mixin respond($breakpoint) {
-
     // 400px
     @if $breakpoint == xs {
         @media screen and (max-width:break-points(xs)) {
             @content;
         }
     }
-
 
     // 600px
     @if $breakpoint == sm {
@@ -61,14 +51,12 @@ $break-points: (
         }
     }
 
-
     // 800px
     @if $breakpoint == md {
         @media screen and (max-width:break-points(md)) {
             @content;
         }
     }
-
 
     // 1000px
     @if $breakpoint == lg {
@@ -77,14 +65,12 @@ $break-points: (
         }
     }
 
-
     // 1300px
     @if $breakpoint == xl {
         @media screen and (min-width:break-points(xl)) {
             @content;
         }
     }
-
 
     // 1800px
     @if $breakpoint == xxl {
@@ -93,5 +79,4 @@ $break-points: (
         }
     }
 }
-
 //@ ************    ************ //

@@ -1,6 +1,5 @@
 @use '../01-Abstracts'as *;
 
-
 //& ******* Generic ******* //
 // container
 .container {
@@ -38,7 +37,6 @@
 .section {
     padding: 5rem 0;
 
-
     &-center {
         width: 90vw;
         @include center-mar;
@@ -49,13 +47,11 @@
         }
     }
 
-
     &-title {
         margin-bottom: 4rem;
         text-align: center;
     }
 }
-
 
 //& ******* Visibility ******* //
 .hidden {
@@ -74,7 +70,6 @@
     display: none !important;
 }
 
-
 //& ******* Colored ******* //
 .error {
     color: getColor(slate-50);
@@ -82,7 +77,6 @@
     padding: 4px 8px;
     border-radius: var(--radius-2);
 }
-
 
 //& ******* Radius ******* //
 .sharp {
@@ -101,7 +95,6 @@
     border-radius: var(--circle) !important;
 }
 
-
 //& ******* Shadows ******* //
 .shadow-light {
     box-shadow: var(--shadow-light) !important;
@@ -111,22 +104,18 @@
     box-shadow: var(--shadow-dark) !important;
 }
 
-
 //& ******* Spacing ******* //
 $subtractStep: 0.03rem;
 $vwStep: 0.15vw;
 $reduceAdjustment: 0.85;
 $increaseAdjustment: 1.6;
 
-
 @for $i from 1 through 35 {
-
     $baseValue: calc(#{$baseGutter} * #{$i});
     $subtractedValue: calc(#{$baseValue} * #{$reduceAdjustment});
     $middleValue: calc(#{$subtractedValue}  + (#{$vwStep} * #{$i}));
     $afterValue: calc(#{$baseValue} * #{$increaseAdjustment});
     $clampValue: clamp( $baseValue, $middleValue, $afterValue);
-
 
     // Margins
     .ma-#{$i}{
@@ -154,7 +143,6 @@ $increaseAdjustment: 1.6;
         margin-inline: auto;
     }
 
-
     // Paddings
     .pa-#{$i}{
         padding: $baseValue;
@@ -179,7 +167,6 @@ $increaseAdjustment: 1.6;
     }
 }
 
-
 //$ **************** Media Based Utils  ****************$//
 $text-align-values: left, right, justify, center;
 
@@ -189,7 +176,6 @@ $text-align-values: left, right, justify, center;
       text-align: $val;
   }
 }
-
 
 //& ******* Xs Breakpoint ******* //
 @include respond(xs) {
@@ -202,7 +188,6 @@ $text-align-values: left, right, justify, center;
   }
 }
 
-
 //& ******* Sm Breakpoint ******* //
 @include respond(sm) {
 
@@ -213,7 +198,6 @@ $text-align-values: left, right, justify, center;
     }
   }
 }
-
 
 //& ******* Md Breakpoint ******* //
 @include respond(md) {
@@ -226,7 +210,6 @@ $text-align-values: left, right, justify, center;
   }
 }
 
-
 //& ******* Lg Breakpoint ******* //
 @include respond(lg) {
 
@@ -237,7 +220,6 @@ $text-align-values: left, right, justify, center;
     }
   } 
 }
-
 
 //& ******* Xl Breakpoint ******* //
 @include respond(xl) {

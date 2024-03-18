@@ -1,18 +1,15 @@
 @use '../01-Abstracts'as *;
 
 
-
 body {
     overflow-x: hidden;
     background-color: getColor(bg);
     transition: all .3s ease-in-out;
 }
 
-
 ul {
     list-style-type: none;
 }
-
 
 a {
     display: inline-block;
@@ -20,13 +17,11 @@ a {
     transition: $transition;
 }
 
-
 img,picture,svg,video {
     max-width: 100%;
     display: block;
     object-fit: cover;
 }
-
 
 input,textarea,select,button {
     font: inherit;
@@ -34,7 +29,6 @@ input,textarea,select,button {
     border: none;
     outline: none;
 }
-
 
 button,
 input[type="submit"] {

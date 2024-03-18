@@ -486,4 +486,39 @@ h4 {
 .clippedCard2__box-text {
   opacity: 0;
   transition: all 0.3s ease;
+}
+
+.clippedCard3__box {
+  background-color: #07daa5;
+  padding: 1em;
+  border-radius: 10px;
+  width: 300px;
+  clip-path: circle(10% at 90% 20%);
+  transition: all 0.5s ease-in-out;
+  position: relative;
+  cursor: pointer;
+}
+.clippedCard3__box span {
+  color: #fff;
+  font-size: 2.5rem;
+  font-weight: bold;
+  transition: color 0.5s;
+  position: absolute;
+  top: 20%;
+  left: 90%;
+  transform: translate(-50%, -50%);
+}
+.clippedCard3__box-text, .clippedCard3__box-title {
+  color: #fff;
+  visibility: hidden;
+}
+.clippedCard3__box:hover span {
+  color: transparent;
+}
+.clippedCard3__box:hover {
+  clip-path: circle(75%);
+  background-color: #00b6ff;
+}
+.clippedCard3__box:hover .clippedCard3__box-text, .clippedCard3__box:hover .clippedCard3__box-title {
+  visibility: visible;
 }/*# sourceMappingURL=style.css.map */
