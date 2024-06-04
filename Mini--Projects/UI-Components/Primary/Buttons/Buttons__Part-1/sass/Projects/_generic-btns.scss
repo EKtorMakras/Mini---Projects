@@ -1,200 +1,165 @@
-@use '../Abstracts' as *;
+@use "../Abstracts" as *;
 
+//$ --------------- genericBtn1 --------------- $//
+.genericBtn1 {
+  &__btn {
+    background-color: var(--clr-grey-light-9);
+    padding: 1.5rem 3.5rem;
+    border: 1.5px solid #e1332d;
+    border-radius: 0;
+    transition: all 0.3s ease-in;
+  }
 
-//$ --------------- GenericBtn1 --------------- $//
+  &__text {
+    color: #e1332d;
+    font-size: 2rem;
+    font-weight: 300;
+    text-transform: uppercase;
+    transition: all 0.3s ease-in;
+    letter-spacing: -0.2px !important;
+  }
 
-.GenericBtn1 {
+  &__btn:hover {
+    border: 3px solid #e1332d;
+    background-color: #d8dde2;
+  }
 
-    &__btn {
-        background-color: var(--clr-grey-light-9);
-        padding: 1.5rem 3.5rem;
-        border: 1.5px solid #e1332d;
-        border-radius: 0;
-        transition: all .3s ease-in;
+  &__btn:hover &__text {
+    letter-spacing: 6px !important;
+    font-weight: 700;
+  }
+}
+//$ --------------- End Of genericBtn1 --------------- $//
+
+//$ --------------- genericBtn2 --------------- $//
+.genericBtn2 {
+  &__btn {
+    background-color: #101031;
+    padding: 1.5rem 3.5rem;
+    border: 1px solid #270e31;
+    transition: all 0.5s linear;
+
+    &::before {
+      content: "Hover Me";
+      @include pseudo;
+      @include center-flex;
+      background-color: #a5be72;
+      color: #270e31;
+      font-size: 2rem;
     }
 
-
-    &__text {
-        color: #e1332d;
-        font-size: 2rem;
-        font-weight: 300;
-        text-transform: uppercase;
-        transition: all .3s ease-in;
-        letter-spacing: -.2px !important;
+    &::after {
+      content: "Hover Me";
+      @include pseudo;
+      @include center-flex;
+      background-color: #a5be72;
+      color: #270e31;
+      font-size: 2rem;
+      transform: translateX(-100%) translateY(100%);
     }
 
-    &__btn:hover {
-        border: 3px solid #e1332d;
-        background-color: #d8dde2;
+    &:hover::before {
+      transform: translate(100%, -100%);
     }
 
-    &__btn:hover &__text {
-        letter-spacing: 6px !important;
-        font-weight: 700;
+    &:hover::after {
+      transform: translate(0, 0);
     }
+  }
+
+  &__text {
+    color: transparent;
+    font-size: 2rem;
+  }
 }
 
-//$ --------------- End Of GenericBtn1 --------------- $//
+//$ --------------- End Of genericBtn2 --------------- $//
 
+//$ --------------- genericBtn3 --------------- $//
+.genericBtn3 {
+  &__btn {
+    background-color: #776d6d;
+    border: 2px solid #ff0;
 
-
-//$ --------------- GenericBtn2 --------------- $//
-
-.GenericBtn2 {
-
-    &__btn {
-        background-color: #101031;
-        padding: 1.5rem 3.5rem;
-        border: 1px solid #270e31;
-        transition: all .5s linear;
-
-
-
-        &::before {
-            content: 'Hover Me';
-            @include pseudo;
-            @include center-flex;
-            background-color: #a5be72;
-            color: #270e31;
-            font-size: 2rem;
-        }
-
-
-        &::after {
-            content: 'Hover Me';
-            @include pseudo;
-            @include center-flex;
-            background-color: #a5be72;
-            color: #270e31;
-            font-size: 2rem;
-            transform: translateX(-100%) translateY(100%);
-        }
-
-
-        &:hover::before {
-            transform: translate(100%, -100%);
-        }
-
-        &:hover::after {
-            transform: translate(0, 0);
-        }
+    &::before {
+      content: "Button";
+      @include pseudo;
+      @include center-flex;
+      text-transform: uppercase;
+      background-color: #333;
+      color: #ff0;
     }
 
-
-    &__text {
-        color: transparent;
-        font-size: 2rem;
+    &::after {
+      content: "Button";
+      @include pseudo;
+      @include center-flex;
+      left: -100%;
+      text-transform: uppercase;
+      background-color: #333;
+      color: #ff0;
+      transform: scale(0) rotateY(0);
+      opacity: 0;
     }
 
+    &:hover::before {
+      left: 100%;
+      transform: scale(0) rotateY(360deg);
+      opacity: 0;
+    }
 
+    &:hover::after {
+      left: 0;
+      transform: scale(1) rotateY(360deg);
+      opacity: 1;
+    }
+  }
+
+  &__text {
+    color: transparent;
+    text-transform: uppercase;
+  }
 }
-
-//$ --------------- End Of GenericBtn2 --------------- $//
-
-
-
-//$ --------------- GenericBtn3 --------------- $//
-
-.GenericBtn3 {
-
-    &__btn {
-        background-color: #776d6d;
-        border: 2px solid #ff0;
-
-
-        &::before {
-            content: 'Button';
-            @include pseudo;
-            @include center-flex;
-            text-transform: uppercase;
-            background-color: #333;
-            color: #ff0;
-        }
-
-
-        &::after {
-            content: 'Button';
-            @include pseudo;
-            @include center-flex;
-            left: -100%;
-            text-transform: uppercase;
-            background-color: #333;
-            color: #ff0;
-            transform: scale(0) rotateY(0);
-            opacity: 0;
-        }
-
-
-        &:hover::before {
-            left: 100%;
-            transform: scale(0) rotateY(360deg);
-            opacity: 0;
-        }
-
-        &:hover::after {
-            left: 0;
-            transform: scale(1) rotateY(360deg);
-            opacity: 1;
-        }
-    }
-
-
-    &__text {
-        color: transparent;
-        text-transform: uppercase;
-    }
-
-
-}
-
-//$ --------------- End Of GenericBtn3 --------------- $//
-
-
+//$ --------------- End Of genericBtn3 --------------- $//
 
 //$ --------------- shakingButton1 --------------- $//
-
 .shakingButton1 {
+  $clr-primary: #caca9b;
 
-    $clr-primary: #caca9b;
+  .btn-container {
+    background-color: #29254d;
+  }
 
-    .btn-container {
-        background-color: #29254d;
+  &__btn {
+    background-color: transparent;
+    border: 1px solid #fff;
+
+    &:hover {
+      border-color: $clr-primary;
+      animation: shakingButton1 0.3s linear 1;
     }
 
-    &__btn {
-        background-color: transparent;
-        border: 1px solid #fff;
+    &:hover p {
+      color: $clr-primary;
+    }
+  }
 
-        &:hover {
-            border-color: $clr-primary;
-            animation: shakingButton1 .3s linear 1;
-        }
+  &__text {
+    color: #fff;
+  }
 
-        &:hover p{
-            color: $clr-primary;
-        }
+  @keyframes shakingButton1 {
+    33% {
+      transform: rotate(10deg);
     }
 
-
-    &__text {
-        color: #fff;
+    66% {
+      transform: rotate(-10deg);
     }
 
-
-    @keyframes shakingButton1 {
-
-        33% {
-            transform: rotate(10deg);
-        }
-
-        66% {
-            transform: rotate(-10deg);
-        }
-
-        100% {
-            transform: rotate(10deg);
-        }
+    100% {
+      transform: rotate(10deg);
     }
+  }
 }
-
 //$ --------------- End Of shakingButton1 --------------- $//

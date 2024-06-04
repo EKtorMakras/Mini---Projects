@@ -1,34 +1,22 @@
 @use 'sass:math';
 
-
 //* ************************************   Functions  ************************************ //
-
 // Convert px to em
 @function em($pixels, $context: 16) {
     @return (math.div($pixels, $context)) * 1em;
 }
 
-
 // Convert px to rem
 @function rem($pixels, $context: 16) {
     @return (math.div($pixels, $context)) * 1rem;
 }
-
 //* ************************************   End of Functions  ************************************ //
 
 
-
-
 //* ***************************************   Variables  *************************************** //
-
-
 //& ********************************  Colors  ******************************** //
-
 $colors: ( //
-
-
     //% ***************  General  *************** //
-
     "black-1": #000,
     "white-1": #fff,
 
@@ -37,13 +25,10 @@ $colors: ( //
 
     "green-dark": #0f5132,
     "green-light": #d1e7dd,
-
     //% ***************    *************** //
 
 
-
     //% ***************  Shades of Grey  *************** //
-
     /* General ones */
     "grey-generic-1": #777,
     "grey-generic-2": #999,
@@ -72,9 +57,7 @@ $colors: ( //
     //% ***************    *************** //
 
 
-
     //% ***************  Primary  *************** //
-
     "primary": hsl(173, 58%, 39%),
 
     // Light Shades
@@ -95,17 +78,11 @@ $colors: ( //
 @function color($color) {
     @return map-get($colors, $color);
 }
-
 //& ********************************  End Of Colors  ******************************** //
 
 
-
-
 //& ********************************  Fonts  ******************************** //
-
-
 //% ***************  Font-Size  *************** //
-
 $font-sizes: ( // Text
     "sm-1": calc(1.1rem + 0.2vw),
     "sm-2": calc(1.2rem + 0.3vw),
@@ -125,13 +102,10 @@ $font-sizes: ( // Text
 @function fs($font-size-style) {
     @return map-get($font-sizes, $font-size-style);
 }
-
 //% ***************    *************** //
 
 
-
 //% ***************  Font-Weight  *************** //
-
 $font-weights: ( //
     "thin": 100,
     "light": 300,
@@ -143,29 +117,21 @@ $font-weights: ( //
 @function fw($font-weight-style) {
     @return map-get($font-weights, $font-weight-style);
 }
-
 //% ***************    *************** //
 
 
-
 //% ***************  Font-Family  *************** //
-
 $ff-primary: "Lato",
 sans-serif;
 $ff-secondary: Arial,
 Helvetica,
 sans-serif;
-
 //% ***************    *************** //
-
-
 //& ********************************  End Of Fonts  ******************************** //
 
 
 
-
 //& ********************************  Shadows  ******************************** //
-
 $shadows: ( //
     sm-1: 0 0.125rem 0.25rem rgba(color(black-1), 0.075),
     sm-2: 0 0.15rem 0.28rem rgba(color(black-1), 0.1),
@@ -184,15 +150,11 @@ $shadows: ( //
 //& ********************************  End Of Shadows  ******************************** //
 
 
-
-
 //& ********************************  Other  ******************************** //
-
 $spacing: 2.5px;
 $radius: 3px;
-$transition: all 0.3s ease;
+$transition: all 0.5s ease;
 $max-width: em(1600);
-
 //& ********************************  End Of Other  ******************************** //
 
 
@@ -200,20 +162,12 @@ $max-width: em(1600);
 
 
 
-
-
-
-
 //* *****************************************   Mixins  ***************************************** //
-
-
 //% ***************  General  *************** //
-
 // Transition
 @mixin transition($property:all, $time:.3s, $function:ease-in-out) {
     transition: $property $time $function;
 }
-
 
 // Flexbox
 @mixin flex($direction:row, $justifycontent:center, $alignitems:center) {

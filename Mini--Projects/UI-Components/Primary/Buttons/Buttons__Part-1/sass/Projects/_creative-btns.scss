@@ -1,248 +1,205 @@
-@use '../Abstracts'as *;
+@use "../Abstracts" as *;
 
 //$ --------------- creativeBtn1 --------------- $//
-
 .creativeBtn1 {
+  &__btn {
+    background-color: #be9902;
+    overflow: visible;
 
-
-    &__btn {
-        background-color: #be9902;
-        overflow: visible;
-
-
-        &::before {
-            content: 'Button';
-            @include pseudo;
-            @include center-flex;
-            background-color: rgb(0, 97, 0);
-            color: var(--clr-grey-light-9);
-            transform: rotateX(270deg);
-            transform-origin: bottom;
-        }
-
-
-        &::after {
-            content: 'Button';
-            @include pseudo;
-            @include center-flex;
-            background-color: rgb(165, 0, 0);
-            color: var(--clr-grey-light-9);
-            transform: rotateX(270deg);
-            transform-origin: top;
-            transition-delay: .2s;
-        }
-
-
-        &:hover::before {
-            transform: rotateX(0);
-        }
-
-        &:hover::after {
-            transform: rotateX(0);
-        }
+    &::before {
+      content: "Button";
+      @include pseudo;
+      @include center-flex;
+      background-color: rgb(0, 97, 0);
+      color: var(--clr-grey-light-9);
+      transform: rotateX(270deg);
+      transform-origin: bottom;
     }
 
-
-    &__text {
-        color: var(--clr-grey-light-9);
+    &::after {
+      content: "Button";
+      @include pseudo;
+      @include center-flex;
+      background-color: rgb(165, 0, 0);
+      color: var(--clr-grey-light-9);
+      transform: rotateX(270deg);
+      transform-origin: top;
+      transition-delay: 0.2s;
     }
+
+    &:hover::before {
+      transform: rotateX(0);
+    }
+
+    &:hover::after {
+      transform: rotateX(0);
+    }
+  }
+
+  &__text {
+    color: var(--clr-grey-light-9);
+  }
 }
-
 //$ --------------- End Of creativeBtn1 --------------- $//
 
-
 //$ --------------- creativeBtn2 --------------- $//
-
 .creativeBtn2 {
+  &__btn {
+    background-color: transparent;
+    box-shadow: none;
+    letter-spacing: 4px;
+    padding: 1rem 4rem;
+    overflow: visible;
 
-
-    &__btn {
-        background-color: transparent;
-        box-shadow: none;
-        letter-spacing: 4px;
-        padding: 1rem 4rem;
-        overflow: visible;
-
-
-        &::before {
-            content: '';
-            @include pseudo;
-            width: 50%;
-            top: -5px;
-            left: -1px;
-            background-color: #ee5253;
-            transform: skewX(30deg);
-            transition: all .2s cubic-bezier(0.68, -0.55, 0.265, 1.55);
-        }
-
-
-        &::after {
-            content: '';
-            @include pseudo;
-            width: 50%;
-            top: 4px;
-            left: 51%;
-            background-color: #0a3d62;
-            transform: skewX(30deg);
-            transition: all .2s cubic-bezier(0.68, -0.55, 0.265, 1.55);
-        }
-
-
-        &:hover::before {
-            transform: skewX(0);
-            top: 0;
-            left: 50%;
-        }
-
-        &:hover::after {
-            transform: skewX(0);
-            top: 0;
-            left: 0;
-        }
+    &::before {
+      content: "";
+      @include pseudo;
+      width: 50%;
+      top: -5px;
+      left: -1px;
+      background-color: #ee5253;
+      transform: skewX(30deg);
+      transition: all 0.2s cubic-bezier(0.68, -0.55, 0.265, 1.55);
     }
 
-
-    &__text {
-        color: #ffe9e9;
-        font-size: 2.2rem;
-        text-transform: uppercase;
-        position: relative;
-        z-index: 2;
+    &::after {
+      content: "";
+      @include pseudo;
+      width: 50%;
+      top: 4px;
+      left: 51%;
+      background-color: #0a3d62;
+      transform: skewX(30deg);
+      transition: all 0.2s cubic-bezier(0.68, -0.55, 0.265, 1.55);
     }
+
+    &:hover::before {
+      transform: skewX(0);
+      top: 0;
+      left: 50%;
+    }
+
+    &:hover::after {
+      transform: skewX(0);
+      top: 0;
+      left: 0;
+    }
+  }
+
+  &__text {
+    color: #ffe9e9;
+    font-size: 2.2rem;
+    text-transform: uppercase;
+    position: relative;
+    z-index: 2;
+  }
 }
-
 //$ --------------- End Of creativeBtn2 --------------- $//
 
-
-
 //$ --------------- creativeBtn3 --------------- $//
-
 .creativeBtn3 {
+  &__btn {
+    background-color: #cecece;
+    border: 2px solid #333;
+    letter-spacing: 2.2px;
 
-
-    &__btn {
-        background-color: #cecece;
-        border: 2px solid #333;
-        letter-spacing: 2.2px;
-
-
-        &::before {
-            content: '';
-            @include pseudo;
-            background-color: #333;
-            opacity: 0;
-        }
-
-        &:hover::before {
-            transform: rotate(15deg);
-            opacity: 1;
-        }
+    &::before {
+      content: "";
+      @include pseudo;
+      background-color: #333;
+      opacity: 0;
     }
 
-
-    &__text {
-        color: #333;
-        font-size: 2.2rem;
-        position: relative;
-        z-index: 2;
+    &:hover::before {
+      transform: rotate(15deg);
+      opacity: 1;
     }
+  }
 
-    &__btn:hover &__text {
-        color: var(--clr-grey-light-9);
+  &__text {
+    color: #333;
+    font-size: 2.2rem;
+    position: relative;
+    z-index: 2;
+  }
+
+  &__btn:hover &__text {
+    color: var(--clr-grey-light-9);
+  }
+
+  span {
+    color: transparent;
+    position: relative;
+    z-index: 2;
+
+    &::before {
+      content: "B";
+      position: absolute;
+      z-index: 2;
+      color: #333;
+      transition: $transition;
     }
+  }
 
-
-    span {
-        color: transparent;
-        position: relative;
-        z-index: 2;
-
-
-        &::before {
-            content: 'B';
-            position: absolute;
-            z-index: 2;
-            color: #333;
-            transition: $transition;
-        }
-    }
-
-
-    &__btn:hover span::before {
-        color: var(--clr-grey-light-9);
-        font-size: 6rem;
-        transform: translateX(-55%) translateY(-30%) rotate(360deg);
-    }
+  &__btn:hover span::before {
+    color: var(--clr-grey-light-9);
+    font-size: 6rem;
+    transform: translateX(-55%) translateY(-30%) rotate(360deg);
+  }
 }
-
 //$ --------------- End Of creativeBtn3 --------------- $//
 
-
-
-
 //$ --------------- wavyBtn1 --------------- $//
-
 .wavyBtn1 {
+  .btn-container {
+    background-color: #333;
+  }
 
+  &__btn {
+    background-color: transparent;
+    border: 1px solid #00aeff;
+    letter-spacing: 2.3px;
+  }
 
-    .btn-container {
-        background-color: #333;
+  &__text {
+    text-transform: uppercase;
+    font-size: 1.8rem;
+    color: #00aeff;
+    position: relative;
+    z-index: 2;
+  }
+
+  &__btn:hover &__text {
+    color: var(--clr-grey-light-9);
+  }
+
+  &__wave {
+    @include pseudo;
+    top: calc(100% + 22px);
+    background-color: #00aeff;
+
+    &::before {
+      content: "";
+      @include pseudo;
+      top: -22px;
+      height: 22px;
+      background: url(../img/wavyBtn1/wave.png);
+      animation: wavy 0.5s linear infinite;
+    }
+  }
+
+  &__btn:hover &__wave {
+    top: 0;
+  }
+
+  @keyframes wavy {
+    0% {
+      background-position-x: 0;
     }
 
-    &__btn {
-        background-color: transparent;
-        border: 1px solid #00aeff;
-        letter-spacing: 2.3px;
+    100% {
+      background-position-x: 118px;
     }
-
-
-    &__text {
-        text-transform: uppercase;
-        font-size: 1.8rem;
-        color: #00aeff;
-        position: relative;
-        z-index: 2;
-    }
-
-
-    &__btn:hover &__text {
-        color: var(--clr-grey-light-9);
-    }
-
-
-    &__wave {
-        @include pseudo;
-        top: calc(100% + 22px);
-        background-color: #00aeff;
-
-
-        &::before {
-            content: '';
-            @include pseudo;
-            top: -22px;
-            height: 22px;
-            background: url(../img/wavyBtn1/wave.png);
-            animation: wavy .5s linear infinite;
-        }
-    }
-
-
-    &__btn:hover &__wave {
-        top: 0;
-    }
-
-
-    @keyframes wavy {
-
-        0% {
-            background-position-x: 0;
-        }
-
-        100% {
-            background-position-x: 118px;
-        }
-
-    }
+  }
 }
-
 //$ --------------- End Of wavyBtn1 --------------- $//

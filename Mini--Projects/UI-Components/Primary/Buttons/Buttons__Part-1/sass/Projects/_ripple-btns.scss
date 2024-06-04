@@ -1,94 +1,128 @@
-@use '../Abstracts'as *;
+@use "../Abstracts" as *;
 
-
-
-//$ --------------- rippleBtn 1 --------------- $//
-
+//$ --------------- rippleBtn1 --------------- $//
 .rippleBtn1 {
+  &__btn {
+    background-color: #83810b;
+    border-radius: 1rem;
 
-
-    &__btn {
-        background-color: #83810b;
-        border-radius: 1rem;
-
-
-        &::after {
-            content: '';
-            display: block;
-            position: absolute;
-            padding-top: 200%;
-            padding-left: 200%;
-            left: 0;
-            bottom: 0;
-            background-image: linear-gradient(45deg, rgba(149, 149, 29, 0.808) 20%, rgba(34, 99, 153, 0.876) 50%, rgba(87, 161, 26, 0.89) 80%);
-            transition: all .8s ease-out;
-            border-radius: 1rem;
-            opacity: 0;
-        }
-
-
-        &:active {
-            box-shadow: .5rem .4rem 1rem 0 rgba(0, 0, 0, .3);
-            transform: translateY(2px);
-        }
-
-        &:active::after {
-            padding: 0;
-            opacity: 1;
-        }
+    &::after {
+      content: "";
+      display: block;
+      position: absolute;
+      padding-top: 200%;
+      padding-left: 200%;
+      left: 0;
+      bottom: 0;
+      background-image: linear-gradient(
+        45deg,
+        rgba(149, 149, 29, 0.808) 20%,
+        rgba(34, 99, 153, 0.876) 50%,
+        rgba(87, 161, 26, 0.89) 80%
+      );
+      transition: all 0.8s ease-out;
+      border-radius: 1rem;
+      opacity: 0;
     }
 
-    &__text {
-        margin-bottom: 0;
-        color: #fff;
+    &:active {
+      box-shadow: 0.5rem 0.4rem 1rem 0 rgba(0, 0, 0, 0.3);
+      transform: translateY(2px);
     }
 
+    &:active::after {
+      padding: 0;
+      opacity: 1;
+    }
+  }
+
+  &__text {
+    margin-bottom: 0;
+    color: #fff;
+  }
 }
+//$ --------------- End Of rippleBtn1 --------------- $//
 
-//$ --------------- End Of rippleBtn 1 --------------- $//
-
-
-
-//$ --------------- rippleBtn 2 --------------- $//
-
+//$ --------------- rippleBtn2 --------------- $//
 .rippleBtn2 {
+  &__btn {
+    background-color: #214d03d7;
+    border: 2px solid var(--clr-grey-light-9);
+    transition: all 0.5s ease-out;
 
-
-    &__btn {
-        background-color: #214d03d7;
-        border: 2px solid var(--clr-grey-light-9);
-        transition: all .5s ease-out;
-
-
-
-        &::after {
-            content: '';
-            @include pseudo;
-            display: block;
-            height: 2rem;
-            width: 110%;
-            background-color: #fdeeee55;
-            transform: translateX(-100%) rotate(45deg);
-            transition: all .5s ease-out;
-            border-radius: 1rem;
-        }
-
-
-        &:hover {
-            background-color: #44a504d7;
-        }
-
-
-        &:hover::after {
-            transform: translateX(100%) rotate(45deg);
-        }
+    &::after {
+      content: "";
+      @include pseudo;
+      display: block;
+      height: 2rem;
+      width: 110%;
+      background-color: #fdeeee55;
+      transform: translateX(-100%) rotate(45deg);
+      transition: all 0.5s ease-out;
+      border-radius: 1rem;
     }
 
-    &__text {
-        margin-bottom: 0;
-        color: #fff;
+    &:hover {
+      background-color: #44a504d7;
     }
 
+    &:hover::after {
+      transform: translateX(100%) rotate(45deg);
+    }
+  }
+
+  &__text {
+    margin-bottom: 0;
+    color: #fff;
+  }
 }
+//$ --------------- End Of rippleBtn2 --------------- $//
 
-//$ --------------- End Of rippleBtn 2 --------------- $//
+//$ --------------- rippleBtn3 --------------- $//
+.rippleBtn3 {
+  $clr-text: hsl(200, 73%, 45%);
+  $clr-bg-container: #060f13;
+  $clr-bg: transparent;
+
+  .btn-container {
+    background: $clr-bg-container;
+  }
+
+  &__btn {
+    display: inline-grid;
+    place-items: center;
+    background-color: $clr-bg;
+    color: $clr-text;
+    border: 4px solid currentColor;
+    border-radius: 0.125em;
+
+    &::before {
+      content: "";
+      position: absolute;
+      top: var(--y);
+      left: var(--x);
+      transform: translate(-50%, -50%) scale(0);
+      z-index: -1;
+      width: 150%;
+      aspect-ratio: 1 / 1;
+      background: rgba(255, 255, 255, 1);
+      border-radius: 50%;
+      opacity: 0.6;
+    }
+
+    &.pulse::before {
+      animation: pulse 700ms;
+    }
+
+    @keyframes pulse {
+      100% {
+        transform: translate(-50%, -50%) scale(1);
+        opacity: 0;
+      }
+    }
+  }
+
+  &__text {
+  }
+}
+//$ --------------- End Of rippleBtn3 --------------- $//

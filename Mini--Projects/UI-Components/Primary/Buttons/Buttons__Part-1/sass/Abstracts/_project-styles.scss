@@ -110,17 +110,15 @@
     }
 }
 
-
 p {
-    font-size: 2rem;
     letter-spacing: 1px;
     transition: $transition;
 }
 
-
 %btn {
     border: none;
     outline: none;
+    font-size: 1.8rem;
     padding: 1.8rem 3rem;
     min-width: 18rem;
     background-color: rgb(226, 102, 122);
@@ -129,11 +127,13 @@ p {
     overflow: hidden;
     box-shadow: shadow(sm-3);
     transition: all .5s ease;
-    letter-spacing: 1.5px;
-
+    letter-spacing: 2px;
+    isolation: isolate;
 
     p {
-        letter-spacing: inherit;
+      letter-spacing: inherit;
+      color: inherit;
+      font: inherit;
     }
 }
 
@@ -143,8 +143,7 @@ p {
     @include center-flex;
 }
 
-:where(.project>.btn-container>*[class*='__btn']) {
+:where(.project > .btn-container > *[class*='__btn']) {
     @extend %btn;
 }
-
 //* --------  -------- * //

@@ -1,52 +1,42 @@
-@use '../Abstracts'as *;
-
+@use "../Abstracts" as *;
 
 //$ --------------- pulsingBtn1 --------------- $//
-
 .pulsingBtn1 {
+  &__btn {
+    padding: 1.8rem 4.2rem;
+    background-color: #fff;
+    border-radius: 100px;
+    overflow: visible;
 
-
-    &__btn {
-        padding: 1.8rem 4.2rem;
-        background-color: #fff;
-        border-radius: 100px;
-        overflow: visible;
-
-
-        &::before {
-            content: '';
-            @include pseudo;
-            background-color: #fff;
-            border-radius: 100px;
-        }
-
-
-        &:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 10px 20px rgba(0, 0, 0, .2);
-        }
-
-        &:hover::before {
-            transform: scaleX(1.2) scaleY(1.4);
-            opacity: 0;
-        }
-
-        &:active {
-            transform: translateY(-1px);
-            box-shadow: 0 5px 10px rgba(0, 0, 0, .2);
-
-        }
+    &::before {
+      content: "";
+      @include pseudo;
+      background-color: #fff;
+      border-radius: 100px;
     }
 
-
-
-    &__text {
-        text-transform: uppercase;
-        font-size: 1.8rem;
-        color: #777;
-        position: relative;
-        z-index: 2;
+    &:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
     }
+
+    &:hover::before {
+      transform: scaleX(1.2) scaleY(1.4);
+      opacity: 0;
+    }
+
+    &:active {
+      transform: translateY(-1px);
+      box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+    }
+  }
+
+  &__text {
+    text-transform: uppercase;
+    font-size: 1.8rem;
+    color: #777;
+    position: relative;
+    z-index: 2;
+  }
 }
-
 //$ --------------- End Of pulsingBtn1 --------------- $//
