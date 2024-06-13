@@ -45,7 +45,7 @@ ul {
 
 a {
   text-decoration: none;
-  transition: all 0.3s ease;
+  transition: all 0.5s ease;
 }
 
 img {
@@ -57,8 +57,7 @@ img {
 p {
   font-size: calc(1.5rem + 0.4vw);
   line-height: 1.7;
-  color: var(--clr-grey-light-2);
-  margin-bottom: 1.25rem;
+  color: var(--clr-grey-light-8);
   max-width: 40em;
 }
 
@@ -120,16 +119,16 @@ h4 {
   --clr-grey-light-7: #e2e8f0;
   --clr-grey-light-8: #eaf1f8;
   --clr-grey-light-9: #f1f5f8;
-  --clr-primary: hsl(173deg, 58%, 39%);
-  --clr-primary-light-1: hsl(173deg, 38%, 78%);
-  --clr-primary-light-2: hsl(173deg, 37%, 73%);
-  --clr-primary-light-3: hsl(173deg, 37%, 58%);
-  --clr-primary-light-4: hsl(173deg, 39%, 49%);
-  --clr-primary-light-5: hsl(173deg, 47%, 44%);
-  --clr-primary-dark-1: hsl(173deg, 58%, 33%);
-  --clr-primary-dark-2: hsl(172deg, 57%, 27%);
-  --clr-primary-dark-3: hsl(172deg, 58%, 20%);
-  --clr-primary-dark-4: hsl(171deg, 58%, 14%);
+  --clr-primary: hsl(173, 58%, 39%);
+  --clr-primary-light-1: hsl(173, 38%, 78%);
+  --clr-primary-light-2: hsl(173, 37%, 73%);
+  --clr-primary-light-3: hsl(173, 37%, 58%);
+  --clr-primary-light-4: hsl(173, 39%, 49%);
+  --clr-primary-light-5: hsl(173, 47%, 44%);
+  --clr-primary-dark-1: hsl(173, 58%, 33%);
+  --clr-primary-dark-2: hsl(172, 57%, 27%);
+  --clr-primary-dark-3: hsl(172, 58%, 20%);
+  --clr-primary-dark-4: hsl(171, 58%, 14%);
 }
 
 .container {
@@ -164,57 +163,111 @@ h4 {
 .heading--main {
   text-align: center;
   margin-bottom: 5rem;
-}
-.heading--main::after {
-  content: "";
-  display: block;
-  margin-top: 2rem;
-  width: 100%;
-  height: 1px;
-  background-color: var(--clr-grey-generic-1);
-  margin-left: auto;
-  margin-right: auto;
+  padding-top: 2rem;
 }
 
 .projects-container {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(35rem, 100%), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(32rem, 100%), 1fr));
   column-gap: 4rem;
   row-gap: 8rem;
 }
 
 .project {
-  padding: 2rem 2.5rem;
-  background-color: #fff;
   display: flex;
   flex-direction: column;
-  gap: 2rem;
-  min-height: 35rem;
+  padding: 2rem 2.5rem;
+  background-color: #fff;
+  text-align: center;
+  min-height: 30rem;
 }
 .project-title {
+  font-size: 2.5rem;
   text-transform: capitalize;
   text-align: center;
+  margin-bottom: 3rem;
+  word-break: break-all;
 }
 .project-title::after {
   content: "";
   display: block;
   height: 1px;
   width: 100%;
-  background-color: hsla(44deg, 96%, 39%, 0.945);
+  background-color: rgba(194, 143, 4, 0.945);
   margin-left: auto;
   margin-right: auto;
   margin-top: 1.5rem;
 }
-.project-comment {
-  color: var(--clr-grey-light-2);
+.project-title-comment {
+  font-size: 1.5rem;
+  color: var(--clr-grey-dark-4);
+  letter-spacing: 0.8px;
+  vertical-align: middle;
+  display: inline-block;
+  text-transform: none;
+}
+
+.separator {
+  grid-column: 1/-1;
   text-align: center;
-  font-style: italic;
+  overflow: hidden;
+  font-size: calc(1.9rem + 0.9vw);
+  color: var(--clr-grey-light-1);
+  margin-top: 6rem;
+  text-transform: capitalize;
+}
+.separator::before, .separator::after {
+  content: "";
+  display: inline-block;
+  vertical-align: middle;
+  height: 1.2px;
+  width: 45%;
+  background-color: var(--clr-grey-light-1);
+  position: relative;
+}
+.separator::before {
+  margin-left: -50%;
+  right: 2rem;
+}
+.separator::after {
+  margin-right: -50%;
+  left: 2rem;
+}
+.separator-comment {
+  font-size: 1.5rem;
+  color: var(--clr-grey-dark-4);
+  line-height: 2;
+  vertical-align: middle;
+  display: inline-block;
+  text-transform: none;
+}
+
+p {
+  letter-spacing: 1px;
+  transition: all 0.5s ease;
+}
+
+:where(.project > .btn-container > *[class*=__btn]) {
+  border: none;
+  outline: none;
   font-size: 1.8rem;
+  padding: 2rem 3rem;
+  background-color: rgb(226, 102, 122);
+  border-radius: 1rem;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0.3rem 0.6rem 1rem 0 rgba(0, 0, 0, 0.3);
+  transition: all 0.5s ease;
+  cursor: pointer;
+}
+:where(.project > .btn-container > *[class*=__btn]) p {
+  font: inherit;
+  letter-spacing: 1.5px;
 }
 
 .btn-container {
   height: 100%;
-  background-color: var(--clr-grey-light-3);
+  background-color: var(--clr-grey-light-5);
   display: flex;
   justify-content: center;
   align-items: center;
@@ -222,7 +275,6 @@ h4 {
 }
 
 .toggleBtn1__btn {
-  position: relative;
   width: 10rem;
   height: 5rem;
   appearance: none;
@@ -230,8 +282,6 @@ h4 {
   background-color: #fff;
   border-radius: 2.5rem;
   box-shadow: inset 0 0 0.5rem #505050;
-  cursor: pointer;
-  transition: all 0.5s ease;
 }
 .toggleBtn1__btn:checked {
   background-color: #7cfc00;

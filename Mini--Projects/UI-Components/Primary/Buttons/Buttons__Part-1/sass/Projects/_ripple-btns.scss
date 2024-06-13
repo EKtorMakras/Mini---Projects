@@ -111,10 +111,10 @@
     }
 
     &.pulse::before {
-      animation: pulse 700ms;
+      animation: rippleBtn3 700ms;
     }
 
-    @keyframes pulse {
+    @keyframes rippleBtn3 {
       100% {
         transform: translate(-50%, -50%) scale(1);
         opacity: 0;

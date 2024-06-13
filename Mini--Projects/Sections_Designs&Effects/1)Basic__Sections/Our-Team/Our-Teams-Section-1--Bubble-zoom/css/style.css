@@ -1,0 +1,41 @@
+body {
+  padding: 2rem;
+}
+
+h1 {
+  font-size: 3rem;
+  color: rgb(55, 55, 104);
+}
+
+.avatars {
+  --avatar-size: 75px;
+  --avatar-count: 10;
+  --column-size: calc(var(--avatar-size) / 2);
+  --transition-duration: 500ms;
+  display: grid;
+  grid-template-columns: repeat(var(--avatar-count), var(--column-size));
+  transition: grid-template-columns var(--transition-duration);
+  transition-delay: var(--transition-duration);
+}
+.avatars:hover, .avatars:focus-within {
+  --column-size: calc(var(--avatar-size) * 1.05);
+  transition-delay: 0s;
+}
+
+.avatar {
+  max-width: unset;
+  width: var(--avatar-size);
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 100vw;
+  border: 5px solid white;
+  box-shadow: 0.25rem 0.25rem 0.5rem hsla(0, 0%, 0%, 0.2);
+  transition: scale var(--transition-duration);
+}
+.avatar:hover, .avatar:focus {
+  scale: 2;
+  z-index: 2;
+}
+.avatar:hover + .avatar, .avatar:focus + .avatar, .avatar:has(+ .avatar:hover), .avatar:has(+ .avatar:focus) {
+  scale: 1.5;
+}/*# sourceMappingURL=style.css.map */

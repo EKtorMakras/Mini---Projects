@@ -1,149 +1,143 @@
-@use 'abstracts'as *;
-@use 'base'as *;
+@use "abstracts" as *;
+@use "base" as *;
 
 //* -------- Generic -------- * //
 
-
-
 .heading {
+  &--main {
+    text-align: center;
+    margin-bottom: 5rem;
+    padding-top: 2rem;
 
-    &--main {
-        text-align: center;
-        margin-bottom: 5rem;
-        padding-top: 2rem;
-
-        // &::after {
-        //     content: '';
-        //     display: block;
-        //     margin-top: 2rem;
-        //     width: 100%;
-        //     height: 1px;
-        //     background-color: var(--clr-grey-generic-1);
-        //     @include center-mar;
-        // }
-    }
+    // &::after {
+    //     content: '';
+    //     display: block;
+    //     margin-top: 2rem;
+    //     width: 100%;
+    //     height: 1px;
+    //     background-color: var(--clr-grey-generic-1);
+    //     @include center-mar;
+    // }
+  }
 }
 
 .projects-container {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(32rem, 100%), 1fr));
-    column-gap: 4rem;
-    row-gap: 8rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(32rem, 100%), 1fr));
+  column-gap: 4rem;
+  row-gap: 8rem;
 }
 
 .project {
-    display: flex;
-    flex-direction: column;
-    padding: 2rem 2.5rem;
-    background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  padding: 2rem 2.5rem;
+  background-color: #fff;
+  text-align: center;
+  min-height: 30rem;
+
+  &-title {
+    font-size: 2.5rem;
+    text-transform: capitalize;
     text-align: center;
-    min-height: 30rem;
+    margin-bottom: 3rem;
+    word-break: break-all;
 
-    &-title {
-        font-size: 2.5rem;
-        text-transform: capitalize;
-        text-align: center;
-        margin-bottom: 3rem;
-        word-break: break-all;
-
-        &::after {
-            content: '';
-            display: block;
-            height: 1px;
-            width: 100%;
-            background-color: rgba(194, 143, 4, 0.945);
-            @include center-mar;
-            margin-top: 1.5rem;
-        }
-
-        &-comment {
-            font-size: 1.5rem;
-            color: var(--clr-grey-dark-4);
-            letter-spacing: .8px;
-            vertical-align: middle;
-            display: inline-block;
-            text-transform: none;
-        }
+    &::after {
+      content: "";
+      display: block;
+      height: 1px;
+      width: 100%;
+      background-color: rgba(194, 143, 4, 0.945);
+      @include center-mar;
+      margin-top: 1.5rem;
     }
+
+    &-comment {
+      font-size: 1.5rem;
+      color: var(--clr-grey-dark-4);
+      letter-spacing: 0.8px;
+      vertical-align: middle;
+      display: inline-block;
+      text-transform: none;
+    }
+  }
 }
 
 .separator {
-    grid-column: 1/-1;
-    text-align: center;
-    overflow: hidden;
-    font-size: fs(lg-3);
-    color: var(--clr-grey-light-1);
-    margin-top: 6rem;
-    text-transform: capitalize;
+  grid-column: 1/-1;
+  text-align: center;
+  overflow: hidden;
+  font-size: fs(lg-3);
+  color: var(--clr-grey-light-1);
+  margin-top: 6rem;
+  text-transform: capitalize;
 
+  &::before,
+  &::after {
+    content: "";
+    display: inline-block;
+    vertical-align: middle;
+    height: 1.2px;
+    width: 45%;
+    background-color: var(--clr-grey-light-1);
+    position: relative;
+  }
 
-    &::before,
-    &::after {
-        content: '';
-        display: inline-block;
-        vertical-align: middle;
-        height: 1.2px;
-        width: 45%;
-        background-color: var(--clr-grey-light-1);
-        position: relative;
-    }
+  &::before {
+    margin-left: -50%;
+    right: 2rem;
+  }
 
+  &::after {
+    margin-right: -50%;
+    left: 2rem;
+  }
 
-    &::before {
-        margin-left: -50%;
-        right: 2rem;
-    }
-
-    &::after {
-        margin-right: -50%;
-        left: 2rem;
-    }
-
-
-    &-comment {
-        font-size: 1.5rem;
-        color: var(--clr-grey-dark-4);
-        line-height: 2;
-        vertical-align: middle;
-        display: inline-block;
-        text-transform: none;
-    }
+  &-comment {
+    font-size: 1.5rem;
+    color: var(--clr-grey-dark-4);
+    line-height: 2;
+    vertical-align: middle;
+    display: inline-block;
+    text-transform: none;
+  }
 }
 
 p {
-    letter-spacing: 1px;
-    transition: $transition;
+  letter-spacing: 1px;
+  transition: $transition;
 }
 
 %btn {
-    border: none;
-    outline: none;
-    font-size: 1.8rem;
-    padding: 1.8rem 3rem;
-    min-width: 18rem;
-    background-color: rgb(226, 102, 122);
-    cursor: pointer;
-    position: relative;
-    overflow: hidden;
-    box-shadow: shadow(sm-3);
-    transition: all .5s ease;
-    letter-spacing: 2px;
-    isolation: isolate;
+  border: none;
+  outline: none;
+  font-size: 2rem;
+  padding: 1.8rem 3rem;
+  min-width: 18rem;
+  background-color: rgb(226, 102, 122);
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  box-shadow: shadow(sm-3);
+  transition: all 0.5s ease;
+  letter-spacing: 2px;
+  isolation: isolate;
 
-    p {
-      letter-spacing: inherit;
-      color: inherit;
-      font: inherit;
-    }
+  p {
+    letter-spacing: inherit;
+    color: inherit;
+    font: inherit;
+  }
 }
 
 .btn-container {
-    height: 100%;
-    background-color: var(--clr-grey-light-5);
-    @include center-flex;
+  height: 100%;
+  background-color: var(--clr-grey-light-5);
+  @include center-flex;
 }
 
-:where(.project > .btn-container > *[class*='__btn']) {
-    @extend %btn;
+:where(.project > .btn-container > *[class*="__btn"]) {
+  @extend %btn;
 }
 //* --------  -------- * //

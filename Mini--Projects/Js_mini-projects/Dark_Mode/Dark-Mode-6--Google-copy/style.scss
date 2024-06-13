@@ -1,0 +1,182 @@
+// ******** Variables ******** //
+$transition-duration: 500ms;
+
+:root {
+  --clr-dark: #040220;
+  --clr-light: #fff;
+
+  --clr-foreground: var(--clr-dark);
+  --clr-background: var(--clr-light);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --clr-foreground: var(--clr-light);
+    --clr-background: var(--clr-dark);
+  }
+}
+
+// ******** General ******** //
+body {
+  background: var(--clr-background);
+  color: var(--clr-foreground);
+  font-family: sans-serif;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  justify-content: center;
+  align-items: center;
+}
+
+h1 {
+  margin-bottom: 2rem;
+}
+
+// ******** Light-Dark themes ******** //
+.light-theme {
+  --clr-foreground: var(--clr-dark);
+  --clr-background: var(--clr-light);
+
+  .toggle-circle {
+    transform: translateX(-15%);
+  }
+
+  .toggle-sun {
+    transform: rotate(0.5turn);
+  }
+
+  #theme-toggle::before {
+    animation: pulseToLight $transition-duration * 1.2 linear;
+  }
+}
+
+.dark-theme {
+  --clr-foreground: var(--clr-light);
+  --clr-background: var(--clr-dark);
+
+  #theme-toggle::before {
+    animation: pulseToDark $transition-duration * 1.2 linear;
+  }
+}
+
+// ******** Button ******** //
+#theme-toggle {
+  $dimension: 12rem;
+  $tooltip-transition-duration: 100ms;
+  $tooltip-transition: $tooltip-transition-duration linear;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: $dimension;
+  width: $dimension;
+  cursor: pointer;
+  background: 0;
+  border: 0;
+  opacity: 0.8;
+  padding: 4rem;
+  border-radius: 50%;
+  position: relative;
+  isolation: isolate;
+
+  svg {
+    width: 80%;
+    height: 80%;
+    margin: auto;
+    display: block;
+    fill: var(--clr-foreground);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+  }
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: hsl(0 0% 50% / 0.2);
+    border-radius: inherit;
+    transform: scale(0);
+    opacity: 0;
+    z-index: -1;
+  }
+
+  &::after {
+    content: attr(aria-label);
+    position: absolute;
+    left: 0;
+    top: 100%;
+    right: 0;
+    margin: 0 auto;
+    color: var(--clr-background);
+    background-color: var(--clr-foreground);
+    width: max-content;
+    font-size: 1rem;
+    padding: 0.5em 0.75em;
+    border-radius: 0.125em;
+    opacity: 0;
+    transform: scale(0);
+    transform-origin: top;
+    transition: transform 0s linear 300ms $tooltip-transition-duration * 1.1,
+      opacity $tooltip-transition;
+    z-index: 20;
+  }
+
+  &:hover,
+  &:focus {
+    opacity: 1;
+    background-color: hsl(0 0% 50% / 0.1);
+    transition: transform $tooltip-transition 0s, opacity $tooltip-transition;
+  }
+
+  &:hover::after,
+  &:focus-visible::after {
+    opacity: 0.7;
+    transform: scale(1);
+  }
+}
+
+.toggle-circle {
+  transition: transform $transition-duration ease-out;
+}
+.toggle-sun {
+  transform-origin: center;
+  transition: transform $transition-duration * 1.3
+    cubic-bezier(0.11, 0.14, 0.29, 1.32);
+}
+
+// ******** Animations ******** //
+@keyframes pulseToLight {
+  0% {
+    transform: scale(0);
+    opacity: 0.5;
+  }
+  30% {
+    transform: scale(1);
+  }
+  75% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1);
+  }
+}
+
+@keyframes pulseToDark {
+  0% {
+    transform: scale(0);
+    opacity: 0.5;
+  }
+  30% {
+    transform: scale(1);
+  }
+  75% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1);
+  }
+}

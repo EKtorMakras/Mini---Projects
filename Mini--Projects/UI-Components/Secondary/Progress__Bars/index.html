@@ -1,123 +1,70 @@
 <!DOCTYPE html>
 <html lang="en">
-
-<head>
-
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <!-- Font-awesome -->
-    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.7.1/css/all.css"
-        integrity="sha384-fnmOCqbTlWIlj8LyTjo7mOUStjsKC4pOpQbqyi7RrhN7udi9RwhKkMHpvLbHG9Sr" crossorigin="anonymous" />
-
+    <link
+      rel="stylesheet"
+      href="https://use.fontawesome.com/releases/v5.7.1/css/all.css"
+      integrity="sha384-fnmOCqbTlWIlj8LyTjo7mOUStjsKC4pOpQbqyi7RrhN7udi9RwhKkMHpvLbHG9Sr"
+      crossorigin="anonymous"
+    />
 
     <!-- Google Fonts -->
     <link
-        href="https://fonts.googleapis.com/css2?family=Baloo+Tamma+2:wght@400;500;600;700;800&family=Indie+Flower&display=swap"
-        rel="stylesheet" />
-
+      href="https://fonts.googleapis.com/css2?family=Baloo+Tamma+2:wght@400;500;600;700;800&family=Indie+Flower&display=swap"
+      rel="stylesheet"
+    />
 
     <!-- CSS  -->
-    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/normalize.css" />
 
-    <link rel="stylesheet" href="css/style.css">
-
+    <link rel="stylesheet" href="css/style.css" />
 
     <!-- Js -->
-    <script src="Js/main.js" defer></script>
-
+    <script type="module" src="Js/main.js" defer></script>
 
     <title>Progress Bars</title>
+  </head>
 
-</head>
-
-<body>
-
+  <body>
     <div class="container">
+      <h1 class="heading--main"> Cards </h1>
 
-        <h1 class="heading--main">
-            Cards
-        </h1>
+      <div class="projects-container">
+        <div class="separator">Line Bars</div>
 
-        <div class="projects-container">
+        <!--* -------------- Line Bars -------------- *-->
+        <!--& ----- Start Of lineBar1 ----- -->
+        <div class="project lineBar1">
+          <h2 class="project-title"> lineBar1 </h2>
 
-
-            <!--* -------------- Line Bars -------------- *-->
-
-            <!--& ----- Start Of lineBar1 ----- -->
-
-            <div class="project lineBar1">
-
-                <h2 class="project-title">
-                    lineBar1
-                </h2>
-
-                <div class="lineBar1__progress-wrapper">
-                    <div class="lineBar1__progress">
-                        <div class="lineBar1__progress-done" data-done="80">
-                            80%
-                        </div>
-                    </div>
-                </div>
-
+          <div class="lineBar1__progress-wrapper">
+            <div class="lineBar1__progress">
+              <div class="lineBar1__progress-done" data-done="80"> 80% </div>
             </div>
-
-            <!--& ----- End Of lineBar1 ----- -->
-
-
-            <!--& ----- Start Of lineBar1 ----- -->
-
-            <div class="project lineBar1">
-
-                <h2 class="project-title">
-                    lineBar1
-                </h2>
-
-                <div class="lineBar1__progress">
-                    <div class="lineBar1__progress-done" data-done="80">
-                        80%
-                    </div>
-                </div>
-
-            </div>
-
-            <!--& ----- End Of lineBar1 ----- -->
-
-
-            <!--& ----- Start Of Project-1 ----- -->
-
-
-            <!--& ----- End Of Project-1 ----- -->
-
-            <!--* -------------- End Of Flipping Cards -------------- *-->
-
-
-
-            <!--* -------------- Flipping Cards -------------- *-->
-
-            <!--& ----- Start Of Project-1 ----- -->
-
-
-            <!--& ----- End Of Project-1 ----- -->
-
-
-            <!--& ----- Start Of Project-1 ----- -->
-
-
-            <!--& ----- End Of Project-1 ----- -->
-
-            <!--* -------------- End Of Flipping Cards -------------- *-->
-
-
+          </div>
         </div>
+        <!--& ----- End Of lineBar1 ----- -->
 
+        <div class="separator">Circular Bars</div>
+
+        <!--* -------------- Circular Bars -------------- *-->
+        <!--& ----- Start Of circularBar1 ----- -->
+        <div class="project circularBar1">
+          <h2 class="project-title"> circularBar1 </h2>
+
+          <div class="circularBar1__progress-wrapper">
+            <div class="circularBar1__progress"></div>
+          </div>
+        </div>
+        <!--& ----- End Of circularBar1 ----- -->
+      </div>
     </div>
-
-</body>
-
+  </body>
 </html>
-
 
 <!-- ----------------------------------- Comments ----------------------------------- -->
 

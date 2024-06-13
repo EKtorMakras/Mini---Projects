@@ -700,3 +700,82 @@
   }
 }
 //$ --------------- End Of fillOnHoverBtn15 --------------- $//
+
+//$ --------------- End Of fillOnHoverBtn16 --------------- $//
+.fillOnHoverBtn16 {
+  $clr-text: #fff;
+  $clr-bg-container: #031626;
+  $clr-bg: #272c43;
+  $clr-primary: #00fe73;
+
+  $transition: 0.5s ease-in-out;
+  $transition-delay: 0.5s;
+
+  .btn-container {
+    background-color: $clr-bg-container;
+  }
+
+  &__btn {
+    @include flex;
+    color: $clr-text;
+    background-color: $clr-bg;
+    text-transform: capitalize;
+    min-height: 6rem;
+    padding-inline: 4rem;
+    transition: $transition;
+
+    &::before,
+    &::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      width: 4px;
+      height: 100%;
+      background-color: $clr-primary;
+      transition: $transition;
+      transition-delay: $transition-delay;
+    }
+
+    &::before {
+      left: 0;
+    }
+    &::after {
+      right: 0;
+    }
+
+    &:hover::before,
+    &:hover::after {
+      width: 50%;
+      transition-delay: 0s;
+    }
+
+    span {
+      position: absolute;
+      z-index: 1;
+      transition: $transition;
+
+      &:nth-child(1) {
+        transition-delay: $transition-delay;
+      }
+
+      &:nth-child(2) {
+        transform: scale(3);
+        opacity: 0;
+        transition-delay: 0s;
+      }
+    }
+
+    &:hover span:nth-child(1) {
+      transform: scale(0);
+      transition-delay: 0s;
+    }
+    &:hover span:nth-child(2) {
+      transform: scale(1);
+      transition-delay: 0s;
+      color: $clr-bg-container;
+      opacity: 1;
+      z-index: 10;
+    }
+  }
+}
+//$ --------------- End Of fillOnHoverBtn16 --------------- $//
