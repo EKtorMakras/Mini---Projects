@@ -31,7 +31,7 @@
 
   <body>
     <div class="container">
-      <h1 class="heading--main"> Cards </h1>
+      <h1 class="heading--main"> Progress Bars </h1>
 
       <div class="projects-container">
         <div class="separator">Line Bars</div>
@@ -41,13 +41,43 @@
         <div class="project lineBar1">
           <h2 class="project-title"> lineBar1 </h2>
 
-          <div class="lineBar1__progress-wrapper">
+          <div class="progress-wrapper">
             <div class="lineBar1__progress">
               <div class="lineBar1__progress-done" data-done="80"> 80% </div>
             </div>
           </div>
         </div>
         <!--& ----- End Of lineBar1 ----- -->
+
+        <!--& ----- Start Of lineBar2 ----- -->
+        <div class="project lineBar2">
+          <h2 class="project-title"> lineBar2 </h2>
+
+          <div class="progress-wrapper">
+            <div class="lineBar2__progress">
+              <div class="lineBar2__progress--fill"></div>
+              <div class="lineBar2__progress--text">0%</div>
+            </div>
+          </div>
+        </div>
+        <!--& ----- End Of lineBar2 ----- -->
+
+        <!--& ----- Start Of lineBar3 ----- -->
+        <div class="project lineBar3">
+          <h2 class="project-title"> lineBar3 </h2>
+
+          <div class="progress-wrapper">
+            <div class="lineBar3__progress">
+              <div class="lineBar3__progress--fill"></div>
+              <div
+                class="lineBar3__progress--text"
+                data-stages="0:Initial Setup, 20:Loading Assets, 100:Done!"
+                >Example</div
+              >
+            </div>
+          </div>
+        </div>
+        <!--& ----- End Of lineBar3 ----- -->
 
         <div class="separator">Circular Bars</div>
 
@@ -56,11 +86,75 @@
         <div class="project circularBar1">
           <h2 class="project-title"> circularBar1 </h2>
 
-          <div class="circularBar1__progress-wrapper">
+          <div class="progress-wrapper">
             <div class="circularBar1__progress"></div>
           </div>
         </div>
         <!--& ----- End Of circularBar1 ----- -->
+
+        <!--& ----- Start Of circularBar2 ----- -->
+        <div class="project circularBar2">
+          <h2 class="project-title"> circularBar2 </h2>
+
+          <div class="progress-wrapper">
+            <div class="circularBar2__box">
+              <div class="circularBar2__progress-outer">
+                <div class="circularBar2__progress-inner">
+                  <div class="circularBar2__progress-number"></div>
+                </div>
+              </div>
+
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                version="1.1"
+                width="160px"
+                height="160px"
+              >
+                <defs>
+                  <linearGradient id="circularBar2-gradient-color">
+                    <stop offset="0%" stop-color="#DA22FF" />
+                    <stop offset="100%" stop-color="#9733EE" />
+                  </linearGradient>
+                </defs>
+                <circle cx="80" cy="80" r="70" stroke-linecap="round" />
+              </svg>
+            </div>
+          </div>
+        </div>
+        <!--& ----- End Of circularBar2 ----- -->
+
+        <!--& ----- Start Of circularBar3 ----- -->
+        <div class="project circularBar3">
+          <h2 class="project-title"> circularBar3 </h2>
+
+          <div class="progress-wrapper">
+            <div class="circularBar3__progress">
+              <div class="circularBar3__dot"></div>
+              <svg width="140" height="140" viewBox="0 0 140 140">
+                <circle
+                  cx="70"
+                  cy="70"
+                  r="70"
+                  class="background-circle"
+                ></circle>
+                <circle
+                  cx="70"
+                  cy="70"
+                  r="70"
+                  class="foreground-circle"
+                ></circle>
+              </svg>
+              <div class="circularBar3__number">
+                <p class="circularBar3__number-title"
+                  ><span class="circularBar3__number-value"></span
+                  ><span class="circularBar3__number-percent">%</span></p
+                >
+                <p class="circularBar3__number-text">Html</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!--& ----- End Of circularBar3 ----- -->
       </div>
     </div>
   </body>
