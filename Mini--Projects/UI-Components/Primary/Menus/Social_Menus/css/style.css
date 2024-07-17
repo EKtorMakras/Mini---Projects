@@ -30,6 +30,10 @@ html {
   }
 }
 
+:root {
+  --li-size: 6rem;
+}
+
 body {
   font-family: "Lato", sans-serif;
   font-size: calc(1.5rem + 0.4vw);
@@ -45,13 +49,26 @@ ul {
   flex-direction: row;
   justify-content: center;
   align-items: center;
-  height: 100%;
+  flex-grow: 1;
   gap: 4rem;
   flex-wrap: wrap;
 }
 
+li {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  overflow: hidden;
+  position: relative;
+  width: var(--li-size);
+  height: var(--li-size);
+}
+
 i {
   font-size: 3.7rem;
+  transition: all 0.3s ease;
 }
 
 a {
@@ -145,16 +162,16 @@ h4 {
   --clr-grey-light-7: #e2e8f0;
   --clr-grey-light-8: #eaf1f8;
   --clr-grey-light-9: #f1f5f8;
-  --clr-primary: hsl(173deg, 58%, 39%);
-  --clr-primary-light-1: hsl(173deg, 38%, 78%);
-  --clr-primary-light-2: hsl(173deg, 37%, 73%);
-  --clr-primary-light-3: hsl(173deg, 37%, 58%);
-  --clr-primary-light-4: hsl(173deg, 39%, 49%);
-  --clr-primary-light-5: hsl(173deg, 47%, 44%);
-  --clr-primary-dark-1: hsl(173deg, 58%, 33%);
-  --clr-primary-dark-2: hsl(172deg, 57%, 27%);
-  --clr-primary-dark-3: hsl(172deg, 58%, 20%);
-  --clr-primary-dark-4: hsl(171deg, 58%, 14%);
+  --clr-primary: hsl(173, 58%, 39%);
+  --clr-primary-light-1: hsl(173, 38%, 78%);
+  --clr-primary-light-2: hsl(173, 37%, 73%);
+  --clr-primary-light-3: hsl(173, 37%, 58%);
+  --clr-primary-light-4: hsl(173, 39%, 49%);
+  --clr-primary-light-5: hsl(173, 47%, 44%);
+  --clr-primary-dark-1: hsl(173, 58%, 33%);
+  --clr-primary-dark-2: hsl(172, 57%, 27%);
+  --clr-primary-dark-3: hsl(172, 58%, 20%);
+  --clr-primary-dark-4: hsl(171, 58%, 14%);
 }
 
 .container {
@@ -178,7 +195,7 @@ h4 {
 
 .projects-container {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(35rem, 100%), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(45rem, 100%), 1fr));
   column-gap: 4rem;
   row-gap: 8rem;
 }
@@ -200,7 +217,7 @@ h4 {
   display: block;
   height: 1px;
   width: 100%;
-  background-color: hsla(44deg, 96%, 39%, 0.945);
+  background-color: hsla(44, 96%, 39%, 0.945);
   margin-left: auto;
   margin-right: auto;
   margin-top: 1.5rem;
@@ -270,30 +287,34 @@ h4 {
   text-transform: none;
 }
 
-.genericMenu1 ul {
-  margin-left: auto;
-  margin-right: auto;
-  background-color: #f1f1f1;
-  max-width: 80%;
-  padding: 2rem 10rem;
-  border-radius: 20px;
-}
-.genericMenu1 li {
+.bg {
   display: flex;
   flex-direction: row;
   justify-content: center;
   align-items: center;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 80%;
+  height: 100%;
+  padding: 2rem 10rem;
+  border-radius: 20px;
+}
+
+.socialMenu1 {
+  --li-size: 8rem;
+}
+.socialMenu1 .bg {
+  background-color: #f1f1f1;
+}
+.socialMenu1 li {
   background-color: #fff;
   color: #10ac84;
   position: relative;
-  width: 10rem;
-  height: 10rem;
   border-radius: 25%;
   box-shadow: 0 5px 15px -5px rgba(0, 0, 0, 0.2);
   overflow: hidden;
-  cursor: pointer;
 }
-.genericMenu1 li::before {
+.socialMenu1 li::before {
   content: "";
   position: absolute;
   width: 140%;
@@ -303,14 +324,14 @@ h4 {
   top: 90%;
   transform: rotate(45deg);
 }
-.genericMenu1 li:hover i {
+.socialMenu1 li:hover i {
   transform: scale(1.15);
   color: #fff;
 }
-.genericMenu1 li:hover::before {
+.socialMenu1 li:hover::before {
   animation: overlay 0.7s 1 ease forwards;
 }
-.genericMenu1 i {
+.socialMenu1 i {
   transition: 0.4s ease;
 }
 @keyframes overlay {
@@ -326,4 +347,307 @@ h4 {
     left: -10%;
     top: -10%;
   }
+}
+
+.socialMenu2 .bg {
+  background-color: #cee7ed;
+  width: 100%;
+}
+.socialMenu2 ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(12rem, 100%), 1fr));
+  justify-items: center;
+}
+.socialMenu2 li {
+  display: block;
+  background-color: #fff;
+  width: 6rem;
+  height: 6rem;
+  border-radius: 50px;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease-out;
+}
+.socialMenu2 li:hover {
+  width: 18rem;
+}
+.socialMenu2 li:hover.facebook {
+  color: #1877f2;
+}
+.socialMenu2 li:hover.twitter {
+  color: #1da1f2;
+}
+.socialMenu2 li:hover.youtube {
+  color: #c4302b;
+}
+.socialMenu2 li:hover.linkedin {
+  color: #0e76a8;
+}
+.socialMenu2 li:hover.instagram {
+  color: #e95950;
+}
+.socialMenu2 li:hover.instagram-gradient {
+  color: linear-gradient(135deg, #833ab4 0%, #fd1d1d 100%);
+}
+.socialMenu2 i {
+  display: inline-block;
+  text-align: center;
+  width: 6rem;
+  height: 6rem;
+  line-height: 6rem;
+  font-size: 2.3rem;
+  border-radius: 50%;
+  color: inherit;
+}
+.socialMenu2__text {
+  font-size: 2rem;
+  line-height: 6rem;
+  margin-left: 5px;
+  color: inherit;
+}
+
+.socialMenu3 {
+  --li-size: 7rem;
+}
+.socialMenu3 .bg {
+  background-color: #262626;
+}
+.socialMenu3 li {
+  background-color: #fff;
+  border-radius: 50%;
+  z-index: 1;
+}
+.socialMenu3 li::before {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  transition: 0.5s;
+  z-index: 2;
+}
+.socialMenu3 li:hover::before {
+  top: 0;
+  transition: 0.5s;
+}
+.socialMenu3 li:hover.facebook::before {
+  background-color: #1877f2;
+}
+.socialMenu3 li:hover.twitter::before {
+  background-color: #1da1f2;
+}
+.socialMenu3 li:hover.youtube::before {
+  background-color: #c4302b;
+}
+.socialMenu3 li:hover.linkedin::before {
+  background-color: #0e76a8;
+}
+.socialMenu3 li:hover.instagram::before {
+  background-color: #e95950;
+}
+.socialMenu3 li:hover.instagram-gradient::before {
+  background-color: linear-gradient(135deg, #833ab4 0%, #fd1d1d 100%);
+}
+.socialMenu3 li:hover i {
+  transform: rotateY(360deg);
+  transition: 0.5s;
+  color: #fff;
+}
+.socialMenu3 i {
+  color: #262626;
+  position: relative;
+  z-index: 3;
+}
+
+.socialMenu4 {
+  --li-size: 10rem;
+}
+.socialMenu4 .bg {
+  background-color: #dde1ef;
+}
+.socialMenu4 li {
+  background-color: #dde1e7;
+  border-radius: 50%;
+  box-shadow: -3px -3px 7px #fff, 3px 3px 5px rgba(94, 104, 121, 0.712);
+}
+.socialMenu4 li::after {
+  content: "";
+  position: absolute;
+  height: 80%;
+  width: 80%;
+  background-color: transparent;
+  border-radius: 50%;
+  box-shadow: inset -3px -3px 7px #fff, inset 3px 3px 5px rgba(94, 104, 121, 0.712);
+}
+.socialMenu4 li:hover.facebook i {
+  color: #1877f2;
+  transition: 0.7s;
+}
+.socialMenu4 li:hover.twitter i {
+  color: #1da1f2;
+  transition: 0.7s;
+}
+.socialMenu4 li:hover.youtube i {
+  color: #c4302b;
+  transition: 0.7s;
+}
+.socialMenu4 li:hover.linkedin i {
+  color: #0e76a8;
+  transition: 0.7s;
+}
+.socialMenu4 li:hover.instagram i {
+  color: #e95950;
+  transition: 0.7s;
+}
+.socialMenu4 li:hover.instagram-gradient i {
+  color: linear-gradient(135deg, #833ab4 0%, #fd1d1d 100%);
+  transition: 0.7s;
+}
+.socialMenu4 i {
+  color: #dde1e7;
+  text-shadow: -3px -3px 7px #fff, 3px 3px 5px rgba(0, 0, 0, 0.4);
+}
+
+.socialMenu5 {
+  --li-size: 7rem;
+}
+.socialMenu5 .bg {
+  background-color: #02081c;
+}
+.socialMenu5 li:hover i {
+  animation: socialMenu5 300ms infinite;
+}
+.socialMenu5 i {
+  color: #dde1e7;
+  line-height: var(--li-size);
+}
+@keyframes socialMenu5 {
+  0% {
+    text-shadow: 5px 4px #f44336, -5px -6px #2196f3;
+  }
+  25% {
+    text-shadow: -5px -6px #f44336, 5px 4px #2196f3;
+  }
+  50% {
+    text-shadow: 5px -4px #f44336, -8px 4px #2196f3;
+  }
+  75% {
+    text-shadow: -8px -4px #f44336, -5px -4px #2196f3;
+  }
+  100% {
+    text-shadow: -5px 0 #f44336, 5px -4px #2196f3;
+  }
+}
+
+.socialMenu6 {
+  --li-size: 7rem;
+}
+.socialMenu6 .bg {
+  background-color: #dff8ff;
+}
+.socialMenu6 li {
+  background-color: transparent;
+  border-radius: 5px;
+  transition: 0.5s;
+  overflow: visible;
+}
+.socialMenu6 li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -10px;
+  width: var(--li-size);
+  height: 18px;
+  background-color: rgba(0, 0, 0, 0.4862745098);
+  border-radius: 50%;
+  opacity: 0;
+  transition: 0.5s;
+  filter: blur(2px);
+  transform: scale(0.8);
+}
+.socialMenu6 li:hover::before {
+  opacity: 1;
+  transform: scale(1);
+}
+.socialMenu6 li:hover a {
+  transform: translateY(-10px);
+}
+.socialMenu6 li a {
+  width: 100%;
+  height: 100%;
+  color: #333;
+  border-radius: 5px;
+}
+.socialMenu6 li span {
+  width: 100%;
+  height: 100%;
+}
+.socialMenu6 li span::before, .socialMenu6 li span::after {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  font-family: "Font Awesome 5 Brands";
+  line-height: var(--li-size);
+  font-size: 2.8rem;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.5s;
+  text-rendering: auto;
+  -webkit-font-smoothing: antialiased;
+  border-radius: 5px;
+}
+.socialMenu6 li span::before {
+  background-color: #fff;
+  transform-origin: top;
+}
+.socialMenu6 li span::after {
+  background-color: #ccc;
+  transform-origin: bottom;
+  transform: rotateX(90deg) translateY(50%);
+}
+.socialMenu6 li span.facebook::before, .socialMenu6 li span.facebook::after {
+  content: "\f39e";
+}
+.socialMenu6 li span.twitter::before, .socialMenu6 li span.twitter::after {
+  content: "\f099";
+}
+.socialMenu6 li span.instagram::before, .socialMenu6 li span.instagram::after {
+  content: "\f16d";
+}
+.socialMenu6 li span.linkedin::before, .socialMenu6 li span.linkedin::after {
+  content: "\f0e1";
+}
+.socialMenu6 li span.facebook::after {
+  background-color: #1877f2;
+  color: #fff;
+}
+.socialMenu6 li span.twitter::after {
+  background-color: #1da1f2;
+  color: #fff;
+}
+.socialMenu6 li span.youtube::after {
+  background-color: #c4302b;
+  color: #fff;
+}
+.socialMenu6 li span.linkedin::after {
+  background-color: #0e76a8;
+  color: #fff;
+}
+.socialMenu6 li span.instagram::after {
+  background-color: #e95950;
+  color: #fff;
+}
+.socialMenu6 li span.instagram-gradient::after {
+  background-color: linear-gradient(135deg, #833ab4 0%, #fd1d1d 100%);
+  color: #fff;
+}
+.socialMenu6 li:hover span::before {
+  transform: rotateX(90deg) translateY(-50%);
+}
+.socialMenu6 li:hover span::after {
+  transform: rotateX(0deg) translateY(0);
 }/*# sourceMappingURL=style.css.map */
