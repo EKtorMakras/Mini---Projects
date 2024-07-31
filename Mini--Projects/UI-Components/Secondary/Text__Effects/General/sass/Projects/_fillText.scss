@@ -1,10 +1,7 @@
-@use '../Abstracts'as *;
-
+@use "../Abstracts" as *;
 
 //$ --------------- fillText1 --------------- $//
-.fillText1{
-
-
+.fillText1 {
   .text-wrapper {
     box-shadow: shadow(rg-2);
   }
@@ -27,9 +24,40 @@
       overflow: hidden;
     }
 
-    &:hover::before{
+    &:hover::before {
       width: 100%;
     }
   }
 }
 //$ --------------- End Of fillText1 --------------- $//
+
+//$ --------------- revealText3 --------------- $//
+.revealText3 {
+  $clr--bg: #011a24;
+  $clr-text: #eceeff;
+
+  .text-wrapper {
+    background-color: $clr--bg;
+    color: $clr-text;
+  }
+
+  &__text {
+    span {
+      display: inline-block;
+      opacity: 0;
+      transition: all 0.7s ease;
+      transform: translateY(30%);
+
+      &.fade {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  }
+
+  .space {
+    display: inline-block;
+    width: 0.3em;
+  }
+}
+//$ --------------- End Of revealText3 --------------- $//

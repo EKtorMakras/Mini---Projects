@@ -591,6 +591,88 @@ p {
   }
 }
 
+.glassmorphismBtn1 .btn-container {
+  background-color: #0c2461;
+}
+.glassmorphismBtn1__btn {
+  background-color: rgba(255, 255, 255, 0.061);
+  color: #fff;
+  border-radius: 30px;
+  min-height: 6rem;
+  overflow: visible;
+}
+.glassmorphismBtn1__btn::before, .glassmorphismBtn1__btn::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 25%;
+  height: 10px;
+  background-color: #ff0461;
+  box-shadow: 0 0 5px #ff0461, 0 0 15px #ff0461, 0 0 30px #ff0461, 0 0 60px #ff0461;
+  border-radius: 10px;
+  transition: 0.5s;
+  transition-delay: 0s;
+}
+.glassmorphismBtn1__btn::before {
+  bottom: -5px;
+}
+.glassmorphismBtn1__btn::after {
+  top: -5px;
+}
+.glassmorphismBtn1__btn:hover::before, .glassmorphismBtn1__btn:hover::after {
+  height: 50%;
+  width: 80%;
+  border-radius: 30px;
+  transition-delay: 0.5s;
+}
+.glassmorphismBtn1__btn:hover::before {
+  bottom: 0;
+}
+.glassmorphismBtn1__btn:hover::after {
+  top: 0;
+}
+.glassmorphismBtn1__btn:hover .glassmorphismBtn1__text {
+  letter-spacing: 5px;
+}
+.glassmorphismBtn1__btn:hover .glassmorphismBtn1__text::before {
+  transform: skewX(45deg) translateX(200%);
+  transition-delay: 0s;
+}
+.glassmorphismBtn1__text {
+  font-size: 2.5rem;
+  letter-spacing: 3px;
+  overflow: hidden;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+  border-top: 1px solid rgba(250, 52, 52, 0.1);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  z-index: 10;
+  border-radius: 30px;
+  transition: 0.5s;
+  backdrop-filter: blur(15px);
+}
+.glassmorphismBtn1__text::before {
+  content: "";
+  position: absolute;
+  transition: 0.5s;
+  transition-delay: 0.5s;
+  top: 0;
+  left: 0;
+  width: 50%;
+  height: 100%;
+  background-image: linear-gradient(to left, rgba(255, 255, 255, 0.15), transparent);
+  transform: skewX(45deg);
+}
+
 .fillOnHoverBtn1__btn {
   border: 2px solid #333;
   background-color: var(--clr-grey-light-6);

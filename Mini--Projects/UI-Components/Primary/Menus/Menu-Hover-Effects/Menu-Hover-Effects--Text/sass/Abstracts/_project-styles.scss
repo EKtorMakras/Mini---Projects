@@ -1,111 +1,138 @@
-@use 'abstracts'as *;
+@use "abstracts" as *;
 
 .heading {
-
-    &--main {
-        text-align: center;
-        margin-bottom: 5rem;
-
-        &::after {
-            content: '';
-            display: block;
-            margin-top: 2rem;
-            width: 100%;
-            height: 1px;
-            background-color: var(--clr-grey-generic-1);
-            @include center-mar;
-        }
-    }
+  &--main {
+    text-align: center;
+    margin-bottom: 5rem;
+  }
 }
-
 
 .projects-container {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(50rem, 100%), 1fr));
-    column-gap: 6rem;
-    row-gap: 12rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(50rem, 100%), 1fr));
+  column-gap: 6rem;
+  row-gap: 12rem;
 }
-
 
 .project {
-    padding: 2rem 2.5rem;
-    background-color: #fff;
-    display: flex;
-    flex-direction: column;
-    gap: 2rem;
-    min-height: 25rem;
+  padding: 2rem 2.5rem;
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  min-height: 25rem;
 
+  &-title {
+    text-transform: capitalize;
+    text-align: center;
+    // margin-bottom: 1rem;
 
-    &-title {
-        text-transform: capitalize;
-        text-align: center;
-        // margin-bottom: 1rem;
-
-        &::after {
-            content: '';
-            display: block;
-            height: 1px;
-            width: 100%;
-            background-color: hsla(44, 96%, 39%, 0.945);
-            @include center-mar;
-            margin-top: 1.5rem;
-        }
+    &::after {
+      content: "";
+      display: block;
+      height: 1px;
+      width: 100%;
+      background-color: hsla(44, 96%, 39%, 0.945);
+      @include center-mar;
+      margin-top: 1.5rem;
     }
-
 
     &-comment {
-        color: var(--clr-grey-light-2);
-        text-align: center;
-        font-style: italic;
-        font-size: 1.8rem;
+      font-size: 1.5rem;
+      color: var(--clr-grey-dark-4);
+      letter-spacing: 0.8px;
+      vertical-align: middle;
+      display: inline-block;
+      text-transform: none;
     }
+  }
+
+  &-comment {
+    color: var(--clr-grey-light-2);
+    text-align: center;
+    font-style: italic;
+    font-size: 1.8rem;
+  }
 }
 
+.separator {
+  grid-column: 1/-1;
+  text-align: center;
+  overflow: hidden;
+  font-size: fs(lg-3);
+  color: var(--clr-grey-light-1);
+  margin-top: 6rem;
+  text-transform: capitalize;
 
+  &::before,
+  &::after {
+    content: "";
+    display: inline-block;
+    vertical-align: middle;
+    height: 1.2px;
+    width: 45%;
+    background-color: var(--clr-grey-light-1);
+    position: relative;
+  }
 
+  &::before {
+    margin-left: -50%;
+    right: 2rem;
+  }
 
-$gap-column-small:2rem;
-$gap-row-small:2rem;
+  &::after {
+    margin-right: -50%;
+    left: 2rem;
+  }
 
-$gap-column-big:$gap-column-small+1.3rem;
-$gap-row-big:$gap-row-small+.8rem;
+  &-comment {
+    font-size: 1.5rem;
+    color: var(--clr-grey-dark-4);
+    line-height: 2;
+    vertical-align: middle;
+    display: inline-block;
+    text-transform: none;
+  }
+}
 
+$link-padding: 0.8rem 1.3rem;
+
+$gap-column-small: 2rem;
+$gap-row-small: 2rem;
+
+$gap-column-big: $gap-column-small + 1.3rem;
+$gap-row-big: $gap-row-small + 0.8rem;
 
 ul {
-    display: flex;
-    justify-content: center;
-    column-gap: $gap-column-small;
-    row-gap: $gap-row-small;
-    flex-wrap: wrap;
-    padding: 3rem 1rem;
-    background-color: var(--clr-grey-light-6);
+  display: flex;
+  justify-content: center;
+  column-gap: $gap-column-small;
+  row-gap: $gap-row-small;
+  flex-wrap: wrap;
+  padding: 3rem 1rem;
+  background-color: var(--clr-grey-light-6);
+  overflow: hidden;
 
-    &.column {
-        flex-direction: column;
-        align-items: center;
-    }
+  &.column {
+    flex-direction: column;
+    align-items: center;
+    height: 100%;
+  }
 }
-
 
 li {
-    transition: $transition;
+  transition: $transition;
 }
-
 
 a {
-    color: var(--clr-grey-dark-1);
-    font-weight: fw(medium);
-    font-size: 2.3rem;
-    padding: .8rem 1.3rem;
-    position: relative;
+  color: var(--clr-grey-dark-1);
+  font-weight: fw(medium);
+  font-size: 2.3rem;
+  padding: $link-padding;
+  position: relative;
 }
-
 
 *::before,
 *::after {
-    transition: $transition;
+  transition: $transition;
 }
-
-
-$gap-column-big:3.1rem;
-$gap-row-big:3.6rem;

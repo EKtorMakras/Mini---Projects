@@ -1,43 +1,35 @@
-@use '../Abstracts'as *;
-
+@use "../Abstracts" as *;
 
 //$ --------------- lightningText1 --------------- $//
 .lightningText1 {
-
   $clr-primary: #484848;
   $clr-secondary: #fff900;
-
 
   &:hover &__list li {
     animation: lightningText1 1s linear infinite;
 
-      @for $i from 1 through 8 {
-        &:nth-child(#{$i}){
-          animation-delay: calc(0.1s * #{$i});
-        }
+    @for $i from 1 through 8 {
+      &:nth-child(#{$i}) {
+        animation-delay: calc(0.1s * #{$i});
       }
+    }
   }
-
 
   .text-wrapper {
     background-color: #042234;
   }
 
-
   &__list {
     display: flex;
 
-
-    li{
+    li {
       color: $clr-primary;
       font-size: 3.5rem;
       letter-spacing: 10px;
     }
   }
 
-
   @keyframes lightningText1 {
-
     0% {
       color: $clr-primary;
       text-shadow: none;
@@ -49,19 +41,15 @@
     }
 
     100% {
-      color:$clr-secondary;
+      color: $clr-secondary;
       text-shadow: 0 0 7px $clr-secondary, 0 0 50px #ff6c00;
     }
   }
 }
 //$ --------------- End of lightningText1 --------------- $//
 
-
-
 //$ --------------- wavyText1 --------------- $//
 .wavyText1 {
-
-
   &:hover &__text:nth-child(2) {
     animation: wavyText1 2s ease-in-out infinite;
   }
@@ -76,31 +64,123 @@
     text-transform: uppercase;
     font-size: 10rem;
 
-    &:nth-child(1){
+    &:nth-child(1) {
       color: transparent;
       -webkit-text-stroke: 1.5px #06458d;
     }
 
-    &:nth-child(2){
+    &:nth-child(2) {
       color: #06458d;
       clip-path: polygon(0 100%, 100% 100%, 100% 50%, 0 50%);
     }
   }
 
-
   @keyframes wavyText1 {
-    
-    0%{
-      clip-path: polygon(0% 38%, 20% 45%, 39% 52%, 53% 56%, 72% 46%, 100% 40%, 100% 100%, 0% 100%);
+    0% {
+      clip-path: polygon(
+        0% 38%,
+        20% 45%,
+        39% 52%,
+        53% 56%,
+        72% 46%,
+        100% 40%,
+        100% 100%,
+        0% 100%
+      );
     }
 
-    50%{
-      clip-path: polygon(0 47%, 17% 52%, 40% 60%, 56% 46%, 72% 37%, 100% 32%, 100% 100%, 0% 100%);
+    50% {
+      clip-path: polygon(
+        0 47%,
+        17% 52%,
+        40% 60%,
+        56% 46%,
+        72% 37%,
+        100% 32%,
+        100% 100%,
+        0% 100%
+      );
     }
 
-    100%{
-      clip-path: polygon(0% 38%, 20% 45%, 39% 52%, 53% 56%, 72% 46%, 100% 40%, 100% 100%, 0% 100%);
+    100% {
+      clip-path: polygon(
+        0% 38%,
+        20% 45%,
+        39% 52%,
+        53% 56%,
+        72% 46%,
+        100% 40%,
+        100% 100%,
+        0% 100%
+      );
     }
   }
 }
 //$ --------------- End of wavyText1 --------------- $//
+
+//$ --------------- truncateText1 --------------- $//
+.truncateText1 {
+  .text-wrapper {
+    width: 90%;
+    margin-inline: auto;
+  }
+
+  &__text {
+    font-size: 2.4rem;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+    color: #1a3444;
+  }
+}
+//$ --------------- End of truncateText1 --------------- $//
+
+//$ --------------- creativeText1 --------------- $//
+@import url("https://fonts.googleapis.com/css2?family=Just+Another+Hand&display=swap");
+
+.creativeText1 {
+  $clr-bg: #9b59b6;
+  $clr-text: #fff;
+
+  $transition-duration: 0.5s;
+
+  .text-wrapper {
+    background-color: $clr-bg;
+    color: $clr-text;
+  }
+
+  &__text {
+    font-family: "Just Another Hand", cursive;
+    font-size: 15rem;
+    display: flex;
+    cursor: pointer;
+
+    li {
+      transition: $transition-duration;
+
+      span {
+        transition: $transition-duration;
+        display: inline-block;
+      }
+    }
+
+    &:hover li {
+      transform: rotate(180deg);
+    }
+
+    &:hover li:last-child {
+      transition-delay: $transition-duration;
+    }
+
+    &:hover li:last-child span:nth-child(1) {
+      transform: rotate(90deg) translateY(15px);
+      transition-delay: $transition-duration * 3;
+    }
+
+    &:hover li:last-child span:nth-child(2) {
+      transform: rotate(180deg);
+      transition-delay: $transition-duration * 2;
+    }
+  }
+}
+//$ --------------- End of creativeText1 --------------- $//

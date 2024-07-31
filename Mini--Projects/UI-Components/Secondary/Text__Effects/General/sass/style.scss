@@ -1,2 +1,18 @@
 @forward "Abstracts";
 @forward "Projects";
+
+// Styles Template
+//$ --------------- testText1 --------------- $//
+// .testText1 {
+//   $clr--bg: #011a24;
+//   $clr-text: #eceeff;
+
+//   .text-wrapper {
+//     background-color: $clr--bg;
+//     color: $clr-text;
+//   }
+
+//   &__text {
+//   }
+// }
+//$ --------------- End Of testText1 --------------- $//

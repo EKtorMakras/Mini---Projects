@@ -1,15 +1,12 @@
-@use '../Abstracts'as *;
-
+@use "../Abstracts" as *;
 
 //$ --------------- cutText1 --------------- $//
-.cutText1{
-
+.cutText1 {
   $clr-primary: #cbe9f3;
 
-  .text-wrapper{
+  .text-wrapper {
     background-color: $clr-primary;
   }
-
 
   &__text {
     @include center-pos;
@@ -17,7 +14,7 @@
     font-weight: bold;
     width: 100%;
 
-    &:nth-child(1){
+    &:nth-child(1) {
       color: #000000;
       transition: $transition;
       // clip-path: polygon(0 0, 100% 0, 0% 100%);
@@ -27,8 +24,7 @@
       }
     }
 
-
-    &:nth-child(2){
+    &:nth-child(2) {
       color: #fff;
       background: $clr-primary;
       transition: $transition;

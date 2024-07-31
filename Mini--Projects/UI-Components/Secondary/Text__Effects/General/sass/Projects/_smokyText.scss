@@ -1,10 +1,7 @@
-@use '../Abstracts'as *;
-
+@use "../Abstracts" as *;
 
 //$ --------------- smokyText1 --------------- $//
-
 .smokyText1 {
-
   .text-wrapper {
     background-color: #535353;
     min-height: 30rem;
@@ -12,8 +9,7 @@
 
   ul {
     display: flex;
-    gap: .5rem;
-
+    gap: 0.5rem;
 
     &:hover li {
       transform: rotate(45deg) translateY(-200px);
@@ -35,7 +31,5 @@
       }
     }
   }
-
 }
-
 //$ --------------- End Of smokyText1 --------------- $//
