@@ -385,9 +385,6 @@ h4 {
 .socialMenu2 li:hover.instagram {
   color: #e95950;
 }
-.socialMenu2 li:hover.instagram-gradient {
-  color: linear-gradient(135deg, #833ab4 0%, #fd1d1d 100%);
-}
 .socialMenu2 i {
   display: inline-block;
   text-align: center;
@@ -445,9 +442,6 @@ h4 {
 .socialMenu3 li:hover.instagram::before {
   background-color: #e95950;
 }
-.socialMenu3 li:hover.instagram-gradient::before {
-  background-color: linear-gradient(135deg, #833ab4 0%, #fd1d1d 100%);
-}
 .socialMenu3 li:hover i {
   transform: rotateY(360deg);
   transition: 0.5s;
@@ -497,10 +491,6 @@ h4 {
 }
 .socialMenu4 li:hover.instagram i {
   color: #e95950;
-  transition: 0.7s;
-}
-.socialMenu4 li:hover.instagram-gradient i {
-  color: linear-gradient(135deg, #833ab4 0%, #fd1d1d 100%);
   transition: 0.7s;
 }
 .socialMenu4 i {
@@ -641,13 +631,358 @@ h4 {
   background-color: #e95950;
   color: #fff;
 }
-.socialMenu6 li span.instagram-gradient::after {
-  background-color: linear-gradient(135deg, #833ab4 0%, #fd1d1d 100%);
-  color: #fff;
-}
 .socialMenu6 li:hover span::before {
   transform: rotateX(90deg) translateY(-50%);
 }
 .socialMenu6 li:hover span::after {
   transform: rotateX(0deg) translateY(0);
+}
+
+.socialMenu7 {
+  --li-size: 6.5rem;
+  min-height: 70rem;
+}
+.socialMenu7 .bg {
+  background-color: #e0e0e0;
+}
+.socialMenu7 ul {
+  gap: 6rem;
+}
+.socialMenu7 li {
+  transform: rotate(-30deg) skew(25deg);
+  overflow: visible;
+}
+.socialMenu7 li.facebook span {
+  background-color: #1877f2;
+}
+.socialMenu7 li.twitter span {
+  background-color: #1da1f2;
+}
+.socialMenu7 li.youtube span {
+  background-color: #c4302b;
+}
+.socialMenu7 li.linkedin span {
+  background-color: #0e76a8;
+}
+.socialMenu7 li.instagram span {
+  background-color: #e95950;
+}
+.socialMenu7 li:hover span {
+  box-shadow: -1px 1px 1px rgba(0, 0, 0, 0.1);
+}
+.socialMenu7 li:hover span:nth-child(1) {
+  transform: translate(0px, 0px);
+  opacity: 0;
+}
+.socialMenu7 li:hover span:nth-child(2) {
+  transform: translate(8px, -8px);
+  opacity: 0.2;
+}
+.socialMenu7 li:hover span:nth-child(3) {
+  transform: translate(16px, -16px);
+  opacity: 0.4;
+}
+.socialMenu7 li:hover span:nth-child(4) {
+  transform: translate(24px, -24px);
+  opacity: 0.6;
+}
+.socialMenu7 li:hover span:nth-child(5) {
+  transform: translate(32px, -32px);
+  opacity: 0.8;
+}
+.socialMenu7 li span {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  color: #fff;
+  transition: all 0.3s ease;
+  background-color: #000;
+}
+
+.socialMenu8 {
+  --li-size: 8.5rem;
+  min-height: 70rem;
+}
+.socialMenu8 .bg {
+  background-color: #f7fffe;
+  transition: 0.5s;
+}
+.socialMenu8 ul {
+  gap: 6rem;
+}
+.socialMenu8 li {
+  border-radius: 10px;
+  overflow: visible;
+}
+.socialMenu8 li::before {
+  content: attr(data-text);
+  position: absolute;
+  text-align: center;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 6.5rem;
+  font-weight: 700;
+  transition: 0.5s;
+  opacity: 0;
+}
+.socialMenu8 li:hover.facebook a {
+  background-color: #3085f3;
+  color: #fff;
+}
+.socialMenu8 li:hover.twitter a {
+  background-color: #35abf3;
+  color: #fff;
+}
+.socialMenu8 li:hover.youtube a {
+  background-color: #d33b36;
+  color: #fff;
+}
+.socialMenu8 li:hover.linkedin a {
+  background-color: #1087c0;
+  color: #fff;
+}
+.socialMenu8 li:hover.instagram a {
+  background-color: #ec6e67;
+  color: #fff;
+}
+.socialMenu8 li:hover::before {
+  opacity: 0.1;
+}
+.socialMenu8 li:hover i {
+  transform: scale(1.2) translateZ(20px);
+}
+.socialMenu8 a {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background-color: #fff;
+  border-radius: 10px;
+  color: #333;
+  perspective: 500px;
+  box-shadow: 0 25px 35px rgba(0, 0, 0, 0.1);
+  transition: background-color 0.75s;
+  transform-style: preserve-3d;
+}
+.socialMenu8 i {
+  transition: 0.25s;
+  pointer-events: none;
+  transition: 0.5s;
+}
+
+.socialMenu9 {
+  --li-size: 7rem;
+}
+.socialMenu9 .bg {
+  background-color: #9bafca;
+}
+.socialMenu9 ul {
+  gap: 6rem;
+}
+.socialMenu9 li {
+  background-color: #e9f6ff;
+  transform: perspective(1000px) rotate(-30deg) skew(25deg);
+  box-shadow: -20px 20px 10px rgba(0, 0, 0, 0.5);
+  overflow: visible;
+  transition: transform 0.5s, box-shadow 0.1s;
+}
+.socialMenu9 li:hover {
+  transform: perspective(100px) rotate(-30deg) skew(25deg) translate(15px, -15px);
+  box-shadow: -50px 50px 50px rgba(0, 0, 0, 0.5);
+}
+.socialMenu9 li.facebook:hover a,
+.socialMenu9 li.facebook:hover a::before,
+.socialMenu9 li.facebook:hover a::after {
+  background-color: #1877f2;
+  color: #fff;
+}
+.socialMenu9 li.twitter:hover a,
+.socialMenu9 li.twitter:hover a::before,
+.socialMenu9 li.twitter:hover a::after {
+  background-color: #1da1f2;
+  color: #fff;
+}
+.socialMenu9 li.youtube:hover a,
+.socialMenu9 li.youtube:hover a::before,
+.socialMenu9 li.youtube:hover a::after {
+  background-color: #c4302b;
+  color: #fff;
+}
+.socialMenu9 li.linkedin:hover a,
+.socialMenu9 li.linkedin:hover a::before,
+.socialMenu9 li.linkedin:hover a::after {
+  background-color: #0e76a8;
+  color: #fff;
+}
+.socialMenu9 li.instagram:hover a,
+.socialMenu9 li.instagram:hover a::before,
+.socialMenu9 li.instagram:hover a::after {
+  background-color: #e95950;
+  color: #fff;
+}
+.socialMenu9 a {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  color: #34375f;
+  transition: background-color 0.5s, color 0.1s;
+}
+.socialMenu9 a::before, .socialMenu9 a::after {
+  content: "";
+  position: absolute;
+  transition: 0.5s;
+  background-color: #b6e1ff;
+}
+.socialMenu9 a::before {
+  top: calc(var(--li-size) * 0.25 * 0.5);
+  left: calc(var(--li-size) * 0.25 * -1);
+  height: 100%;
+  width: calc(var(--li-size) * 0.25);
+  transform: rotate(0deg) skewY(-45deg);
+}
+.socialMenu9 a::after {
+  bottom: calc(var(--li-size) * 0.25 * -1);
+  left: calc(var(--li-size) * 0.25 * 0.5 * -1);
+  height: calc(var(--li-size) * 0.25);
+  width: 100%;
+  transform: rotate(0deg) skewX(-45deg);
+}
+.socialMenu10 {
+  --li-size: 10rem;
+  min-height: 60rem;
+}
+.socialMenu10 .bg {
+  background-color: #222;
+  max-width: 80%;
+  width: 80%;
+  color: #fff;
+}
+.socialMenu10 ul {
+  gap: 0;
+  background-color: #333;
+  width: 50%;
+  min-width: 60rem;
+  max-width: 80rem;
+  overflow: hidden;
+  height: 70%;
+  justify-content: start;
+}
+.socialMenu10 li {
+  background-color: #444;
+  border-right: 1px solid #333;
+  height: 100%;
+  transition: all 0.5s ease-in-out 0.1s;
+  justify-content: start;
+}
+.socialMenu10 li:hover {
+  width: calc(var(--li-size) * 4);
+}
+.socialMenu10 li:hover .content {
+  opacity: 1;
+  visibility: visible;
+}
+.socialMenu10 li.facebook:hover .social {
+  background-color: #1877f2;
+}
+.socialMenu10 li.twitter:hover .social {
+  background-color: #1da1f2;
+}
+.socialMenu10 li.youtube:hover .social {
+  background-color: #c4302b;
+}
+.socialMenu10 li.linkedin:hover .social {
+  background-color: #0e76a8;
+}
+.socialMenu10 li.instagram:hover .social {
+  background-color: #e95950;
+}
+.socialMenu10 a {
+  font: inherit;
+  color: inherit;
+}
+.socialMenu10 h4 {
+  font: inherit;
+  color: inherit;
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+.socialMenu10 p {
+  font: inherit;
+  color: inherit;
+  font-size: 2rem;
+}
+.socialMenu10 i {
+  color: inherit;
+}
+.socialMenu10 .social {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  width: var(--li-size);
+  flex-shrink: 0;
+  transition: all 0.5s ease-in-out 0.1s;
+  transition-delay: 0s;
+}
+.socialMenu10 .content {
+  background-color: #fff;
+  height: 100%;
+  color: #333;
+  padding: 2rem;
+  visibility: hidden;
+  opacity: 0;
+  transition: all 0.5s ease-in-out 0.1s;
+}
+@media screen and (max-width: 976px) {
+  .socialMenu10 .bg {
+    overflow: hidden;
+  }
+  .socialMenu10 ul {
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    height: 80%;
+    flex-wrap: nowrap;
+  }
+  .socialMenu10 li {
+    width: 100%;
+    height: calc(var(--li-size) * 3);
+    border-right: none;
+    border-bottom: 4px solid #222;
+  }
+  .socialMenu10 li.facebook .social {
+    background-color: #1877f2;
+  }
+  .socialMenu10 li.twitter .social {
+    background-color: #1da1f2;
+  }
+  .socialMenu10 li.youtube .social {
+    background-color: #c4302b;
+  }
+  .socialMenu10 li.linkedin .social {
+    background-color: #0e76a8;
+  }
+  .socialMenu10 li.instagram .social {
+    background-color: #e95950;
+  }
+  .socialMenu10 .content {
+    visibility: visible;
+    opacity: 1;
+    background-color: #333;
+    color: #fff;
+  }
 }/*# sourceMappingURL=style.css.map */

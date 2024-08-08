@@ -1,47 +1,34 @@
-@use '../Abstracts'as*;
-
-
+@use "../Abstracts" as *;
 
 //$ --------------- Profile Card 1 --------------- $//
-
 .profileCard1 {
-
-
     &__card {
         background-color: rgb(174, 189, 184);
-        padding: 2rem 2.5rem;
-        position: relative;
-        box-shadow: 2px 2px 10px rgba(0, 0, 0, .3);
-        overflow: hidden
+        box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.3);
     }
 
     &__content {
         @include center-flex;
         flex-direction: column;
-        gap: 2rem
+        gap: 2rem;
     }
-
 
     &__img-container {
         height: 11rem;
         width: 11rem;
     }
 
-
     &__img {
         width: 100%;
     }
 
-
     &__title {
-
         &--secondary {
             text-transform: capitalize;
             color: #dd341d;
             margin-bottom: 0;
         }
     }
-
 
     &__icons {
         @include center-flex;
@@ -54,21 +41,19 @@
         left: 0;
         background: linear-gradient(to right bottom, #e23d27, #c8230d);
         transform: translateX(-95%);
-        transition: all .7s ease-in-out;
+        transition: all 0.7s ease-in-out;
         cursor: pointer;
     }
 
     &__icon {
         color: var(--clr-grey-light-9);
-        transition: all .5s ease;
+        transition: all 0.5s ease;
         font-size: 1.7rem;
-
 
         &:hover {
             color: rgb(152, 155, 154);
             transform: scale(1.08);
         }
-
     }
 
     &__text {
@@ -80,25 +65,16 @@
         font-size: fs(sm-3);
     }
 
-
     &__card:hover &__icons {
         transform: translateX(0);
     }
-
 }
-
 //$ --------------- End Of Profile Card 1 --------------- $//
 
-
-
 //$ --------------- Profile Card 2 --------------- $//
-
 .profileCard2 {
-
-    // justify-content: space-between;
-
     &__card {
-        box-shadow: 2px 5px 10px rgba(0, 0, 0, .4);
+        box-shadow: 2px 5px 10px rgba(0, 0, 0, 0.4);
         overflow: hidden;
         height: 100%;
     }
@@ -107,9 +83,8 @@
         position: relative;
         height: 100%;
 
-
         &::before {
-            content: '';
+            content: "";
             display: block;
             position: absolute;
             top: 0;
@@ -119,14 +94,13 @@
             z-index: 2;
             background-color: #ffffff4d;
             transform: skew(45deg);
-            transition: all .5s linear;
+            transition: all 0.5s linear;
         }
 
         &:hover::before {
             left: -180%;
         }
     }
-
 
     &__img {
         min-height: 40rem;
@@ -148,16 +122,11 @@
         margin: 0;
         transform: perspective(800px) rotateY(90deg);
         transform-origin: right;
-        transition: all .8s ease;
+        transition: all 0.8s ease;
         text-transform: capitalize;
     }
 
-
-
-
     &__social {
-
-
         &-list {
             position: absolute;
             top: 0;
@@ -165,58 +134,51 @@
             z-index: 10;
         }
 
-
         &-item-wrapper {
-            transition: all .7s ease;
+            transition: all 0.7s ease;
 
             &:hover {
                 transform: scale(1.18);
             }
         }
 
-
-        &-item-wrapper:nth-child(1)>&-item {
-            transition-delay: .2s;
+        &-item-wrapper:nth-child(1) > &-item {
+            transition-delay: 0.2s;
         }
 
-        &-item-wrapper:nth-child(2)>&-item {
-            transition-delay: .4s;
+        &-item-wrapper:nth-child(2) > &-item {
+            transition-delay: 0.4s;
         }
 
-        &-item-wrapper:nth-child(3)>&-item {
-            transition-delay: .6s;
+        &-item-wrapper:nth-child(3) > &-item {
+            transition-delay: 0.6s;
         }
 
-        &-item-wrapper:nth-child(4)>&-item {
-            transition-delay: .8s;
+        &-item-wrapper:nth-child(4) > &-item {
+            transition-delay: 0.8s;
         }
-
 
         &-item {
             background-color: rgba(224, 209, 209, 0.863);
             transform: perspective(800px) rotateY(90deg);
             transform-origin: left;
-            transition: all .2s ease;
+            transition: all 0.2s ease;
         }
-
 
         &-link {
             display: inline-block;
             padding: 1.7rem;
         }
 
-
         &-link:hover &-icon {
             color: #ff4646ec;
         }
 
-
         &-icon {
             color: rgb(70, 70, 70);
-            transition: all .5s ease;
+            transition: all 0.5s ease;
         }
     }
-
 
     &__img-wrapper:hover &__title {
         transform: perspective(800px) rotate(0);
@@ -224,8 +186,6 @@
 
     &__img-wrapper:hover &__social-item {
         transform: perspective(800px) rotateY(0);
-
     }
 }
-
 //$ --------------- End Of Profile Card 2 --------------- $//

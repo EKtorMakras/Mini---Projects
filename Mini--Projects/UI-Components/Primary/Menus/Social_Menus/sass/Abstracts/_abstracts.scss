@@ -76,7 +76,13 @@ $social-colors: (
   "youtube": #c4302b,
   "linkedin": #0e76a8,
   "instagram": #e95950,
-  "instagram-gradient": linear-gradient(135deg, #833ab4 0%, #fd1d1d 100%),
+);
+
+$fa-icons: (
+  "facebook": "\f39e",
+  "twitter": "\f099",
+  "instagram": "\f16d",
+  "linkedin": "\f0e1",
 );
 
 @function color($color, $map: $colors) {
