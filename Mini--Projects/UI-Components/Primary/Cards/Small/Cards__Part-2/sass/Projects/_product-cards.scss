@@ -1,0 +1,97 @@
+@use "../Abstracts" as *;
+
+//$ --------------- ProductCard1 --------------- $//
+.productCard1 {
+    $clr-primary: #122936;
+    $clr-secondary: #219bf3;
+    $radius: 20px;
+
+    .bg {
+        background-color: #09161d;
+    }
+
+    .card {
+        background-color: $clr-primary;
+        border-radius: $radius;
+        padding: 0;
+        min-width: 40rem;
+
+        &::before {
+            content: "";
+            position: absolute;
+            top: -50%;
+            width: 100%;
+            height: 100%;
+            background-color: $clr-secondary;
+            transform: skewY(-15deg);
+            transition: 0.5s;
+        }
+
+        &:hover::before {
+            top: -70%;
+            transform: skewY(30deg);
+        }
+
+        &:hover .productCard1__img-box img {
+            transform: scale(0.8);
+        }
+        &:hover .productCard1__content-cta {
+            opacity: 1;
+            top: 0;
+        }
+    }
+
+    &__img-box {
+        position: relative;
+        width: 100%;
+        @include flex;
+        padding-top: 2rem;
+        z-index: 1;
+        margin-bottom: 3rem;
+
+        img {
+            max-width: 100%;
+            transition: 0.5s;
+        }
+    }
+
+    &__content {
+        &-box {
+            position: relative;
+            @include flex(column);
+            row-gap: 0.7rem;
+            padding: 2rem;
+            z-index: 1;
+        }
+
+        &-title {
+            color: #fff;
+            font-weight: 500;
+            font-size: 1.8rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        &-price {
+            font-size: 2.4rem;
+            font-weight: 500;
+            color: #fff;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        &-cta {
+            position: relative;
+            padding: 1rem 3rem;
+            color: #fff;
+            border-radius: 3rem;
+            background-color: $clr-secondary;
+            text-transform: uppercase;
+            letter-spacing: 1.3x;
+            transition: $transition;
+            opacity: 0;
+            top: 20rem;
+        }
+    }
+}
+//$ --------------- ProductCard1 --------------- $//
