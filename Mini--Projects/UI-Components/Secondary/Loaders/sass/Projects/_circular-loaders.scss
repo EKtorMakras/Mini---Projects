@@ -1,174 +1,427 @@
-@use '../Abstracts'as *;
-
+@use "../Abstracts" as *;
 
 //$ --------------- circularLoader1 --------------- $//
 .circularLoader1 {
+  $clr-primary: #80df41;
+  $clr-secondary: #53be0b;
 
+  $size: 10rem;
 
-    &:hover &__loader {
-        animation: circularLoader1 .5s linear infinite;
+  &:hover &__loader {
+    animation: circularLoader1 0.5s linear infinite;
+  }
+
+  &__bg {
+    background: #02353e;
+  }
+
+  &__loader {
+    height: $size;
+    width: $size;
+    border: 5px solid $clr-primary;
+    border-top-color: $clr-secondary;
+  }
+
+  @keyframes circularLoader1 {
+    to {
+      transform: rotate(360deg);
     }
-
-
-    &__bg {
-        background: #02353e;
-    }
-
-
-    &__loader {
-        height: 10rem;
-        width: 10rem;
-        border-radius: 50%;
-        border: 5px solid #80df41;
-        border-top-color: #53be0b;
-    }
-
-
-    @keyframes circularLoader1 {
-
-        to {
-            transform: rotate(360deg);
-        }
-    }
+  }
 }
 //$ --------------- End Of circularLoader1 --------------- $//
 
-
-
 //$ --------------- circularLoader2 --------------- $//
 .circularLoader2 {
+  $clr-primary: #060f5d;
 
-    $clr-primary: #060f5d;
+  &:hover &__ring {
+    animation: circularLoader2 0.8s linear infinite;
+  }
 
+  &__bg {
+    background-color: rgb(218, 225, 242);
+  }
 
-    &:hover &__ring {
-        animation: circularLoader2 .8s linear infinite;
+  &__wrapper {
+    position: relative;
+    width: 130px;
+    height: 130px;
+  }
+
+  &__text {
+    @include center-pos;
+    @include flex;
+    width: 100%;
+    height: 100%;
+    font-size: 2rem;
+    letter-spacing: 1.5px;
+    color: $clr-primary;
+  }
+
+  &__ring {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    border-left: 4px solid $clr-primary;
+  }
+
+  @keyframes circularLoader2 {
+    0% {
+      transform: rotate(0);
     }
 
-
-    &__bg {
-        background-color: rgb(218, 225, 242);
+    100% {
+      transform: rotate(360deg);
     }
-
-
-    &__wrapper {
-        position: relative;
-        width: 130px;
-        height: 130px;
-    }
-
-
-    &__text {
-        @include center-pos;
-        @include flex;
-        width: 100%;
-        height: 100%;
-        font-size: 2rem;
-        letter-spacing: 1.5px;
-        color: $clr-primary;
-    }
-
-
-    &__ring {
-        width: 100%;
-        height: 100%;
-        border-radius: 50%;
-        border-left: 4px solid  $clr-primary;
-    }
-
-
-    @keyframes circularLoader2 {
-        
-        0% {
-            transform: rotate(0);
-        }
-
-        100%{
-            transform: rotate(360deg);
-        }
-    }
+  }
 }
 //$ --------------- End Of circularLoader2 --------------- $//
 
-
-
 //$ --------------- circularLoader3 --------------- $//
 .circularLoader3 {
+  &:hover &__wrapper div {
+    animation: circularLoader3 0.8s linear infinite;
+  }
 
+  &:hover &__wrapper .middle {
+    animation: circularLoader3 0.8s linear infinite reverse;
+  }
 
-    &:hover &__wrapper div {
-        animation: circularLoader3 .8s linear infinite;
+  &:hover &__wrapper .dot {
+    animation: none;
+  }
+
+  &__bg {
+    background-color: #394957;
+  }
+
+  &__wrapper {
+    position: relative;
+    width: 190px;
+    height: 190px;
+
+    & > div {
+      position: absolute;
+      border-radius: 50%;
     }
 
-    &:hover &__wrapper .middle {
-        animation: circularLoader3 .8s linear infinite reverse;
+    .outer {
+      inset: 0;
+      border-left: 5px solid #eb4d4b;
+      border-right: 5px solid #eb4d4b;
+      border-top: 5px solid transparent;
+      border-bottom: 5px solid transparent;
     }
 
-    &:hover &__wrapper .dot {
-        animation: none;
+    .middle {
+      inset: 25px;
+      border-left: 5px solid #218c74;
+      border-right: 5px solid #218c74;
+      border-top: 5px solid transparent;
+      border-bottom: 5px solid transparent;
     }
 
-
-    &__bg {
-        background-color: #394957;
+    .inner {
+      inset: 60px;
+      border-left: 5px solid #ccae62;
+      border-right: 5px solid #ccae62;
+      border-top: 5px solid transparent;
+      border-bottom: 5px solid transparent;
     }
 
+    .dot {
+      @include center-pos;
+      height: 15px;
+      width: 15px;
+      background-color: #fff;
+    }
+  }
 
-    &__wrapper {
-        position: relative;
-        width: 190px;
-        height: 190px;
-
-
-        & > div {
-            position: absolute;
-            border-radius: 50%;
-        }
-
-
-        .outer{
-            inset: 0;
-            border-left: 5px solid #eb4d4b;
-            border-right: 5px solid #eb4d4b;
-            border-top: 5px solid transparent;
-            border-bottom: 5px solid transparent;
-        }
-
-        .middle{
-            inset: 25px;
-            border-left: 5px solid #218c74;
-            border-right: 5px solid #218c74;
-            border-top: 5px solid transparent;
-            border-bottom: 5px solid transparent;
-        }
-
-        .inner{
-            inset: 60px;
-            border-left: 5px solid #ccae62;
-            border-right: 5px solid #ccae62;
-            border-top: 5px solid transparent;
-            border-bottom: 5px solid transparent;
-        }
-
-        .dot{
-            @include center-pos;
-            height: 15px;
-            width: 15px;
-            background-color: #fff;
-        }
+  @keyframes circularLoader3 {
+    0% {
+      transform: rotate(0);
     }
 
-
-
-    @keyframes circularLoader3 {
-        
-        0% {
-            transform: rotate(0);
-        }
-
-        100%{
-            transform: rotate(360deg);
-        }
+    100% {
+      transform: rotate(360deg);
     }
+  }
 }
 //$ --------------- End Of circularLoader3 --------------- $//
+
+//$ --------------- circularLoader4 --------------- $//
+.circularLoader4 {
+  $clr-primary: coral;
+  $clr-bg: #16123b;
+
+  $size: 10rem;
+
+  &:hover &__loader {
+    animation: circularLoader4 1s ease infinite;
+  }
+
+  &__bg {
+    background: $clr-bg;
+  }
+
+  &__loader {
+    width: $size;
+    height: $size;
+    border-radius: 50%;
+    border: 4px solid transparent;
+    border-top-color: $clr-primary;
+    border-bottom-color: $clr-primary;
+  }
+
+  @keyframes circularLoader4 {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+}
+//$ --------------- End Of circularLoader4 --------------- $//
+
+//$ --------------- circularLoader5 --------------- $//
+.circularLoader5 {
+  $clr-bg: #eaecff;
+  $clr-primary: #8969c5;
+
+  $gradient: conic-gradient(#3dffc9, #f7c723, #eb0ea5, #3dffc9);
+
+  $size: 15rem;
+  $inner-size: 75%;
+
+  &:hover &__loader {
+    animation: circularLoader5 1.4s linear infinite;
+  }
+
+  &__bg {
+    background-color: $clr-bg;
+  }
+
+  &__loader {
+    width: $size;
+    height: $size;
+    background-image: $gradient;
+    border-radius: 50%;
+    border: 4px solid #fff;
+
+    &::before {
+      content: "";
+      background-color: $clr-bg;
+      @include center-pos;
+      width: $inner-size;
+      height: $inner-size;
+      border-radius: 50%;
+      border: 4px solid #fff;
+    }
+  }
+
+  @keyframes circularLoader5 {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+}
+//$ --------------- End Of circularLoader5 --------------- $//
+
+//$ --------------- circularLoader6 --------------- $//
+.circularLoader6 {
+  $clr-bg: transparent;
+  $clr-primary: #aee4e1;
+
+  $size: 22rem;
+
+  $colors: (
+    "red": lightcoral,
+    "blue": rgb(128, 173, 240),
+    "green": rgb(132, 240, 128),
+  );
+
+  --circularLoader6-anim-duration: 1.5s;
+  --circularLoader6-anim-function: ease-in-out;
+
+  &:hover &__loader-sector {
+    animation: circularLoader6-rotate var(--circularLoader6-anim-duration)
+      var(--circularLoader6-anim-function) infinite;
+  }
+  &:hover &__loader-text {
+    animation: circularLoader6-text var(--circularLoader6-anim-duration)
+      var(--circularLoader6-anim-function) infinite alternate;
+  }
+
+  &__bg {
+    background-color: $clr-bg;
+  }
+
+  &__loader {
+    @include flex;
+    width: $size;
+    height: $size;
+    border-radius: 0;
+
+    &-text {
+      --circularLoader6-anim-duration: 2s;
+      --circularLoader6-anim-function: ease-in-out;
+      font-size: 2.8rem;
+      letter-spacing: 3px;
+    }
+
+    &-sector {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      border: 15px solid transparent;
+      pointer-events: none;
+
+      &[data-color="red"] {
+        border-top-color: map-get($colors, "red");
+      }
+      &[data-color="blue"] {
+        --circularLoader6-anim-duration: 2s;
+        --circularLoader6-anim-function: ease-in;
+        border-left-color: map-get($colors, "blue");
+      }
+      &[data-color="green"] {
+        --circularLoader6-anim-duration: 2.5s;
+        --circularLoader6-anim-function: ease-out;
+        border-right-color: map-get($colors, "green");
+      }
+    }
+  }
+
+  @keyframes circularLoader6-rotate {
+    0% {
+      transform: rotate(0);
+    }
+
+    100% {
+      transform: rotate(360deg);
+    }
+  }
+  @keyframes circularLoader6-text {
+    0% {
+      color: rgba(0, 0, 0, 0.1);
+    }
+
+    50% {
+      color: rgba(0, 0, 0, 0.5);
+    }
+
+    100% {
+      color: rgba(0, 0, 0, 0.1);
+    }
+  }
+}
+//$ --------------- End Of circularLoader6 --------------- $//
+
+//$ --------------- circularLoader7 --------------- $//
+.circularLoader7 {
+  $clr-bg: #00253d;
+  $clr-primary: #51eeee;
+
+  $size: 12rem;
+
+  &:hover &__loader {
+    animation: circularLoader7 1s linear infinite;
+  }
+
+  &__bg {
+    background-color: $clr-bg;
+  }
+
+  &__loader {
+    width: $size;
+    height: $size;
+    background-image: linear-gradient(0deg, $clr-bg 40%, $clr-primary 100%);
+
+    &::before {
+      content: "";
+      position: absolute;
+      inset: 20px 20px 0 0;
+      background-color: $clr-bg;
+      border-radius: 50%;
+    }
+
+    &::after {
+      $size: 30px;
+
+      content: "";
+      position: absolute;
+      width: $size;
+      height: $size;
+      background-color: $clr-primary;
+      border-radius: 50%;
+      top: calc($size + 5px);
+      right: -2px;
+      box-shadow: 0 0 5px $clr-primary, 0 0 20px $clr-primary,
+        0 0 40px $clr-primary;
+    }
+  }
+
+  @keyframes circularLoader7 {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+}
+//$ --------------- End Of circularLoader7 --------------- $//
+
+//$ --------------- circularLoader8 --------------- $//
+.circularLoader8 {
+  $clr-bg: #011f38;
+  $clr-primary: #06a8da;
+
+  $size: 10rem;
+
+  &:hover &__loader span::before {
+    animation: circularLoader8 2s linear infinite;
+    animation-delay: calc(0.1s * var(--circularLoader8-i));
+  }
+
+  &__bg {
+    background-color: $clr-bg;
+  }
+
+  &__loader {
+    width: $size;
+    height: $size;
+
+    span {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      transform: rotate(calc(18deg * var(--circularLoader8-i)));
+
+      &::before {
+        $size: 12px;
+
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: $size;
+        height: $size;
+        border-radius: 50%;
+        background-color: $clr-primary;
+        box-shadow: 0 0 10px $clr-primary, 0 0 20px $clr-primary,
+          0 0 40px $clr-primary, 0 0 80px $clr-primary;
+      }
+    }
+  }
+
+  @keyframes circularLoader8 {
+    0% {
+      transform: scale(1);
+    }
+
+    80%,
+    100% {
+      transform: scale(0);
+    }
+  }
+}
+//$ --------------- End Of circularLoader8 --------------- $//

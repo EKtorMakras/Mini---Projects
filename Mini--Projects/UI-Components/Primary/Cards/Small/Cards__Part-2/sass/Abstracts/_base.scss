@@ -1,5 +1,4 @@
-@use 'abstracts'as *;
-
+@use "abstracts" as *;
 
 //% ***************  Resets  *************** //
 
@@ -11,27 +10,24 @@
     box-sizing: border-box;
 }
 
-
 html {
-
     font-size: 62.5%;
-
 
     //# ---- Media ---- //
 
-    @include respond (desktop-big) {
-        font-size: calc(70% + .5vmin); // 1rem ~ 12px //
+    @include respond(desktop-big) {
+        font-size: calc(70% + 0.5vmin); // 1rem ~ 12px //
     }
 
-    @include respond (tablet-land) {
+    @include respond(tablet-land) {
         font-size: 55%; // 1rem ~ 9px //
     }
 
-    @include respond (tablet-port) {
+    @include respond(tablet-port) {
         font-size: 50%; // 1rem ~ 8px //
     }
 
-    @include respond (phone-big) {
+    @include respond(phone-big) {
         font-size: 45%; // 1rem ~ 7px //
     }
 
@@ -39,9 +35,6 @@ html {
 }
 
 //% ***************    *************** //
-
-
-
 
 //% ***************  Generic Styles  *************** //
 
@@ -54,11 +47,9 @@ body {
     padding: 3rem;
 }
 
-
 ul {
     list-style-type: none;
 }
-
 
 a {
     text-decoration: none;
@@ -66,13 +57,11 @@ a {
     display: inline-block;
 }
 
-
 img {
     max-width: 100%;
     display: block;
     object-fit: cover;
 }
-
 
 p {
     font-size: fs(rg);
@@ -82,7 +71,6 @@ p {
     max-width: 40em;
 }
 
-
 input {
     font: inherit;
     color: inherit;
@@ -90,14 +78,12 @@ input {
     outline: none;
 }
 
-
 button,
 input[type="submit"] {
     border: none;
     outline: none;
     cursor: pointer;
 }
-
 
 //^ --- Headings --- //
 
@@ -113,18 +99,15 @@ h4 {
     color: var(--clr-grey-dark-3);
 }
 
-
 h1 {
     font-size: fs(head-1);
     font-weight: fw(thin);
 }
 
-
 h2 {
     font-size: fs(head-2);
     font-weight: fw(light);
 }
-
 
 h3 {
     font-size: fs(head-3);
@@ -140,21 +123,14 @@ h4 {
 
 //% ***************    *************** //
 
-
-
-
 //% ***************  Utilities  *************** //
 
 // Custom Properties
 :root {
-
-    @each $color,
-    $val in $colors {
-
+    @each $color, $val in $colors {
         --clr-#{$color}: #{$val};
     }
 }
-
 
 // container
 .container {
@@ -165,17 +141,14 @@ h4 {
     background-color: var(--clr-grey-light-5);
 }
 
-
 // center text
 .u-center-text {
     text-align: center;
 }
 
-
 // section set-up
 .section {
     padding: 5rem 0;
-
 
     &-center {
         width: 90vw;
@@ -187,12 +160,10 @@ h4 {
         }
     }
 
-
     &-title {
         margin-bottom: 4rem;
         text-align: center;
     }
 }
-
 
 //% ***************    *************** //

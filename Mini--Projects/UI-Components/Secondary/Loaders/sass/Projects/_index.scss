@@ -1,45 +1,38 @@
-@forward './circular-loaders';
-@forward './square-loaders';
-@forward './line-loaders';
-@forward './ball-loaders';
-@forward './text-loaders';
-@forward './loading-bars';
-@forward './loading-bars';
-@forward './creative-loaders';
+@forward "./circular-loaders";
+@forward "./square-loaders";
+@forward "./line-loaders";
+@forward "./dot-loaders";
+@forward "./text-loaders";
+@forward "./loading-bars";
+@forward "./loading-bars";
+@forward "./creative-loaders";
 
-
-
-
-
-// //$ --------------- loader --------------- $//
+//$ --------------- loader --------------- $//
 // .loader {
+//   $clr-bg: #0b0d29;
+//   $clr-primary: #aee4e1;
 
+//   $size: 10rem;
 
-
-//   &:hover &__ring {
-//       animation: loader .8s linear infinite;
+//   &:hover &__loader {
+//     animation: loader 0.8s linear infinite;
 //   }
-
 
 //   &__bg {
+//     background-color: $clr-bg;
 //   }
 
-
-//   &__wrapper {
-//       position: relative;
-//       width: 130px;
-//       height: 130px;
+//   &__loader {
+//     width: $size;
+//     height: $size;
 //   }
-
-
 
 //   @keyframes loader {
-      
-//       0% {
-//       }
+//     0% {
+//     }
 
-//       100%{
-//       }
+//     100% {
+//     }
 //   }
 // }
-// //$ --------------- End Of loader --------------- $//
+//$ --------------- End Of loader --------------- $//

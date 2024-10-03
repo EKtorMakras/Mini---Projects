@@ -1,0 +1,247 @@
+@use "../Abstracts" as *;
+
+//$ --------------- dotLoader1 --------------- $//
+.dotLoader1 {
+  min-height: 50rem;
+
+  &:hover li {
+    animation: dotLoader1 0.6s linear infinite;
+  }
+
+  &__bg {
+    background-color: #112d38;
+  }
+
+  ul {
+    display: flex;
+    gap: 1.8rem;
+    border-bottom: 10px solid #fff;
+  }
+
+  li {
+    width: 3rem;
+    height: 3rem;
+    background-color: #fff;
+    border-radius: 50%;
+
+    &:nth-child(1) {
+      animation-delay: 0.4s;
+    }
+    &:nth-child(2) {
+      animation-delay: 0.6s;
+    }
+    &:nth-child(3) {
+      animation-delay: 0.8s;
+    }
+    &:nth-child(4) {
+      animation-delay: 0;
+    }
+    &:nth-child(5) {
+      animation-delay: 0.3s;
+    }
+  }
+
+  @keyframes dotLoader1 {
+    0% {
+      transform: translateY(0);
+    }
+
+    50% {
+      transform: translateY(-100px);
+    }
+
+    100% {
+      transform: translateY(0);
+    }
+  }
+}
+//$ --------------- End of dotLoader1 --------------- $//
+
+//$ --------------- dotLoader2 --------------- $//
+.dotLoader2 {
+  $clr-bg: #c7caee;
+  $clr-primary: purple;
+  $clr-secondary: palevioletred;
+
+  $anim-duration: 2.5s;
+  $size: 4.5rem;
+
+  &:hover &__loader {
+    animation: dotLoader2-rotate $anim-duration linear infinite;
+  }
+  &:hover &__circle {
+    transform: scale(0);
+    animation: dotLoader2-grow $anim-duration * 0.5 linear infinite;
+
+    &:nth-child(2) {
+      animation-delay: 0.75s;
+    }
+  }
+
+  &__bg {
+    background-color: $clr-bg;
+  }
+
+  &__loader {
+    height: $size;
+    transform-origin: bottom center;
+  }
+
+  &__circle {
+    display: inline-block;
+    width: $size;
+    height: $size;
+    background-color: $clr-primary;
+    border-radius: 50%;
+
+    &:nth-child(2) {
+      background-color: $clr-secondary;
+    }
+  }
+
+  @keyframes dotLoader2-rotate {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+
+  @keyframes dotLoader2-grow {
+    50% {
+      transform: scale(1);
+    }
+  }
+}
+//$ --------------- End Of dotLoader2 --------------- $//
+
+//$ --------------- dotLoader3 --------------- $//
+.dotLoader3 {
+  $clr-bg: #161941;
+  $clr-primary: #aee4e1;
+
+  $size: 3rem;
+
+  $dot-colors: (hsl(315, 80%, 55%), hsl(152, 80%, 55%), hsl(212, 80%, 55%));
+
+  &:hover &__circle {
+    width: 0;
+    height: 0;
+    animation: dotLoader3 0.6s infinite alternate;
+  }
+
+  &__bg {
+    background-color: $clr-bg;
+  }
+
+  &__loader {
+    @include flex($gap: 8px);
+    width: 15rem;
+  }
+
+  &__circle {
+    display: inline-block;
+    width: $size;
+    height: $size;
+    border-radius: 50%;
+    transform: translate3d(0);
+
+    @for $i from 1 through length($dot-colors) {
+      &:nth-child(#{$i}) {
+        background-color: nth($dot-colors, $i);
+      }
+    }
+
+    &:nth-child(2) {
+      animation-delay: 0.2s !important;
+    }
+
+    &:nth-child(3) {
+      animation-delay: 0.4s !important;
+    }
+  }
+
+  @keyframes dotLoader3 {
+    to {
+      width: $size;
+      height: $size;
+      transform: translate3d(0, -16px, 0);
+    }
+  }
+}
+//$ --------------- End Of dotLoader3 --------------- $//
+
+//$ --------------- dotLoader4 --------------- $//
+.dotLoader4 {
+  $clr-bg: #f5faff;
+  $clr-text: #475681;
+  $clr-primary: #2980b9;
+  $clr-secondary: #74baff72;
+
+  $size: 14rem;
+
+  &:hover &__loader span:nth-child(even)::before {
+    animation: dotLoader4 1.3s linear infinite;
+  }
+
+  &__bg {
+    background-color: $clr-bg;
+  }
+
+  &__wrapper {
+    position: relative;
+  }
+
+  &__loader {
+    width: $size;
+    height: $size;
+
+    span {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      transform: rotate(calc(45deg * var(--dotLoader4-i)));
+
+      &::before {
+        $size: 20px;
+
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: $size;
+        height: $size;
+        border-radius: 50%;
+        background-color: $clr-secondary;
+      }
+
+      &:nth-child(even)::before {
+        background-color: $clr-primary;
+        transform-origin: 50px;
+      }
+    }
+  }
+
+  &__text {
+    @include center-pos;
+    color: $clr-text;
+    font-size: 2.4rem;
+    font-weight: 700;
+  }
+
+  @keyframes dotLoader4 {
+    0%,
+    25% {
+      transform: rotate(0deg) scale(1);
+    }
+
+    50% {
+      transform: rotate(90deg) scale(1.3);
+    }
+
+    75% {
+      transform: rotate(180deg) scale(1);
+    }
+  }
+}
+//$ --------------- End Of dotLoader4 --------------- $//

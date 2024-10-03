@@ -57,3 +57,26 @@
   }
 }
 //$ --------------- End of gradientBtn1 --------------- $//
+
+//$ --------------- gradientBtn2 --------------- $//
+.gradientBtn2 {
+  $clr-text: #fff;
+  $radius: 15px;
+
+  &__btn {
+    border-radius: $radius;
+    padding: 2.2rem 5rem;
+    font-size: 2.5rem;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    color: $clr-text;
+    background-image: linear-gradient(
+      to right bottom,
+      var(--gradientBtn2-gradient-color1),
+      var(--gradientBtn2-gradient-color2)
+    );
+    transition: --gradientBtn2-gradient-color1 1.5s,
+      --gradientBtn2-gradient-color2 1.5s;
+  }
+}
+//$ --------------- End of gradientBtn2 --------------- $//

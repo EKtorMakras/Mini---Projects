@@ -1,29 +1,22 @@
-@use '../Abstracts'as *;
-
+@use "../Abstracts" as *;
 
 //$ --------------- lineLoader1 --------------- $//
 .lineLoader1 {
-
-
   &:hover &__loader {
     animation: lineLoader1 1.2s linear infinite alternate;
   }
 
-  
   &__bg {
     background-color: #112338;
   }
-
 
   &__loader {
     width: max(60%, 150px);
     height: 3px;
     background-color: #fff;
   }
- 
 
   @keyframes lineLoader1 {
-    
     0% {
       transform: scale(0);
       transform-origin: left;
@@ -47,14 +40,10 @@
 }
 //$ --------------- End of lineLoader1 --------------- $//
 
-
-
 //$ --------------- lineLoader2 --------------- $//
 .lineLoader2 {
-
-
-  &:hover &__loader span{
-    animation: lineLoader2 .8s linear infinite;
+  &:hover &__loader span {
+    animation: lineLoader2 0.8s linear infinite;
 
     @for $i from 1 through 8 {
       &:nth-child(#{$i}) {
@@ -63,17 +52,14 @@
     }
   }
 
-  
   &__bg {
     background-color: #044129;
   }
 
-
   &__loader {
-
     display: flex;
     gap: 1rem;
-    
+
     span {
       width: 6px;
       height: 40px;
@@ -82,10 +68,8 @@
       transform-origin: bottom;
     }
   }
- 
 
   @keyframes lineLoader2 {
-
     0% {
       transform: scaleY(0);
     }
@@ -98,18 +82,15 @@
       transform: scaleY(0);
     }
   }
-
 }
 //$ --------------- End of lineLoader2 --------------- $//
 
-
-
 //$ --------------- lineLoader3 --------------- $//
 .lineLoader3 {
+  $colors: (#2eeca8, #a0ec2e, #dc2eec, #2eb3ec, #ec542e, #2e64ec);
 
-
-  &:hover &__loader span{
-    animation: lineLoader3 .8s linear infinite;
+  &:hover &__loader span {
+    animation: lineLoader3 0.8s linear infinite;
 
     @for $i from 2 through 6 {
       &:nth-child(#{$i}) {
@@ -118,47 +99,28 @@
     }
   }
 
-  
   &__bg {
     background-color: #34024b;
   }
 
-
   &__loader {
-
     display: flex;
-    gap: .5rem;
-    
+    gap: 0.5rem;
+
     span {
       width: 10px;
       height: 60px;
       background-color: #fff;
-      
 
-      &:nth-child(1){
-        background-color: #2eeca8;
-      }
-      &:nth-child(2){
-        background-color: #a0ec2e;
-      }
-      &:nth-child(3){
-        background-color: #dc2eec;
-      }
-      &:nth-child(4){
-        background-color: #2eb3ec;
-      }
-      &:nth-child(5){
-        background-color: #ec542e;
-      }
-      &:nth-child(6){
-        background-color: #2e64ec;
+      @for $i from 1 through length($colors) {
+        &:nth-child(#{$i}) {
+          background-color: nth($colors, $i);
+        }
       }
     }
   }
- 
 
   @keyframes lineLoader3 {
-
     0% {
       transform: scaleY(0.1);
     }
@@ -168,13 +130,12 @@
     }
 
     60% {
-      transform: scaleY(.1);
+      transform: scaleY(0.1);
     }
 
     100% {
-      transform: scaleY(.1);
+      transform: scaleY(0.1);
     }
   }
-
 }
 //$ --------------- End of lineLoader3 --------------- $//

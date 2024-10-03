@@ -251,7 +251,7 @@ p {
 :where(.project > .btn-container > *[class*=__btn]) {
   border: none;
   outline: none;
-  font-size: 2rem;
+  font-size: 2.3rem;
   padding: 1.8rem 3rem;
   min-width: 18rem;
   background-color: rgb(226, 102, 122);
@@ -276,6 +276,7 @@ p {
   justify-content: center;
   align-items: center;
   text-align: center;
+  overflow: hidden;
 }
 
 ._3DBtn1__btn {
@@ -671,6 +672,87 @@ p {
   height: 100%;
   background-image: linear-gradient(to left, rgba(255, 255, 255, 0.15), transparent);
   transform: skewX(45deg);
+}
+
+.glassmorphismBtn2 .btn-container {
+  background-color: #131c30;
+}
+.glassmorphismBtn2__btn {
+  background-color: transparent;
+  color: #333;
+  border-radius: 1rem;
+  padding: 0;
+  outline: 0;
+  overflow: visible;
+  transition: translate 200ms;
+}
+.glassmorphismBtn2__btn::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background-color: #36bdf2;
+  z-index: -1;
+  transition: translate 200ms, scale 200ms;
+  animation: glassmorphismBtn2-exit forwards 200ms;
+}
+.glassmorphismBtn2__btn:hover .glassmorphismBtn2__text, .glassmorphismBtn2__btn:focus-visible .glassmorphismBtn2__text {
+  outline: 1px solid rgba(255, 255, 255, 0.7);
+  translate: 0 -0.7rem;
+  background-color: rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(5px);
+}
+.glassmorphismBtn2__btn:hover .glassmorphismBtn2__text::before, .glassmorphismBtn2__btn:focus-visible .glassmorphismBtn2__text::before {
+  opacity: 0.5;
+}
+.glassmorphismBtn2__btn:hover::after, .glassmorphismBtn2__btn:focus-visible::after {
+  scale: 0.95;
+  translate: 0 0.42rem;
+  animation: glassmorphismBtn2-enter forwards 200ms;
+}
+.glassmorphismBtn2__btn:active .glassmorphismBtn2__text {
+  translate: 0 -0.5rem;
+  background-color: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+}
+.glassmorphismBtn2__btn:active::after {
+  translate: 0 0.3rem;
+  scale: 0.85;
+  animation: none;
+}
+.glassmorphismBtn2__text {
+  background-color: rgba(255, 255, 255, 0);
+  backdrop-filter: blur(0px);
+  padding: 1.6rem 5rem;
+  border-radius: inherit;
+  overflow: hidden;
+  font-size: 2.7rem;
+  transition: translate 200ms, background-color 200ms, backdrop-filter 200ms;
+}
+.glassmorphismBtn2__text::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-image: url("data:image/svg+xml, %3C!-- svg: first layer --%3E%3Csvg viewBox='0 0 171 171' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='3.74' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+  opacity: 0;
+  transition: opacity 200ms;
+}
+@keyframes glassmorphismBtn2-enter {
+  from {
+    transform: translate(0, 0);
+  }
+  to {
+    transform: translate(calc(var(--glassmorphismBtn2-x-motion) * 0.3 * -1), calc(var(--glassmorphismBtn2-y-motion) * 0.3 * -1));
+  }
+}
+@keyframes glassmorphismBtn2-exit {
+  from {
+    transform: translate(calc(var(--glassmorphismBtn2-x-motion) * 0.3 * -1), calc(var(--glassmorphismBtn2-y-motion) * 0.3 * -1));
+  }
+  to {
+    transform: translate(0, 0);
+  }
 }
 
 .fillOnHoverBtn1__btn {
@@ -2725,4 +2807,15 @@ p {
   100% {
     background-position: 400%;
   }
+}
+
+.gradientBtn2__btn {
+  border-radius: 15px;
+  padding: 2.2rem 5rem;
+  font-size: 2.5rem;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  color: #fff;
+  background-image: linear-gradient(to right bottom, var(--gradientBtn2-gradient-color1), var(--gradientBtn2-gradient-color2));
+  transition: --gradientBtn2-gradient-color1 1.5s, --gradientBtn2-gradient-color2 1.5s;
 }/*# sourceMappingURL=style.css.map */

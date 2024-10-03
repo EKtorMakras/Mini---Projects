@@ -1,17 +1,13 @@
-@use '../Abstracts'as *;
-
-
+@use "../Abstracts" as *;
 
 //$ --------------- racingAnimation --------------- $//
 .racingAnimation {
-
   min-height: 80rem;
   margin-bottom: 5rem;
 
   &:hover &__bg {
     animation: racingAnimation 12s linear infinite;
   }
-
 
   &__bg {
     background: url(../images/racingAnimation/bg.jpg);
@@ -20,27 +16,24 @@
     background-size: cover;
   }
 
-
   &__img {
     position: absolute;
 
-    &--car{
+    &--car {
       width: 23rem;
       left: 25%;
       bottom: -5rem;
       z-index: 2;
     }
 
-    &--motorbike{
+    &--motorbike {
       width: 15rem;
       left: 50%;
       bottom: 5rem;
     }
   }
 
-
   @keyframes racingAnimation {
-
     from {
       background-position: bottom left;
     }
@@ -52,23 +45,18 @@
 }
 //$ --------------- End Of racingAnimation --------------- $//
 
-
-
 //$ --------------- heartBeatAnimation --------------- $//
 .heartBeatAnimation {
-
   &:hover &__heart {
     animation: heartBeatAnimation 1.8s linear infinite;
   }
 
-  
   &__bg {
     @include flex;
     background-color: #444;
     height: 100%;
     width: 100%;
   }
-
 
   &__heart {
     position: relative;
@@ -77,9 +65,9 @@
     background-color: #ff3838;
     transform: rotate(45deg);
 
-
-    &::before,&::after {
-      content: '';
+    &::before,
+    &::after {
+      content: "";
       position: absolute;
       top: 0;
       left: 0;
@@ -88,20 +76,18 @@
       border-radius: 50%;
     }
 
-    &::before{
+    &::before {
       background-color: #ff3838;
       transform: translateY(-50%);
     }
 
-    &::after{
+    &::after {
       background-color: #ff3838;
       transform: translateX(-50%);
     }
   }
 
-
   @keyframes heartBeatAnimation {
-    
     0% {
       transform: rotate(45deg) scale(1);
     }
@@ -125,27 +111,20 @@
     100% {
       transform: rotate(45deg) scale(1);
     }
-
   }
 }
 //$ --------------- End Of heartBeatAnimation --------------- $//
 
-
-
 //$ --------------- rainAnimation --------------- $//
 .rainAnimation {
-
-
   &:hover &__rain {
-    animation: rainAnimation .2s linear infinite;
+    animation: rainAnimation 0.2s linear infinite;
   }
-
 
   &__bg {
-    background: url(../images/rainAnimation/bg.jpg) no-repeat; 
+    background: url(../images/rainAnimation/bg.jpg) no-repeat;
     background-size: cover;
   }
-
 
   &__rain {
     height: 100%;
@@ -153,46 +132,38 @@
     background: url(../images/rainAnimation/rain.png);
   }
 
+  @keyframes rainAnimation {
+    0% {
+      background-position: 0% 0%;
+    }
 
-@keyframes rainAnimation {
-  
-  0% {
-    background-position: 0% 0%;
+    100% {
+      background-position: 20% -80%;
+    }
   }
-
-  100% {
-    background-position: 20% -80%;
-  }
-}
 }
 //$ --------------- End Of rainAnimation --------------- $//
 
-
-
 //$ --------------- newtonsCradle --------------- $//
 .newtonsCradle {
-
   min-height: 60rem;
 
   &:hover &__cradle span {
-    &:nth-child(1){
+    &:nth-child(1) {
       animation: newtonsCradle-let-arm 2s ease-in infinite;
     }
 
-    &:last-child{
+    &:last-child {
       animation: newtonsCradle-right-arm 2s ease-in infinite;
       animation-delay: 1s;
     }
   }
 
-
   &__bg {
     background-color: #1d253d;
   }
 
-
   &__cradle {
-
     display: flex;
     gap: 5.2rem;
     border-top: 10px solid #fff;
@@ -205,9 +176,8 @@
       position: relative;
       transform-origin: top;
 
-
       &::after {
-        content: '';
+        content: "";
         position: absolute;
         bottom: 0;
         left: 0;
@@ -220,18 +190,15 @@
     }
   }
 
-
-
   @keyframes newtonsCradle-let-arm {
-    
     0% {
       transform: rotate(0);
     }
-    
+
     25% {
       transform: rotate(60deg);
     }
-    
+
     50% {
       transform: rotate(0deg);
     }
@@ -241,17 +208,15 @@
     }
   }
 
-
   @keyframes newtonsCradle-right-arm {
-    
     0% {
       transform: rotate(0);
     }
-    
+
     25% {
       transform: rotate(-60deg);
     }
-    
+
     50% {
       transform: rotate(0deg);
     }
@@ -262,7 +227,3 @@
   }
 }
 //$ --------------- End Of newtonsCradle --------------- $//
-
-
-
-

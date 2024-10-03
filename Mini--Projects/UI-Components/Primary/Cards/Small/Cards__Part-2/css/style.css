@@ -190,7 +190,7 @@ h4 {
 
 .projects-container {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(45rem, 100%), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(50rem, 100%), 1fr));
   column-gap: 4rem;
   row-gap: 8rem;
 }
@@ -201,7 +201,7 @@ h4 {
   display: flex;
   flex-direction: column;
   gap: 2rem;
-  min-height: 65rem;
+  min-height: 75rem;
 }
 .project-title {
   text-transform: capitalize;
@@ -276,6 +276,7 @@ h4 {
   flex-direction: row;
   justify-content: center;
   align-items: center;
+  gap: 0;
   height: 100%;
   width: 100%;
   padding: 3rem;
@@ -288,6 +289,8 @@ h4 {
   padding: 2rem 2.5rem;
   height: 100%;
   background-color: #fff;
+  width: 90%;
+  min-width: 35rem;
 }
 
 .profileCard1__card {
@@ -484,6 +487,7 @@ h4 {
   flex-direction: row;
   justify-content: center;
   align-items: center;
+  gap: 0;
   padding-top: 2rem;
   z-index: 1;
   margin-bottom: 3rem;
@@ -498,6 +502,7 @@ h4 {
   flex-direction: column;
   justify-content: center;
   align-items: center;
+  gap: 0;
   row-gap: 0.7rem;
   padding: 2rem;
   z-index: 1;
@@ -527,4 +532,158 @@ h4 {
   transition: all 0.3s ease;
   opacity: 0;
   top: 20rem;
+}
+
+.productCard2 .bg {
+  background-color: #131313;
+}
+.productCard2 .card {
+  background-color: #232323;
+  border-radius: 20px;
+  isolation: isolate;
+  padding: 0;
+}
+.productCard2 .card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #9bdc22;
+  clip-path: circle(40% at 80% 20%);
+  transition: 0.5s;
+  z-index: -1;
+}
+.productCard2 .card::after {
+  content: "Nike";
+  position: absolute;
+  top: 30%;
+  font-size: 10em;
+  color: rgba(255, 255, 255, 0.0196078431);
+  font-weight: 800;
+  z-index: 1;
+}
+.productCard2 .card:hover::before {
+  clip-path: circle(80% at 80% -20%);
+}
+.productCard2 .card:hover .productCard2__img-box {
+  top: 0;
+  transform: translateY(0);
+}
+.productCard2 .card:hover .productCard2__content-box {
+  height: 55%;
+}
+.productCard2 .card:hover .productCard2__content-size {
+  opacity: 1;
+  transition-delay: 0.5s;
+}
+.productCard2 .card:hover .productCard2__content-color {
+  opacity: 1;
+  transition-delay: 0.6s;
+}
+.productCard2 .card:hover .productCard2__cta {
+  opacity: 1;
+  transform: translateY(0);
+}
+.productCard2__img-box {
+  position: absolute;
+  width: 100%;
+  height: 40%;
+  top: 40%;
+  transform: translateY(-50%);
+  z-index: 10;
+  transition: 0.5s;
+}
+.productCard2__img-box img {
+  width: 60%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(-25deg);
+  transition: 0.5s;
+}
+.productCard2__content-box {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 20%;
+  text-align: center;
+  z-index: 5;
+  transition: 1s;
+  padding: 10px 20px;
+}
+.productCard2__content-title {
+  font-size: 4rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: #fff;
+}
+.productCard2__content-title--secondary {
+  color: #fff;
+  font-size: 2.5rem;
+  font-weight: 300;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin: 0;
+}
+.productCard2__content-size {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  opacity: 0;
+  transition: 0.5s;
+  margin-block: 2rem;
+}
+.productCard2__content-size span {
+  width: 25px;
+  height: 25px;
+  line-height: 24px;
+  font-size: 1.4rem;
+  color: #111;
+  background-color: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.productCard2__content-size span:hover {
+  background: #9bdc22;
+}
+.productCard2__content-color {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  opacity: 0;
+}
+.productCard2__content-color span {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+.productCard2__content-color span[data-color=red] {
+  background-color: #920505;
+}
+.productCard2__content-color span[data-color=green] {
+  background-color: #9bdc22;
+}
+.productCard2__content-color span[data-color=blue] {
+  background-color: #052692;
+}
+.productCard2__cta {
+  font-size: 2.2rem;
+  margin-top: 4rem;
+  display: inline-block;
+  padding: 0.7em 1.6em;
+  background-color: #9bdc22;
+  border-radius: 4px;
+  opacity: 0;
+  transform: translateY(50px);
+  transition: transform 0.5s 0.75s, opacity 0.5s 0.75s, background-color 0.3s 0s;
+}
+.productCard2__cta:hover {
+  background-color: #6c9a18;
 }/*# sourceMappingURL=style.css.map */
