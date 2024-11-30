@@ -1,48 +1,194 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Buttons --- Part-2</title>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Buttons --- Part-2</title>
 
-    <!-- font-awesome -->
-    <link
-      rel="stylesheet"
-      href="https://use.fontawesome.com/releases/v5.7.1/css/all.css"
-      integrity="sha384-fnmOCqbTlWIlj8LyTjo7mOUStjsKC4pOpQbqyi7RrhN7udi9RwhKkMHpvLbHG9Sr"
-      crossorigin="anonymous"
-    />
+        <!-- font-awesome -->
+        <link
+            rel="stylesheet"
+            href="https://use.fontawesome.com/releases/v5.7.1/css/all.css"
+            integrity="sha384-fnmOCqbTlWIlj8LyTjo7mOUStjsKC4pOpQbqyi7RrhN7udi9RwhKkMHpvLbHG9Sr"
+            crossorigin="anonymous"
+        />
 
-    <!-- CSS  -->
-    <link rel="stylesheet" href="css/style.css" />
-  </head>
+        <!-- CSS  -->
+        <link rel="stylesheet" href="css/style.css" />
 
-  <body>
-    <div class="container">
-      <h1 class="heading--main"> Buttons --- Part-2 </h1>
+        <!-- Js -->
+        <script src="js/main.js" defer type="module"></script>
+    </head>
 
-      <div class="projects-container">
-        <div class="separator">Toggle Buttons</div>
+    <body>
+        <div class="container">
+            <h1 class="heading--main">Buttons --- Part-2</h1>
 
-        <!--* -------------- Toggle Buttons -------------- *-->
-        <!--& ----- Start Of toggleBtn1 ----- -->
+            <div class="projects-container">
+                <div class="separator">Toggle Buttons</div>
 
-        <div class="project toggleBtn1">
-          <h2 class="project-title">toggleBtn1</h2>
+                <!--* -------------- Toggle Buttons -------------- *-->
+                <!--& ----- Start Of toggleBtn1 ----- -->
+                <div class="project toggleBtn1">
+                    <h2 class="project-title">toggleBtn1</h2>
 
-          <div class="btn-container">
-            <input
-              type="checkbox"
-              name="toggleBtn1"
-              id="toggleBtn1"
-              class="toggleBtn1__btn"
-            />
-          </div>
+                    <div class="bg">
+                        <input
+                            type="checkbox"
+                            name="toggleBtn1"
+                            id="toggleBtn1"
+                            class="toggleBtn1__btn"
+                        />
+                    </div>
+                </div>
+                <!--& ----- Start Of toggleBtn1 ----- -->
+                <!--* -------------- End Of Toggle Buttons -------------- *-->
+
+                <div class="separator">Hamburger Buttons</div>
+
+                <!--* -------------- Hamburger Buttons -------------- *-->
+                <!--& ----- Start Of hamburgerBtn1 ----- -->
+                <div class="project hamburgerBtn1">
+                    <h2 class="project-title">hamburgerBtn1</h2>
+
+                    <div class="bg">
+                        <div class="hamburgerBtn1__btn">
+                            <div class="hamburgerBtn1__btn-burger"></div>
+                        </div>
+                    </div>
+                </div>
+                <!--& ----- Start Of hamburgerBtn1 ----- -->
+
+                <!--& ----- Start Of hamburgerBtn2 ----- -->
+                <div class="project hamburgerBtn2">
+                    <h2 class="project-title">hamburgerBtn2</h2>
+
+                    <div class="bg">
+                        <div class="hamburgerBtn2__btn">
+                            <span
+                                class="hamburgerBtn2__line hamburgerBtn2__line--top"
+                            ></span>
+                            <span
+                                class="hamburgerBtn2__line hamburgerBtn2__line--middle"
+                            ></span>
+                            <span
+                                class="hamburgerBtn2__line hamburgerBtn2__line--bottom"
+                            ></span>
+                        </div>
+                    </div>
+                </div>
+                <!--& ----- Start Of hamburgerBtn2 ----- -->
+
+                <!--& ----- Start Of hamburgerBtn3 ----- -->
+                <div class="project hamburgerBtn3">
+                    <h2 class="project-title">hamburgerBtn3</h2>
+
+                    <div class="bg">
+                        <div class="hamburgerBtn3__btn" aria-expanded="false">
+                            <svg
+                                class="hamburgerBtn3__burger"
+                                viewBox="0 0 100 100"
+                            >
+                                <rect
+                                    style="--multiplier: 0.315"
+                                    class="hamburgerBtn3__line hamburgerBtn3__line--top"
+                                ></rect>
+                                <rect
+                                    style="--multiplier: 0.5625"
+                                    class="hamburgerBtn3__line hamburgerBtn3__line--middle"
+                                ></rect>
+                                <rect
+                                    style="--multiplier: 0.8125"
+                                    class="hamburgerBtn3__line hamburgerBtn3__line--bottom"
+                                ></rect>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <!--& ----- Start Of hamburgerBtn3 ----- -->
+
+                <!--& ----- Start Of hamburgerBtn4 ----- -->
+                <div class="project hamburgerBtn4">
+                    <h2 class="project-title">hamburgerBtn4</h2>
+
+                    <div class="bg">
+                        <div class="hamburgerBtn4__btn" aria-expanded="false">
+                            <svg
+                                class="hamburgerBtn4__burger"
+                                viewBox="0 0 100 100"
+                            >
+                                <line
+                                    x1="90"
+                                    x2="10"
+                                    y1="40"
+                                    y2="40"
+                                    stroke-width="10"
+                                    stroke-linecap="round"
+                                    stroke-dasharray="80"
+                                    stroke-dashoffset="0"
+                                    class="hamburgerBtn4__line hamburgerBtn4__line--top"
+                                ></line>
+                                <line
+                                    x1="10"
+                                    x2="90"
+                                    y1="60"
+                                    y2="60"
+                                    stroke-width="10"
+                                    stroke-linecap="round"
+                                    stroke-dasharray="80"
+                                    stroke-dashoffset="0"
+                                    class="hamburgerBtn4__line hamburgerBtn4__line--bottom"
+                                ></line>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <!--& ----- Start Of hamburgerBtn4 ----- -->
+
+                <!--& ----- Start Of hamburgerBtn5 ----- -->
+                <div class="project hamburgerBtn5">
+                    <h2 class="project-title">hamburgerBtn5</h2>
+
+                    <div class="bg">
+                        <div class="hamburgerBtn5__btn" aria-expanded="false">
+                            <svg
+                                fill="none"
+                                class="hamburgerBtn5__burger"
+                                viewBox="-10 -10 120 120"
+                                width="250"
+                            >
+                                <path
+                                    class="hamburgerBtn5__line"
+                                    stroke-width="10"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    d="m 20 40 h 60 a 1 1 0 0 1 0 20 h -60 a 1 1 0 0 1 0 -40 h 30 v 70"
+                                ></path>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <!--& ----- Start Of hamburgerBtn4 ----- -->
+
+                <!--& ----- Start Of hamburgerBtn8 ----- -->
+                <div class="project hamburgerBtn8">
+                    <h2 class="project-title">hamburgerBtn8</h2>
+
+                    <div class="bg">
+                        <div class="hamburgerBtn8__btn">
+                            <span
+                                class="rectangle rectangle--top rectangle--small"
+                            ></span>
+                            <span class="rectangle rectangle--middle"></span>
+                            <span
+                                class="rectangle rectangle--bottom rectangle--small"
+                            ></span>
+                        </div>
+                    </div>
+                </div>
+                <!--& ----- Start Of hamburgerBtn8 ----- -->
+                <!--* -------------- End Of Hamburger Buttons -------------- *-->
+            </div>
         </div>
-
-        <!--& ----- Start Of toggleBtn1 ----- -->
-        <!--* -------------- End Of Toggle Buttons -------------- *-->
-      </div>
-    </div>
-  </body>
+    </body>
 </html>

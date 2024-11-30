@@ -1,6 +1,6 @@
- :root {
-  --transition: .3s ease;
-  --bgColor: #f9fafb
+:root {
+    --transition: 0.3s ease;
+    --bgColor: #9bb6d1;
 }
 
 *,
@@ -12,50 +12,56 @@
 }
 
 body {
-  overflow-x: hidden;
-  background-color: var(--bgColor);
-  transition: var(--transition);
-  line-height: 1.6;
+    overflow-x: hidden;
+    background-color: var(--bgColor);
+    transition: var(--transition);
+    line-height: 1.6;
 }
 
 p {
-  max-width: 45em;
+    max-width: 45em;
 }
-
 
 ul {
-  list-style-type: none;
+    list-style-type: none;
 }
-
 
 a {
-  display: inline-block;
-  text-decoration: none;
-  transition: var(--transition);
+    display: inline-block;
+    text-decoration: none;
+    transition: var(--transition);
 }
 
-
-img,picture,svg,video {
-  max-width: 100%;
-  display: block;
-  object-fit: cover;
+img,
+picture,
+svg,
+video {
+    max-width: 100%;
+    display: block;
+    object-fit: cover;
 }
 
-
-input,textarea,select,button {
-  font: inherit;
-  color: inherit;
-  border: none;
-  outline: none;
+input,
+textarea,
+select,
+button {
+    font: inherit;
+    color: inherit;
+    border: none;
+    outline: none;
 }
-
 
 button,
 input[type="submit"] {
-  cursor: pointer;
-  transition: var(--transition);
+    cursor: pointer;
+    transition: var(--transition);
 }
 
+.container {
+    display: grid;
+    place-items: center;
+    min-height: 100dvh;
+}
 
 /* ---------------------------------------- Comments---------------------------------------------- */
 

@@ -1,0 +1,381 @@
+@use "../Abstracts" as *;
+
+//$ --------------- hamburgerBtn1 --------------- $//
+.hamburgerBtn1 {
+    $clr-bg: #272727;
+
+    .bg {
+        background: $clr-bg;
+    }
+
+    &__btn {
+        $size: 8rem;
+
+        @include flex;
+        width: $size;
+        height: $size;
+        border: 4px solid #fff;
+        border-radius: 3px;
+        background-color: transparent;
+
+        &-burger {
+            $offset: 16px;
+            $width: 5rem;
+            $height: 5px;
+
+            width: $width;
+            flex-shrink: 0;
+            height: $height;
+            background-color: #fff;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(255, 101, 47, 0.2);
+            transition: $transition;
+
+            &:after,
+            &::before {
+                content: "";
+                position: absolute;
+                width: $width;
+                flex-shrink: 0;
+                height: $height;
+                background-color: #fff;
+                border-radius: 5px;
+                box-shadow: 0 2px 5px rgba(255, 101, 47, 0.2);
+                transition: $transition;
+            }
+
+            &::before {
+                transform: translateX(-50%) translateY(($offset * -1));
+            }
+            &::after {
+                transform: translateX(-50%) translateY($offset);
+            }
+        }
+
+        // * Animation * //
+        &.open .hamburgerBtn1__btn-burger {
+            $offset: 35px;
+
+            transform: translateX(-50px);
+            background: transparent;
+            box-shadow: none;
+
+            &::before {
+                transform: rotate(45deg) translate($offset, $offset * -1);
+                left: 0;
+            }
+            &::after {
+                transform: rotate(-45deg) translate($offset, $offset);
+                left: 0;
+            }
+        }
+    }
+}
+//$ --------------- End Of hamburgerBtn1 --------------- $//
+
+//$ --------------- hamburgerBtn2 --------------- $//
+.hamburgerBtn2 {
+    $clr-bg: #1f1f1f;
+    $clr-primary: #f44336;
+    $btn-size: 80px;
+    $line-width: $btn-size * 0.7;
+    $line-height: $btn-size * 0.08;
+    $line-y-translation: $btn-size * 0.3;
+    $line-x-translation: $line-y-translation * -0.3;
+    $transition-duration: 0.5s;
+    $radius: 4px;
+
+    .bg {
+        background: $clr-bg;
+        position: relative;
+    }
+
+    &__btn {
+        @include flex(column, $gap: 1.6rem);
+        width: $btn-size;
+        height: $btn-size;
+        border: 4px solid $clr-primary;
+        transition: $transition-duration;
+
+        &.active {
+            border-radius: 50%;
+        }
+    }
+
+    &__line {
+        position: absolute;
+        width: $line-width;
+        height: $line-height;
+        background-color: #fff;
+        display: block;
+        transform-origin: center;
+        transition: $transition-duration;
+
+        &--top {
+            top: 20%;
+
+            &.active {
+                left: $line-x-translation;
+                transform: rotate(-45deg) translateY($line-y-translation);
+            }
+        }
+        &--middle {
+            &.active {
+                opacity: 0;
+            }
+        }
+        &--bottom {
+            bottom: 20%;
+
+            &.active {
+                left: $line-x-translation;
+                transform: rotate(45deg) translateY($line-y-translation * -1);
+            }
+        }
+    }
+}
+//$ --------------- End Of hamburgerBtn2 --------------- $//
+
+//$ --------------- hamburgerBtn3 --------------- $//
+.hamburgerBtn3 {
+    $clr-bg: #fff6f6;
+    $clr-primary: #333;
+
+    --hamburgerBtn3-btn-width: 80px;
+    --line-x: calc(var(--hamburgerBtn3-btn-width) * 0.125);
+
+    $radius: 1rem;
+    $transition-duration: 0.3s;
+
+    .bg {
+        background: $clr-bg;
+    }
+
+    &__btn {
+        padding: 0;
+        border-radius: $radius;
+        fill: $clr-primary;
+
+        &[aria-expanded="true"] {
+            .hamburgerBtn3__line {
+                width: 80%;
+                height: 10%;
+                transition: y $transition-duration ease-in,
+                    rotate $transition-duration ease-in $transition-duration,
+                    opacity 0s $transition-duration;
+
+                &--top,
+                &--bottom {
+                    y: calc(var(--hamburgerBtn3-btn-width) * 0.5625);
+                }
+
+                &--top {
+                    rotate: 45deg;
+                }
+                &--bottom {
+                    rotate: -45deg;
+                }
+
+                &--middle {
+                    opacity: 0;
+                }
+            }
+        }
+    }
+
+    &__burger {
+        width: var(--hamburgerBtn3-btn-width);
+    }
+
+    &__line {
+        x: var(--line-x);
+        y: calc(var(--hamburgerBtn3-btn-width) * var(--multiplier));
+        rx: 5;
+        width: 80%;
+        height: 10%;
+        transition: y $transition-duration ease-in $transition-duration,
+            rotate $transition-duration ease-in, opacity 0s $transition-duration;
+        transform-origin: center;
+    }
+}
+//$ --------------- End Of hamburgerBtn3 --------------- $//
+
+//$ --------------- hamburgerBtn4 --------------- $//
+.hamburgerBtn4 {
+    $clr-bg: #ebecff;
+    $clr-primary: #313680;
+
+    --hamburgerBtn4-btn-width: 80px;
+
+    $radius: 1rem;
+    $transition-duration: 0.3s;
+
+    .bg {
+        background: $clr-bg;
+    }
+
+    &__btn {
+        padding: 0;
+        border-radius: $radius;
+        fill: $clr-primary;
+    }
+
+    &__burger {
+        width: var(--hamburgerBtn4-btn-width);
+        stroke: $clr-primary;
+    }
+
+    &__line {
+        &--top {
+            --hamburgerBtn4-line-rotation: -45deg;
+            transform-origin: 65px 45px;
+        }
+        &--bottom {
+            --hamburgerBtn4-line-rotation: 45deg;
+            transform-origin: 60px 55px;
+        }
+    }
+
+    @keyframes hamburgerBtn4-to-close {
+        0% {
+            stroke-dashoffset: 0;
+        }
+        40% {
+            stroke-dashoffset: 79.9;
+        }
+        60% {
+            stroke-dashoffset: 79.9;
+            rotate: var(--hamburgerBtn4-line-rotation);
+        }
+        100% {
+            stroke-dashoffset: 0;
+            rotate: var(--hamburgerBtn4-line-rotation);
+        }
+    }
+    @keyframes hamburgerBtn4-to-open {
+        0% {
+            stroke-dashoffset: 0;
+            rotate: var(--hamburgerBtn4-line-rotation);
+        }
+        40% {
+            stroke-dashoffset: 79.9;
+            rotate: var(--hamburgerBtn4-line-rotation);
+        }
+        60% {
+            stroke-dashoffset: 79.9;
+        }
+        100% {
+            stroke-dashoffset: 0;
+        }
+    }
+}
+//$ --------------- End Of hamburgerBtn4 --------------- $//
+
+//$ --------------- hamburgerBtn5 --------------- $//
+.hamburgerBtn5 {
+    $clr-bg: #f6ffff;
+    $clr-primary: #37303e;
+
+    --hamburgerBtn5-btn-width: 80px;
+    $radius: 1rem;
+    $transition-duration: 0.3s;
+
+    .bg {
+        background: $clr-bg;
+    }
+
+    &__btn {
+        padding: 0;
+        border-radius: $radius;
+
+        &[aria-expanded="true"] {
+            .hamburgerBtn5__burger {
+                translate: 5px -5px;
+                rotate: 0.125turn;
+            }
+            .hamburgerBtn5__line {
+                stroke-dasharray: 60 105 60 300;
+                stroke-dashoffset: -90;
+            }
+        }
+    }
+
+    &__burger {
+        width: var(--hamburgerBtn5-btn-width);
+        stroke: $clr-primary;
+        transition: translate 1s, rotate 1s;
+    }
+
+    &__line {
+        stroke-dasharray: 60 31 60 300;
+        transition: 1s;
+    }
+}
+//$ --------------- End Of hamburgerBtn4 --------------- $//
+
+//$ --------------- hamburgerBtn8 --------------- $//
+.hamburgerBtn8 {
+    $clr-bg: #ddedec;
+
+    $btn-width: 100px;
+    $btn-height: $btn-width * 0.7;
+    $rectangle-height: $btn-width * 0.08;
+    $rectangle-radius: 4px;
+    $offset: $btn-width * 0.21;
+    $transition-duration: 0.6s;
+
+    .bg {
+        background: $clr-bg;
+    }
+
+    &__btn {
+        width: $btn-width;
+        height: $btn-height;
+        box-shadow: none;
+        background-color: transparent;
+
+        & .rectangle {
+            position: absolute;
+            height: $rectangle-height;
+            background-color: black;
+            border-radius: $rectangle-radius;
+            transition: transform $transition-duration;
+
+            &--small {
+                width: $btn-width * 0.5;
+            }
+
+            &--top {
+                top: 0;
+                left: 0;
+                transform-origin: top left;
+
+                &.open {
+                    transform: translateX($offset) rotate(45deg);
+                }
+            }
+
+            &--middle {
+                width: $btn-width;
+                left: 0;
+                top: 50%;
+                transform: translateY(-50%);
+
+                &.open {
+                    transform: translateY(-50%) rotate(-45deg);
+                }
+            }
+
+            &--bottom {
+                bottom: 0;
+                right: 0;
+                transform-origin: bottom right;
+
+                &.open {
+                    transform: translateX($offset * -1) rotate(45deg);
+                }
+            }
+        }
+    }
+}
+//$ --------------- End Of hamburgerBtn8 --------------- $//
