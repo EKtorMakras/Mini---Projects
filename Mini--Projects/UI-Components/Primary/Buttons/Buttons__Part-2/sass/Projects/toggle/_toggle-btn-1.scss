@@ -1,0 +1,59 @@
+@use "sass:math";
+@use "../../Abstracts" as *;
+
+.toggleBtn1 {
+    $total-width: 9rem;
+    $total-height: math.div($total-width, 2);
+    $radius: math.div($total-height, 2);
+
+    $clr-bg: #ddd;
+    $clr-primary: #009578;
+
+    $transition: all 0.3s ease-in-out;
+
+    &__label {
+        @include flex;
+        width: $total-width;
+        border-radius: $radius;
+        cursor: pointer;
+
+        &:has(:focus-visible) {
+            @include focus-styles($clr-primary);
+        }
+    }
+
+    &__input {
+        -webkit-appearance: none;
+        appearance: none;
+
+        &:checked ~ .toggleBtn1__fill {
+            background-color: $clr-primary;
+
+            &::after {
+                transform: translateX($total-height);
+            }
+        }
+    }
+
+    &__fill {
+        position: relative;
+        width: $total-width;
+        height: $total-height;
+        border-radius: $radius;
+        background-color: $clr-bg;
+        transition: $transition;
+
+        &::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            height: $total-height;
+            width: $total-height;
+            background-color: #fff;
+            border-radius: 50%;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.25);
+            transition: $transition;
+        }
+    }
+}

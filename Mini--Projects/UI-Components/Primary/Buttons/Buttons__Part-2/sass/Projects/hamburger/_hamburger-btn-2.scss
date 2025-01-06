@@ -1,0 +1,65 @@
+@use "../../Abstracts" as *;
+
+.hamburgerBtn2 {
+    $clr-bg: #1f1f1f;
+    $clr-primary: #f44336;
+
+    $btn-size: 80px;
+
+    $line-width: $btn-size * 0.7;
+    $line-height: $btn-size * 0.08;
+    $line-y-translation: $btn-size * 0.3;
+    $line-x-translation: $line-y-translation * -0.3;
+
+    $transition-duration: 0.5s;
+    $radius: 4px;
+
+    .bg {
+        background: $clr-bg;
+        position: relative;
+    }
+
+    &__btn {
+        @include flex(column, $gap: 1.6rem);
+        width: $btn-size;
+        height: $btn-size;
+        border: 4px solid $clr-primary;
+        transition: $transition-duration;
+
+        &.active {
+            border-radius: 50%;
+        }
+    }
+
+    &__line {
+        position: absolute;
+        width: $line-width;
+        height: $line-height;
+        background-color: #fff;
+        display: block;
+        transform-origin: center;
+        transition: $transition-duration;
+
+        &--top {
+            top: 20%;
+
+            &.active {
+                left: $line-x-translation;
+                transform: rotate(-45deg) translateY($line-y-translation);
+            }
+        }
+        &--middle {
+            &.active {
+                opacity: 0;
+            }
+        }
+        &--bottom {
+            bottom: 20%;
+
+            &.active {
+                left: $line-x-translation;
+                transform: rotate(45deg) translateY($line-y-translation * -1);
+            }
+        }
+    }
+}

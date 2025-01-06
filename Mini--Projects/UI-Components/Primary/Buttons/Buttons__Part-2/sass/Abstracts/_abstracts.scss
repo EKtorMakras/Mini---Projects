@@ -97,13 +97,12 @@ $font-sizes: (
 
 //% ***************  Font-Weight  *************** //
 $font-weights: (
-    //
     "thin": 100,
     "light": 300,
     "regular": 400,
     "medium": 500,
     "bold": 700,
-    "black": 900
+    "black": 900,
 );
 
 @function fw($font-weight-style) {
@@ -119,7 +118,6 @@ $ff-secondary: Arial, Helvetica, sans-serif;
 
 //& ********************************  Shadows  ******************************** //
 $shadows: (
-    //
     sm-1: 0 0.125rem 0.25rem rgba(color(black-1), 0.075),
     sm-2: 0 0.15rem 0.28rem rgba(color(black-1), 0.1),
     sm-3: 0 0.2rem 0.3rem rgba(color(black-1), 0.12),
@@ -128,7 +126,7 @@ $shadows: (
     rg-3: 0 0.7rem 1.2rem rgba(color(black-1), 0.17),
     lg-1: 0 1rem 2.5rem rgba(color(black-1), 0.175),
     lg-2: 0 1rem 3rem rgba(color(black-1), 0.19),
-    lg-3: 0 1.3rem 3rem rgba(color(black-1), 0.2)
+    lg-3: 0 1.3rem 3rem rgba(color(black-1), 0.2),
 );
 
 @function shadow($shadow) {
@@ -188,6 +186,34 @@ $max-width: em(1600);
     &:active {
         background-color: darken($color, 6%);
     }
+}
+
+// Focus state
+@mixin focus-state(
+    $color: color(primary),
+    $outline-offset: 4px,
+    $box-shadow-color: #fff,
+    $box-shadow-size: 3px
+) {
+    &:focus-visible {
+        outline: 3px solid transparent;
+        outline-offset: $outline-offset;
+        box-shadow: 0 0 $box-shadow-size $box-shadow-size * 0.7
+                $box-shadow-color,
+            0 0 $box-shadow-size $box-shadow-size * 1.4 $color;
+    }
+}
+
+@mixin focus-styles(
+    $color: color(primary),
+    $outline-offset: 4px,
+    $box-shadow-color: #fff,
+    $box-shadow-size: 3px
+) {
+    outline: 3px solid transparent;
+    outline-offset: $outline-offset;
+    box-shadow: 0 0 $box-shadow-size $box-shadow-size * 0.7 $box-shadow-color,
+        0 0 $box-shadow-size $box-shadow-size * 1.4 $color;
 }
 
 //% ***************    *************** //

@@ -1,0 +1,63 @@
+@use "../../Abstracts" as *;
+
+.hamburgerBtn9 {
+    $clr-bg: #fff6f6;
+    $clr-primary: #333;
+
+    --hamburgerBtn9-btn-width: 80px;
+    --line-x: calc(var(--hamburgerBtn9-btn-width) * 0.125);
+
+    $radius: 1rem;
+    $transition-duration: 0.3s;
+
+    .bg {
+        background: $clr-bg;
+    }
+
+    &__btn {
+        padding: 0;
+        border-radius: $radius;
+        fill: $clr-primary;
+
+        &[aria-expanded="true"] {
+            .hamburgerBtn9__line {
+                width: 80%;
+                height: 10%;
+                transition: y $transition-duration ease-in,
+                    rotate $transition-duration ease-in $transition-duration,
+                    opacity 0s $transition-duration;
+
+                &--top,
+                &--bottom {
+                    y: calc(var(--hamburgerBtn9-btn-width) * 0.5625);
+                }
+
+                &--top {
+                    rotate: 45deg;
+                }
+                &--bottom {
+                    rotate: -45deg;
+                }
+
+                &--middle {
+                    opacity: 0;
+                }
+            }
+        }
+    }
+
+    &__burger {
+        width: var(--hamburgerBtn9-btn-width);
+    }
+
+    &__line {
+        x: var(--line-x);
+        y: calc(var(--hamburgerBtn9-btn-width) * var(--multiplier));
+        rx: 5;
+        width: 80%;
+        height: 10%;
+        transition: y $transition-duration ease-in $transition-duration,
+            rotate $transition-duration ease-in, opacity 0s $transition-duration;
+        transform-origin: center;
+    }
+}
