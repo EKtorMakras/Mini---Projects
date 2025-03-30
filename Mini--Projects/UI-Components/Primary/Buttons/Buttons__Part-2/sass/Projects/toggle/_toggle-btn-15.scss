@@ -1,0 +1,164 @@
+@use "sass:math";
+@use "../../Abstracts" as *;
+
+.toggleBtn15 {
+    // Base Dimensions
+    $base-width: 7em;
+    $base-height: math.div($base-width, 1.75);
+
+    // Borders
+    $border-width: math.div($base-height, 7.8);
+    $border-bottom-width: math.div($border-width, 1.7);
+
+    // Switch Dimensions
+    $switch-width: math.div($base-width, 2.33);
+    $switch-height: math.div($base-height, 1.6);
+    $switch-active-width: math.div($base-width, 2.545);
+
+    // Corner Dimensions
+    $switch-corner-width: math.div($switch-width, 6.95);
+    $switch-corner-height: $switch-height;
+
+    // Offsets
+    $btn-top-offset: math.div($base-height, 4.444);
+    $switch-left-offset: math.div($base-width, 8.235);
+    $switch-right-offset: math.div($base-width, 14);
+    $switch-base-bottom-offset: math.div($switch-width, 7.1);
+    $switch-corner-right-offset: math.div($switch-width, 7.1);
+    $switch-corner-bottom-offset: math.div($switch-height, 5.44) * -1;
+
+    // Angles
+    $switch-skew: 15deg;
+    $switch-corner-skew: 65deg;
+
+    // Colors
+    $clr-bg: #222;
+    $clr-btn: #999;
+    $clr-foreground: #eee;
+
+    $clr-border: $clr-foreground;
+    $clr-surface: #ddd;
+    $clr-shadow: #ccc;
+
+    $clr-text-off: #888;
+    $clr-text-on: $clr-foreground;
+
+    $clr-bg-on: #649d66;
+    $clr-bg-off: #c70039;
+
+    // Transition
+    $transition: all 0.3s;
+
+    .bg {
+        background: $clr-bg;
+    }
+
+    &__label {
+        width: $base-width;
+        height: $base-height;
+        position: relative;
+        font-size: 1.2em;
+        font-weight: bold;
+        text-transform: uppercase;
+        overflow: hidden;
+        color: $clr-text-off;
+        border-bottom: $border-bottom-width solid $clr-border;
+
+        &:has(:focus-visible) {
+            @include focus-styles($clr-bg-on);
+        }
+
+        &::before {
+            content: "";
+            position: absolute;
+            top: $btn-top-offset;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: $clr-btn;
+            border: $border-width solid $clr-border;
+            border-bottom: 0;
+        }
+    }
+
+    &__switch {
+        width: $switch-width;
+        height: $switch-height;
+        @include flex;
+        position: absolute;
+        transition: $transition;
+        cursor: pointer;
+
+        &::before {
+            content: "";
+            position: absolute;
+            width: $switch-corner-width;
+            height: $switch-corner-height;
+            bottom: $switch-corner-bottom-offset;
+            background-color: $clr-shadow;
+            transform: skewY($switch-corner-skew * -1);
+        }
+
+        &--left {
+            width: $switch-active-width;
+            height: $switch-height;
+            left: $switch-left-offset;
+            bottom: $switch-base-bottom-offset;
+            background-color: $clr-surface;
+            transform: rotate($switch-skew) skewX($switch-skew);
+
+            &::before {
+                left: $switch-base-bottom-offset * -1;
+            }
+        }
+
+        &--right {
+            right: $switch-right-offset;
+            bottom: 0;
+            background-color: $clr-bg-off;
+            color: $clr-text-on;
+
+            &::before {
+                right: $switch-corner-right-offset * -1;
+                background-color: transparent;
+                transform: skewY($switch-corner-skew);
+            }
+        }
+    }
+
+    &__input {
+        -webkit-appearance: none;
+        appearance: none;
+
+        &:checked ~ .toggleBtn15__switch {
+            &--left {
+                background-color: $clr-bg-on;
+                color: $clr-text-on;
+                bottom: 0;
+                left: $switch-right-offset;
+                height: $switch-height;
+                width: $switch-width;
+                transform: rotate(0deg) skewX(0deg);
+
+                &::before {
+                    background-color: transparent;
+                    width: $switch-width;
+                }
+            }
+
+            &--right {
+                background-color: $clr-foreground;
+                color: $clr-text-off;
+                bottom: $switch-base-bottom-offset;
+                right: $switch-left-offset;
+                width: $switch-active-width;
+                height: $switch-height;
+                transform: rotate(-$switch-skew) skewX(-$switch-skew);
+
+                &::before {
+                    background-color: $clr-shadow;
+                }
+            }
+        }
+    }
+}

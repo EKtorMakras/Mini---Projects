@@ -1,0 +1,54 @@
+@use "../../Abstracts" as *;
+
+.borderBtn6 {
+    $clr-bg-container: #15161a;
+    $clr-bg: #222639;
+    $clr-primary: #17fa8e;
+
+    $transition-duration: 0.5s;
+    $border-width: 5px;
+
+    .btn-container {
+        background: $clr-bg-container;
+    }
+
+    &__btn {
+        background: $clr-bg;
+        border: $border-width solid $clr-primary;
+        color: $clr-primary;
+        box-shadow: 2em 2em 5em rgba(0, 0, 0, 0.5);
+        overflow: visible;
+
+        @include focus-state($clr-primary);
+
+        &::before,
+        &::after {
+            content: "";
+            position: absolute;
+            height: 25%;
+            width: calc(100% + $border-width * 2);
+            left: $border-width * -1;
+            right: 0;
+            margin: auto;
+            background-color: $clr-bg;
+            transition: width $transition-duration,
+                height $transition-duration $transition-duration;
+        }
+
+        &::before {
+            bottom: $border-width * -1;
+        }
+
+        &::after {
+            top: $border-width * -1;
+        }
+
+        &:hover::before,
+        &:hover::after {
+            width: 0;
+            height: 6px;
+            transition: height $transition-duration,
+                width $transition-duration $transition-duration;
+        }
+    }
+}

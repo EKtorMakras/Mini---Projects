@@ -2,6 +2,7 @@
 
 .hamburgerBtn8 {
     $clr-bg: #ddedec;
+    $clr-line: #222;
 
     $btn-width: 100px;
     $btn-height: $btn-width * 0.7;
@@ -19,11 +20,12 @@
         height: $btn-height;
         box-shadow: none;
         background-color: transparent;
+        @include focus-state($clr-line);
 
         & .rectangle {
             position: absolute;
             height: $rectangle-height;
-            background-color: black;
+            background-color: $clr-line;
             border-radius: $rectangle-radius;
             transition: transform $transition-duration;
 

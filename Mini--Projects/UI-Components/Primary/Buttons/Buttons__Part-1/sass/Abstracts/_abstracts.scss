@@ -1,4 +1,4 @@
-@use 'sass:math';
+@use "sass:math";
 
 //* ************************************   Functions  ************************************ //
 // Convert px to em
@@ -12,10 +12,10 @@
 }
 //* ************************************   End of Functions  ************************************ //
 
-
 //* ***************************************   Variables  *************************************** //
 //& ********************************  Colors  ******************************** //
-$colors: ( //
+$colors: (
+    //
     //% ***************  General  *************** //
     "black-1": #000,
     "white-1": #fff,
@@ -26,16 +26,12 @@ $colors: ( //
     "green-dark": #0f5132,
     "green-light": #d1e7dd,
     //% ***************    *************** //
-
-
     //% ***************  Shades of Grey  *************** //
-    /* General ones */
-    "grey-generic-1": #777,
+    /* General ones */ "grey-generic-1": #777,
     "grey-generic-2": #999,
     "grey-generic-3": #333,
 
-    /* darkest grey - used for headings */
-    "grey-dark-1": #0f172a,
+    /* darkest grey - used for headings */ "grey-dark-1": #0f172a,
     "grey-dark-2": #1e293b,
     "grey-dark-3": #102a42,
     "grey-dark-4": #243a52,
@@ -43,8 +39,7 @@ $colors: ( //
     "grey-dark-6": #324d67,
     "grey-dark-7": #475569,
 
-    /* lighter grey - used for paragraphs */
-    "grey-light-1": #64748b,
+    /* lighter grey - used for paragraphs */ "grey-light-1": #64748b,
     "grey-light-2": #617d98,
     "grey-light-3": #829ab0,
     "grey-light-4": #94aeb8,
@@ -55,11 +50,8 @@ $colors: ( //
     "grey-light-9": #f1f5f8,
 
     //% ***************    *************** //
-
-
     //% ***************  Primary  *************** //
     "primary": hsl(173, 58%, 39%),
-
     // Light Shades
     "primary-light-1": hsl(173, 38%, 78%),
     "primary-light-2": hsl(173, 37%, 73%),
@@ -71,7 +63,6 @@ $colors: ( //
     "primary-dark-2": hsl(172, 57%, 27%),
     "primary-dark-3": hsl(172, 58%, 20%),
     "primary-dark-4": hsl(171, 58%, 14%),
-
     //% ***************    *************** //
 );
 
@@ -80,10 +71,10 @@ $colors: ( //
 }
 //& ********************************  End Of Colors  ******************************** //
 
-
 //& ********************************  Fonts  ******************************** //
 //% ***************  Font-Size  *************** //
-$font-sizes: ( // Text
+$font-sizes: (
+    // Text
     "sm-1": calc(1.1rem + 0.2vw),
     "sm-2": calc(1.2rem + 0.3vw),
     "sm-3": calc(1.3rem + 0.4vw),
@@ -92,47 +83,43 @@ $font-sizes: ( // Text
     "lg-2": calc(1.8rem + 0.7vw),
     "lg-3": calc(1.9rem + 0.9vw),
     "lg-4": calc(2rem + 1vw),
-
     // Headings
     "head-1": 5.5rem,
     "head-2": 4.2rem,
     "head-3": 3.5rem,
-    "head-4": 2.8rem);
+    "head-4": 2.8rem
+);
 
 @function fs($font-size-style) {
     @return map-get($font-sizes, $font-size-style);
 }
 //% ***************    *************** //
 
-
 //% ***************  Font-Weight  *************** //
-$font-weights: ( //
+$font-weights: (
+    //
     "thin": 100,
     "light": 300,
     "regular": 400,
     "medium": 500,
     "bold": 700,
-    "black": 900);
+    "black": 900
+);
 
 @function fw($font-weight-style) {
     @return map-get($font-weights, $font-weight-style);
 }
 //% ***************    *************** //
 
-
 //% ***************  Font-Family  *************** //
-$ff-primary: "Lato",
-sans-serif;
-$ff-secondary: Arial,
-Helvetica,
-sans-serif;
+$ff-primary: "Lato", sans-serif;
+$ff-secondary: Arial, Helvetica, sans-serif;
 //% ***************    *************** //
 //& ********************************  End Of Fonts  ******************************** //
 
-
-
 //& ********************************  Shadows  ******************************** //
-$shadows: ( //
+$shadows: (
+    //
     sm-1: 0 0.125rem 0.25rem rgba(color(black-1), 0.075),
     sm-2: 0 0.15rem 0.28rem rgba(color(black-1), 0.1),
     sm-3: 0 0.2rem 0.3rem rgba(color(black-1), 0.12),
@@ -141,14 +128,14 @@ $shadows: ( //
     rg-3: 0 0.7rem 1.2rem rgba(color(black-1), 0.17),
     lg-1: 0 1rem 2.5rem rgba(color(black-1), 0.175),
     lg-2: 0 1rem 3rem rgba(color(black-1), 0.19),
-    lg-3: 0 1.3rem 3rem rgba(color(black-1), 0.2));
+    lg-3: 0 1.3rem 3rem rgba(color(black-1), 0.2)
+);
 
 @function shadow($shadow) {
     @return map-get($shadows, $shadow);
 }
 
 //& ********************************  End Of Shadows  ******************************** //
-
 
 //& ********************************  Other  ******************************** //
 $spacing: 2.5px;
@@ -157,26 +144,22 @@ $transition: all 0.5s ease;
 $max-width: em(1600);
 //& ********************************  End Of Other  ******************************** //
 
-
 //* *************************************   End of Variables  ************************************* //
-
-
 
 //* *****************************************   Mixins  ***************************************** //
 //% ***************  General  *************** //
 // Transition
-@mixin transition($property:all, $time:.3s, $function:ease-in-out) {
+@mixin transition($property: all, $time: 0.3s, $function: ease-in-out) {
     transition: $property $time $function;
 }
 
 // Flexbox
-@mixin flex($direction:row, $justifycontent:center, $alignitems:center) {
+@mixin flex($direction: row, $justifycontent: center, $alignitems: center) {
     display: flex;
     flex-direction: $direction;
     justify-content: $justifycontent;
     align-items: $alignitems;
 }
-
 
 // Pseudo element
 @mixin pseudo {
@@ -186,9 +169,7 @@ $max-width: em(1600);
     width: 100%;
     height: 100%;
     transition: $transition;
-
 }
-
 
 // Bg-Image
 @mixin bg-image($image) {
@@ -198,9 +179,8 @@ $max-width: em(1600);
     background-repeat: no-repeat;
 }
 
-
 // Darken bg color
-@mixin darkenBgColor ($color) {
+@mixin darkenBgColor($color) {
     background-color: $color;
 
     &:hover,
@@ -209,13 +189,16 @@ $max-width: em(1600);
     }
 }
 
-
+@mixin focus-state($color: color(primary)) {
+    &:focus-visible {
+        outline: 3px solid transparent;
+        outline-offset: 4px;
+        box-shadow: 0 0 3px 2px #ffffff, 0 0 4px 4px $color;
+    }
+}
 //% ***************    *************** //
 
-
-
 //% ***************  Centering  *************** //
-
 // Center with position //
 @mixin center-pos {
     position: absolute;
@@ -225,7 +208,6 @@ $max-width: em(1600);
     transform: translate(-50%, -50%);
 }
 
-
 // Center with flexbox //
 @mixin center-flex {
     display: flex;
@@ -233,7 +215,6 @@ $max-width: em(1600);
     align-items: center;
     text-align: center;
 }
-
 
 // Center with margins //
 @mixin center-mar {
@@ -243,102 +224,87 @@ $max-width: em(1600);
 
 //% ***************    *************** //
 
-
-
 //% ***************  Media Queries  *************** //
-
 
 // Custom Breakpoints
 
-$break-points: ( // 
+$break-points: (
+    //
     "phone-small": em(400),
     "phone-big": em(600),
     "tablet-port": em(800),
     "tablet-land": em(1000),
     "desktop": em(1300),
-    "desktop-big": em(1800),
+    "desktop-big": em(1800)
 );
-
 
 @function break-points($break-point-limit) {
     @return map-get($break-points, $break-point-limit);
 }
 
-
-
 //@ ************  All Widths  ************ //
 
-
-@mixin media-min ($width) {
-    @media screen and (min-width:$width) {
+@mixin media-min($width) {
+    @media screen and (min-width: $width) {
         @content;
     }
 }
 
-@mixin media-max ($width) {
-    @media screen and (max-width:$width) {
+@mixin media-max($width) {
+    @media screen and (max-width: $width) {
         @content;
     }
 }
 
 @mixin media-min-max($min-width, $max-width) {
-    @media screen and (min-width:$min-width) and (max-width:$max-width) {
+    @media screen and (min-width: $min-width) and (max-width: $max-width) {
         @content;
     }
 }
 
 //@ ************    ************ //
 
-
-
 //@ ************  Custom Widths  ************ //
 
-
 @mixin respond($breakpoint) {
-
     // 400px
     @if $breakpoint==phone-small {
-        @media screen and (max-width:break-points(phone-small)) {
+        @media screen and (max-width: break-points(phone-small)) {
             @content;
         }
     }
-
 
     // 600px
     @if $breakpoint==phone-big {
-        @media screen and (max-width:break-points(phone-big)) {
+        @media screen and (max-width: break-points(phone-big)) {
             @content;
         }
     }
-
 
     // 800px
     @if $breakpoint==tablet-port {
-        @media screen and (max-width:break-points(tablet-port)) {
+        @media screen and (max-width: break-points(tablet-port)) {
             @content;
         }
     }
-
 
     // 1000px
     @if $breakpoint==tablet-land {
-        @media screen and (min-width:break-points(tablet-land)) {
+        @media screen and (min-width: break-points(tablet-land)) {
             @content;
         }
     }
-
 
     // 1300px
     @if $breakpoint==desktop {
-        @media screen and (min-width:break-points(desktop)) {
+        @media screen and (min-width: break-points(desktop)) {
             @content;
         }
     }
 
-
     // 1800px
     @if $breakpoint==desktop-big {
-        @media screen and (min-width:break-points(desktop-big)) {
+        @media screen and (min-width: break-points(desktop-big)) {
             @content;
         }
     }
@@ -350,37 +316,25 @@ $break-points: ( //
 
 //* ************************************  End Of Mixins  ************************************ //
 
-
-
-
-
-
-
 // ----------------------------------- Comments ----------------------------------- //
 
 //* *************************************   Comment  ************************************* //
 //* *************************************  End Of Comment  ************************************* //
 
-
 //& ******************************  Comment  ****************************** //
 //& ******************************  End Of Comment  ****************************** //
-
 
 //$ *******************  Comment  ******************* $//
 //$ *******************  End Of Comment  ******************* $//
 
-
 //% ***************  Comment  *************** //
 //% ***************  End Of Comment  *************** //
-
 
 //@ ************  Comment  ************ //
 //@ ************  End Of Comment  ************ //
 
-
 //# ********  Comment  ******** //
 //# ********  End Of Comment  ******** //
-
 
 //^ *****  Comment  ***** //
 //^ *****  End Of Comment  ***** //

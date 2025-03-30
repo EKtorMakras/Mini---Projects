@@ -1,31 +1,33 @@
 @use "../../Abstracts" as *;
 
 .hamburgerBtn1 {
+    $btn-size: 8rem;
+    $offset: 16px;
+
+    $burger-line-width: 5rem;
+    $burger-line-height: 5px;
+
     $clr-bg: #272727;
+    $clr-burger: #fff;
 
     .bg {
         background: $clr-bg;
     }
 
     &__btn {
-        $size: 8rem;
-
         @include flex;
-        width: $size;
-        height: $size;
-        border: 4px solid #fff;
+        @include focus-state($clr-burger);
+        width: $btn-size;
+        height: $btn-size;
+        border: 4px solid $clr-burger;
         border-radius: 3px;
         background-color: transparent;
 
         &-burger {
-            $offset: 16px;
-            $width: 5rem;
-            $height: 5px;
-
-            width: $width;
+            width: $burger-line-width;
             flex-shrink: 0;
-            height: $height;
-            background-color: #fff;
+            height: $burger-line-height;
+            background-color: $clr-burger;
             border-radius: 5px;
             box-shadow: 0 2px 5px rgba(255, 101, 47, 0.2);
             transition: $transition;
@@ -34,10 +36,10 @@
             &::before {
                 content: "";
                 position: absolute;
-                width: $width;
+                width: $burger-line-width;
                 flex-shrink: 0;
-                height: $height;
-                background-color: #fff;
+                height: $burger-line-height;
+                background-color: $clr-burger;
                 border-radius: 5px;
                 box-shadow: 0 2px 5px rgba(255, 101, 47, 0.2);
                 transition: $transition;

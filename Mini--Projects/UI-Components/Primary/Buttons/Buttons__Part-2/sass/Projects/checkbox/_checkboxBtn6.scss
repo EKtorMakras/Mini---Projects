@@ -1,0 +1,92 @@
+@use "../../Abstracts" as *;
+
+.checkboxBtn6 {
+    $clr-bg: #090918;
+    $clr-primary: #00b0ff;
+    $clr-icon: #666464;
+
+    $clr-grey-1: #333;
+    $clr-grey-2: #222;
+    $clr-grey-3: #1b1b1b;
+
+    $check-size: 5rem;
+
+    $transition: all 0.4s ease;
+
+    .bg {
+        background-color: $clr-bg;
+    }
+
+    &__label {
+        padding: 2rem;
+        @include flex(column, $gap: 1rem);
+        position: relative;
+        border-radius: 50%;
+        cursor: pointer;
+
+        &:has(:focus-visible) {
+            @include focus-styles($clr-primary);
+        }
+    }
+
+    &__check {
+        position: relative;
+        width: $check-size;
+        height: $check-size;
+        background: linear-gradient(#000, $clr-grey-1);
+        border-radius: 50%;
+        @include flex;
+        z-index: 1;
+        border: 1px solid $clr-grey-1;
+
+        $pseudo-size: $check-size * 0.16;
+
+        &::before {
+            content: "";
+            position: absolute;
+            width: $pseudo-size;
+            height: $pseudo-size;
+            border-radius: 50%;
+            background-color: #1b1b1b;
+            transition: $transition;
+            z-index: 3;
+        }
+
+        &::after {
+            content: "";
+            position: absolute;
+            inset: $pseudo-size;
+            background: $clr-grey-2;
+            border-radius: 50%;
+            z-index: 2;
+            border: 2px solid $clr-bg;
+        }
+    }
+
+    &__input {
+        position: absolute;
+        appearance: none;
+        -webkit-appearance: none;
+
+        &:checked {
+            & ~ .checkboxBtn6__check {
+                &::before {
+                    background-color: $clr-primary;
+                    box-shadow: 0 0 10px $clr-primary, 0 0 15px $clr-primary,
+                        0 0 20px $clr-primary, 0 0 25px $clr-primary;
+                }
+            }
+
+            & ~ .checkboxBtn6__icon {
+                color: $clr-primary;
+                text-shadow: 0 0 15px $clr-primary, 0 0 30px $clr-primary;
+            }
+        }
+    }
+
+    &__icon {
+        font-size: 3rem;
+        color: $clr-icon;
+        transition: $transition;
+    }
+}

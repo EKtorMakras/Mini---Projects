@@ -1,0 +1,34 @@
+@use "../../Abstracts" as *;
+
+.fillOnHoverBtn1 {
+    $clr-primary: #c2920fe8;
+    $clr-btn-bg: var(--clr-grey-light-6);
+    $clr-text: #333;
+
+    &__btn {
+        border: 2px solid $clr-text;
+        background-color: $clr-btn-bg;
+
+        @include focus-state($clr-primary);
+
+        &::before {
+            content: "";
+            @include pseudo;
+            background-color: $clr-primary;
+            transform-origin: bottom left;
+            transform: rotate(-90deg);
+        }
+
+        &:hover::before {
+            transform: rotate(0);
+        }
+    }
+
+    &__text {
+        position: relative;
+        z-index: 2;
+        color: $clr-text;
+        font-size: 2rem;
+        font-weight: 500;
+    }
+}

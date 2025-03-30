@@ -1,0 +1,31 @@
+@use "../../Abstracts" as *;
+
+.borderBtn3 {
+    $clr-primary: rgb(188, 136, 136);
+    $border-size: 2px;
+
+    &__btn {
+        background-color: $clr-primary;
+        overflow: visible;
+
+        @include focus-state($clr-primary);
+
+        &::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            border: $border-size solid $clr-primary;
+            transition: $transition;
+        }
+
+        &:hover::before {
+            top: $border-size * -2;
+            right: $border-size * -2;
+            bottom: $border-size * -2;
+            left: $border-size * -2;
+        }
+    }
+}

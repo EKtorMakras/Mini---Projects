@@ -1,0 +1,49 @@
+@use "../../Abstracts" as *;
+
+.borderBtn1 {
+    $clr-primary: #503e04d5;
+    $clr-secondary: #8b955c;
+    $clr-secondary-2: #788347;
+
+    &__btn {
+        background-color: $clr-secondary;
+        padding: 1.5rem 4rem;
+        transition: all 0.5s ease-in-out;
+
+        @include focus-state($clr-primary);
+
+        &::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            height: 2rem;
+            width: 2rem;
+            border-top: 0.2rem solid $clr-primary;
+            border-left: 0.2rem solid $clr-primary;
+            transition: all 0.5s ease-in-out;
+        }
+
+        &::after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            right: 0;
+            height: 2rem;
+            width: 2rem;
+            border-bottom: 0.2rem solid $clr-primary;
+            border-right: 0.2rem solid $clr-primary;
+            transition: all 0.5s ease-in-out;
+        }
+
+        &:hover {
+            background-color: $clr-secondary-2;
+        }
+
+        &:hover::before,
+        &:hover::after {
+            width: 100%;
+            height: 100%;
+        }
+    }
+}

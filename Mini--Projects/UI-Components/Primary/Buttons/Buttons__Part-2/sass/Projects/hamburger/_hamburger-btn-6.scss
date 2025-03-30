@@ -2,28 +2,31 @@
 @use "../../Abstracts" as *;
 
 .hamburgerBtn6 {
+    $btn-size: 7rem;
+    $span-height: $btn-size * 0.1;
+    $offset: math.div($btn-size, 2) - math.div($span-height, 2);
+
     $clr-bg: #0a171d;
+    $clr-foreground: #eee;
 
     .bg {
         background: $clr-bg;
     }
 
     &__btn {
-        $size: 7rem;
-        $span-height: $size * 0.1;
-        $offset: math.div($size, 2) - math.div($span-height, 2);
-
-        width: $size;
-        height: $size;
+        width: $btn-size;
+        height: $btn-size;
+        background-color: transparent;
         @include flex(column, $justify: space-between);
+        @include focus-state($clr-foreground);
         padding: 0;
         overflow: visible;
 
         span {
             display: block;
-            background-color: #eee;
+            background-color: $clr-foreground;
             display: block;
-            width: $size;
+            width: $btn-size;
             height: $span-height;
             position: relative;
             top: 0;

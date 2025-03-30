@@ -21,6 +21,8 @@
 
     &__btn {
         @include flex(column, $gap: 1.6rem);
+        @include focus-state($clr-primary);
+        background-color: transparent;
         width: $btn-size;
         height: $btn-size;
         border: 4px solid $clr-primary;

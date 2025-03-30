@@ -1,0 +1,58 @@
+@use "../../Abstracts" as *;
+
+.creativeBtn2 {
+    $clr-before-bg: #ee5253;
+    $clr-after-bg: #0a3d62;
+
+    &__btn {
+        background-color: transparent;
+        box-shadow: none;
+        letter-spacing: 4px;
+        padding: 1rem 4rem;
+        overflow: visible;
+
+        @include focus-state($clr-before-bg);
+
+        &::before {
+            content: "";
+            @include pseudo;
+            width: 50%;
+            top: -5px;
+            left: -1px;
+            background-color: $clr-before-bg;
+            transform: skewX(30deg);
+            transition: all 0.2s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+        }
+
+        &::after {
+            content: "";
+            @include pseudo;
+            width: 50%;
+            top: 4px;
+            left: 51%;
+            background-color: $clr-after-bg;
+            transform: skewX(30deg);
+            transition: all 0.2s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+        }
+
+        &:hover::before {
+            transform: skewX(0);
+            top: 0;
+            left: 50%;
+        }
+
+        &:hover::after {
+            transform: skewX(0);
+            top: 0;
+            left: 0;
+        }
+    }
+
+    &__text {
+        color: #ffe9e9;
+        font-size: 2.2rem;
+        text-transform: uppercase;
+        position: relative;
+        z-index: 2;
+    }
+}

@@ -62,6 +62,26 @@
             text-transform: none;
         }
     }
+
+    &-l {
+        --min-height: 45rem;
+
+        grid-column: 1/-1;
+
+        @include respond(desktop) {
+            grid-column: span 2;
+        }
+    }
+
+    &-xl {
+        --min-height: 60rem;
+
+        grid-column: 1/-1;
+        max-width: 170rem;
+        position: relative;
+        left: 50%;
+        transform: translateX(-50%);
+    }
 }
 
 .separator {

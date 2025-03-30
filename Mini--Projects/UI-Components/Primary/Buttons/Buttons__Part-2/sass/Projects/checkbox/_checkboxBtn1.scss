@@ -1,0 +1,49 @@
+@use "../../Abstracts" as *;
+
+.checkboxBtn1 {
+    $clr-primary: #35e07d;
+    $clr-primary-dark: #27ae60;
+    $clr-text: #222;
+
+    $transition: all 0.2s ease;
+
+    &__input {
+        cursor: pointer;
+        -webkit-appearance: none;
+        appearance: none;
+        position: absolute;
+    }
+
+    &__label {
+        cursor: pointer;
+        position: relative;
+        color: $clr-text;
+        @include flex($gap: 1rem);
+
+        &::before {
+            $size: 1em;
+
+            content: "";
+            @include flex;
+            width: $size;
+            height: $size;
+            border: 1px solid $clr-text;
+            color: #fff;
+            border-radius: 0.15em;
+            transition: $transition;
+        }
+
+        &:hover::before {
+            background-color: $clr-primary;
+        }
+
+        &:has(:focus-visible) {
+            @include focus-styles($clr-primary);
+        }
+
+        &:has(.checkboxBtn1__input:checked)::before {
+            content: "\002714";
+            background-color: $clr-primary-dark;
+        }
+    }
+}
