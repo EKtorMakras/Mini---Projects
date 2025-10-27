@@ -1,0 +1,74 @@
+@use "sass:math";
+@use "../../Abstracts" as *;
+
+.hamburgerBtn7 {
+    $clr-bg: #7c8cbb;
+    $clr-line: #ffffff;
+    $clr-active: #d31737;
+    $clr-primary: #091c30;
+
+    $btn-size: 8rem;
+
+    $animation-curve: cubic-bezier(1, 0, 0, 1);
+    $transition-duration: 0.6s;
+
+    $line-width: $btn-size * 0.7;
+    $line-height: $btn-size * 0.07;
+    $line-offset: 25%;
+
+    $rotation-angle: 45deg;
+
+    .bg {
+        background: $clr-bg;
+    }
+
+    &__btn {
+        @include flex(column, $gap: 1.6rem);
+        @include focus-state($clr-primary);
+        background-color: $clr-primary;
+        width: $btn-size;
+        height: $btn-size;
+
+        &[aria-expanded="true"] {
+            .hamburgerBtn7__line {
+                &--top {
+                    background-color: $clr-active;
+                    transform: rotateZ($rotation-angle);
+                    top: 50%;
+                }
+
+                &--middle {
+                    background-color: transparent;
+                    opacity: 0;
+                    transition: none;
+                }
+
+                &--bottom {
+                    background-color: $clr-active;
+                    transform: rotateZ(-$rotation-angle);
+                    top: 50%;
+                }
+            }
+        }
+    }
+
+    &__line {
+        position: absolute;
+        width: $line-width;
+        height: $line-height;
+        background-color: $clr-line;
+        display: block;
+        transition: all $transition-duration * 0.9 $animation-curve;
+        transform-origin: center;
+
+        &--top {
+            top: $line-offset;
+            transform: rotateZ(0deg);
+        }
+
+        &--bottom {
+            bottom: $line-offset;
+            transform: rotateZ(0deg);
+        }
+    }
+}

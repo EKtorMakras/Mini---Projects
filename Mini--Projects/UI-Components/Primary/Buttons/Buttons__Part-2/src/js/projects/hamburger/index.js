@@ -4,6 +4,7 @@ import "./hamburgerBtn3.js";
 import "./hamburgerBtn4.js";
 import "./hamburgerBtn5.js";
 import "./hamburgerBtn6.js";
+import "./hamburgerBtn7.js";
 import "./hamburgerBtn8.js";
 import "./hamburgerBtn9.js";
 import "./hamburgerBtn10.js";

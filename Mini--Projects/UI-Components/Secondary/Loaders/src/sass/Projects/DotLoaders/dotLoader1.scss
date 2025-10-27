@@ -1,0 +1,40 @@
+@use "../../Abstracts" as *;
+@use "sass:list";
+
+.dotLoader1 {
+
+  min-height: 50rem;
+
+  &:hover li {
+    animation: dotLoader1 0.6s linear infinite;
+  }
+
+  &__bg {
+    background-color: #112d38;
+  }
+
+  ul {
+    display: flex;
+    gap: 1.8rem;
+    border-bottom: 10px solid #fff;
+  }
+
+  li {
+    width: 3rem;
+    height: 3rem;
+    background-color: #fff;
+    border-radius: 50%;
+    &:nth-child(1) { animation-delay: 0.4s; }
+    &:nth-child(2) { animation-delay: 0.6s; }
+    &:nth-child(3) { animation-delay: 0.8s; }
+    &:nth-child(4) { animation-delay: 0; }
+    &:nth-child(5) { animation-delay: 0.3s; }
+  }
+
+  @keyframes dotLoader1 {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-100px); }
+    100% { transform: translateY(0); }
+  }
+
+}

@@ -1,0 +1,65 @@
+@use "../../Abstracts" as *;
+@use "sass:list";
+
+.dotLoader4 {
+
+  $clr-bg: #f5faff;
+  $clr-text: #475681;
+  $clr-primary: #2980b9;
+  $clr-secondary: #74baff72;
+  $size: 14rem;
+
+  &:hover &__loader span:nth-child(even)::before {
+    animation: dotLoader4 1.3s linear infinite;
+  }
+
+  &__bg {
+    background-color: $clr-bg;
+  }
+
+  &__wrapper {
+    position: relative;
+  }
+
+  &__loader {
+    width: $size;
+    height: $size;
+    span {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      transform: rotate(calc(45deg * var(--dotLoader4-i)));
+      &::before {
+        $size: 20px;
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: $size;
+        height: $size;
+        border-radius: 50%;
+        background-color: $clr-secondary;
+      }
+      &:nth-child(even)::before {
+        background-color: $clr-primary;
+        transform-origin: 50px;
+      }
+    }
+  }
+
+  &__text {
+    @include center-pos;
+    color: $clr-text;
+    font-size: 2.4rem;
+    font-weight: 700;
+  }
+
+  @keyframes dotLoader4 {
+    0%, 25% { transform: rotate(0deg) scale(1); }
+    50% { transform: rotate(90deg) scale(1.3); }
+    75% { transform: rotate(180deg) scale(1); }
+  }
+
+}

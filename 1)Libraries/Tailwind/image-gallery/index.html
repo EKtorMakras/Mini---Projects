@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <title>Image Gallery</title>
+  </head>
+  <body>
+    <div class="flex items-center justify-center min-h-screen bg-cyan-50">
+      <div class="bg-white p-6 m-3 space-y-10 rounded-3xl shadow-2xl md:p-40">
+        <!-- Menu Container (items rendered dynamically by JavaScript) -->
+        <div
+          id="menuContainer"
+          class="flex flex-col items-center justify-center space-y-3 md:flex-row md:space-y-0 md:space-x-8 md:mb-24 md:justify-end"
+        ></div>
+
+        <!-- Search and Upload -->
+        <div class="flex flex-col justify-between space-y-5 space-x-8 md:flex-row md:space-y-0">
+          <div class="flex justify-between border-b">
+            <input
+              id="searchInput"
+              type="text"
+              class="ml-6 border-none md:w-80 placeholder:font-thin focus:outline-none"
+              placeholder="Search"
+            />
+            <button id="searchButton">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="w-8 text-gray-300 duration-200 hover:scale-110"
+                viewBox="0 0 24 24"
+                stroke-width="1.5"
+                stroke="currentColor"
+                fill="none"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                <circle cx="10" cy="10" r="7" />
+                <line x1="21" y1="21" x2="15" y2="15" />
+              </svg>
+            </button>
+          </div>
+          <button
+            id="uploadButton"
+            class="py-3 px-14 text-lg font-normal text-white bg-black border border-black rounded-md shadow-2xl duration-200 hover:bg-white hover:text-black"
+          >
+            Upload
+          </button>
+        </div>
+
+        <!-- Gallery Container (items rendered dynamically by JavaScript) -->
+        <div id="galleryContainer" class="grid gap-4 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5"></div>
+      </div>
+    </div>
+
+    <!-- Include the JavaScript file -->
+    <script src="js/app.js" type="module"></script>
+  </body>
+</html>

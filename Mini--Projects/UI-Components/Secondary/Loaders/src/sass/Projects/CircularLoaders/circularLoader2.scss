@@ -1,0 +1,47 @@
+@use "../../Abstracts" as *;
+
+.circularLoader2 {
+
+  $clr-primary: #060f5d;
+
+  &:hover &__ring {
+    animation: circularLoader2 0.8s linear infinite;
+  }
+
+  &__bg {
+    background-color: rgb(218, 225, 242);
+  }
+
+  &__wrapper {
+    position: relative;
+    width: 130px;
+    height: 130px;
+  }
+
+  &__text {
+    @include center-pos;
+    @include flex;
+    width: 100%;
+    height: 100%;
+    font-size: 2rem;
+    letter-spacing: 1.5px;
+    color: $clr-primary;
+  }
+
+  &__ring {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    border-left: 4px solid $clr-primary;
+  }
+
+  @keyframes circularLoader2 {
+    0% {
+      transform: rotate(0);
+    }
+    100% {
+      transform: rotate(360deg);
+    }
+  }
+
+}

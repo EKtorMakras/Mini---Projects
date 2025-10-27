@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>API Layer Demo</title>
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <h1>API Layer Demo</h1>
+
+    <div class="button-container">
+      <div>
+        <button id="loginBtn">Login</button>
+        <button id="logoutBtn">Logout</button>
+      </div>
+      <div class="data-buttons">
+        <button id="fetchTodosBtn" disabled>Fetch Todos</button>
+        <button id="fetchPostsBtn" disabled>Fetch Posts</button>
+      </div>
+    </div>
+
+    <div class="status-container">
+      <div class="status" id="status">Status: Idle</div>
+      <div class="token-expiry" id="tokenExpiry">Token expires in: 5:00</div>
+    </div>
+    <pre id="output"></pre>
+
+    <script type="module" src="./js/main.js"></script>
+  </body>
+</html>

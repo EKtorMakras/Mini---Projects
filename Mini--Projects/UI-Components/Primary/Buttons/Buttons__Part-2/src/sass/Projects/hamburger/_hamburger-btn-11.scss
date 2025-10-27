@@ -33,7 +33,9 @@
     &__burger {
         width: $btn-width;
         stroke: $clr-primary;
-        transition: translate 1s, rotate 1s;
+        transition:
+            translate 1s,
+            rotate 1s;
     }
 
     &__line {

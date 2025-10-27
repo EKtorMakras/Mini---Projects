@@ -1,0 +1,32 @@
+@use "../../Abstracts" as *;
+
+.circularLoader4 {
+
+  $clr-primary: coral;
+  $clr-bg: #16123b;
+  $size: 10rem;
+
+  &:hover &__loader {
+    animation: circularLoader4 1s ease infinite;
+  }
+
+  &__bg {
+    background: $clr-bg;
+  }
+
+  &__loader {
+    width: $size;
+    height: $size;
+    border-radius: 50%;
+    border: 4px solid transparent;
+    border-top-color: $clr-primary;
+    border-bottom-color: $clr-primary;
+  }
+
+  @keyframes circularLoader4 {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+
+}

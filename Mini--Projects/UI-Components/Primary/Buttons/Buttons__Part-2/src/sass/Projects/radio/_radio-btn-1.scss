@@ -1,0 +1,84 @@
+@use "../../Abstracts" as *;
+
+.radioBtn1 {
+    $clr-bg: #f6eff6;
+    $clr-primary: #7c1b81;
+    $clr-primary-dark: #551258;
+    $clr-text: #250827;
+
+    $circle-size: 20px;
+    $circle-offset: 30px;
+
+    $inner-circle-size: $circle-size * 0.6;
+
+    .bg {
+        background: $clr-bg;
+    }
+
+    &__wrapper {
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+        gap: 1.2rem;
+    }
+    &__input {
+        opacity: 0;
+
+        &:focus-visible {
+            & + .radioBtn1__label {
+                @include focus-styles($clr-primary);
+            }
+        }
+
+        &:checked + .radioBtn1__label {
+            &::after {
+                scale: 1;
+                opacity: 1;
+                background-color: $clr-primary;
+            }
+        }
+
+        &:not(:checked) + .radioBtn1__label {
+            &::after {
+                scale: 0;
+                opacity: 0;
+                background-color: #fff;
+            }
+        }
+    }
+
+    &__label {
+        position: relative;
+        padding-left: $circle-offset;
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        gap: 1.5rem;
+        color: $clr-text;
+
+        &::before {
+            content: "";
+            width: $circle-size;
+            height: $circle-size;
+            background-color: #fff;
+            position: absolute;
+            left: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            border-radius: 50%;
+            border: 2px solid $clr-primary-dark;
+        }
+
+        &::after {
+            content: "";
+            position: absolute;
+            left: calc($circle-size / 2);
+            top: 50%;
+            transform: translate(-50%, -50%);
+            width: $inner-circle-size;
+            height: $inner-circle-size;
+            border-radius: 50%;
+            transition: all 0.5s;
+        }
+    }
+}

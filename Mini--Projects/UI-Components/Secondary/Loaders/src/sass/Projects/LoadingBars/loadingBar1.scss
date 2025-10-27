@@ -1,0 +1,28 @@
+@use "../../Abstracts" as *;
+
+.loadingBar1 {
+
+  min-height: 50rem;
+
+  &__bg {
+    background-color: #333;
+    color: lightgray;
+  }
+
+  &__loader {
+    flex: 0 1 80%;
+    position: relative;
+    &-title { color: inherit; font-size: 3rem; letter-spacing: 2px; }
+    &-counter { font-size: 3.5rem; margin-bottom: 1.5rem; }
+    &-line {
+      position: absolute;
+      height: 8px;
+      border-radius: 5px;
+      width: 100%;
+      border: none;
+      &--back { background-color: lightgray; }
+      &--front { background-color: #b54921f3; width: 0; }
+    }
+  }
+
+}

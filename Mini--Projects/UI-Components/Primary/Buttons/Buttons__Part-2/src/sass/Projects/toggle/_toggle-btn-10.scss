@@ -60,7 +60,7 @@
             & + .toggleBtn10__thumb {
                 left: $thumb-height;
                 transform: rotate(360deg);
-                background-image: url("../../../assets/images/toggleBtn10/coffee-2.png");
+                background-image: url("@/assets/images/toggleBtn10/coffee-2.png");
             }
 
             & ~ .toggleBtn10__text {
@@ -81,7 +81,7 @@
         width: $thumb-width;
         height: $thumb-height;
         border-radius: 50%;
-        background-image: url("../../../assets/images/toggleBtn10/coffee-1.png");
+        background-image: url("@/assets/images/toggleBtn10/coffee-1.png");
         background-size: auto $thumb-height;
         background-repeat: no-repeat;
         transition: $transition;
