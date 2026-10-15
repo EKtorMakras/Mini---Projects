@@ -22,7 +22,7 @@ A production-ready Vue 3 template with a **scalable design system architecture**
 
 ## 🚀 Quick Start
 
-Requires Node >= 22 and pnpm >= 10. Formatting is handled by Prettier (`prettier.config.mjs`); ESLint (flat config) covers code quality only.
+Requires Node >= 24 and pnpm >= 10. Formatting is handled by Prettier (`prettier.config.mjs`); ESLint (flat config) covers code quality only.
 
 ### Installation
 
