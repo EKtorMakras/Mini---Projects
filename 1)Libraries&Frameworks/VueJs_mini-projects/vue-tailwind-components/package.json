@@ -1,0 +1,51 @@
+{
+    "name": "vue-tailwind-components",
+    "version": "0.0.0",
+    "private": true,
+    "type": "module",
+    "packageManager": "pnpm@10.33.0",
+    "engines": {
+        "node": ">=22",
+        "pnpm": ">=10"
+    },
+    "scripts": {
+        "ds:build": "node scripts/build-theme-css.js",
+        "ds:watch": "node scripts/watch-tokens.js",
+        "dev": "pnpm ds:build && concurrently \"pnpm ds:watch\" \"vite --port 3000\" --kill-others",
+        "build": "pnpm ds:build && vite build",
+        "preview": "vite preview",
+        "lint": "eslint .",
+        "lint:fix": "eslint . --fix",
+        "format": "prettier . --write",
+        "format:check": "prettier . --check"
+    },
+    "dependencies": {
+        "axios": "^1.20.0",
+        "chroma-js": "^3.2.0",
+        "dayjs": "^1.11.23",
+        "pinia": "^4.1.0",
+        "tailwind-merge": "^3.7.0",
+        "vue": "^3.5.44",
+        "vue-i18n": "^11.4.14",
+        "vue-router": "^5.4.0"
+    },
+    "devDependencies": {
+        "@eslint/js": "^10.0.1",
+        "@mdi/font": "^7.4.47",
+        "@tailwindcss/vite": "^4.3.3",
+        "@vitejs/plugin-vue": "^6.0.10",
+        "autoprefixer": "^10.6.1",
+        "chokidar": "^5.0.0",
+        "concurrently": "^10.0.6",
+        "eslint": "^10.12.0",
+        "eslint-config-prettier": "^10.1.8",
+        "eslint-plugin-jsonc": "^3.4.2",
+        "eslint-plugin-vue": "^10.11.1",
+        "globals": "^17.13.0",
+        "prettier": "^3.9.10",
+        "sass": "^1.105.1",
+        "tailwindcss": "^4.3.3",
+        "vite": "^8.3.4",
+        "vue-eslint-parser": "^10.4.1"
+    }
+}
