@@ -2,15 +2,12 @@ import { getDomElement } from "./utils.js";
 
 //*****  Dom elements
 const themeToggle = getDomElement("#theme-toggle");
-console.log(themeToggle);
 
 //*****  Event listeners
-document.addEventListener("DOMContentLoaded", initTheme);
+initTheme();
 
 themeToggle.addEventListener("click", () => {
-  document.body.classList.contains("light-theme")
-    ? enableDarkMode()
-    : enableLightMode();
+  document.body.classList.contains("light-theme") ? enableDarkMode() : enableLightMode();
 });
 
 //*****  Functions
@@ -43,9 +40,7 @@ function getCurrentTheme() {
 
   let theme = prefersDark ? "dark" : "light";
 
-  localStorage.getItem("theme")
-    ? (theme = localStorage.getItem("theme"))
-    : null;
+  localStorage.getItem("theme") ? (theme = localStorage.getItem("theme")) : null;
 
   return theme;
 }

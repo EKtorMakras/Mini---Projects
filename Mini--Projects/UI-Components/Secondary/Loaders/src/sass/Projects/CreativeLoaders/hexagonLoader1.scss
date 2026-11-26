@@ -1,7 +1,6 @@
 @use "../../Abstracts" as *;
 
 .hexagonLoader1 {
-
   $clr-primary: #330ead;
 
   &:hover &__line {
@@ -41,22 +40,42 @@
       background-color: $clr-primary;
     }
 
-    &::before { transform: rotate(60deg); }
-    &::after { transform: rotate(-60deg); }
+    &::before {
+      transform: rotate(60deg);
+    }
+    &::after {
+      transform: rotate(-60deg);
+    }
   }
 
   @keyframes hexagonLoader1-line {
-    0% { transform: rotate(20deg); }
-    25% { transform: rotate(0); }
-    50% { transform: rotate(-20deg); }
-    75% { transform: rotate(0); }
-    100% { transform: rotate(20deg); }
+    0% {
+      transform: rotate(20deg);
+    }
+    25% {
+      transform: rotate(0);
+    }
+    50% {
+      transform: rotate(-20deg);
+    }
+    75% {
+      transform: rotate(0);
+    }
+    100% {
+      transform: rotate(20deg);
+    }
   }
 
   @keyframes hexagonLoader1-hexagon {
-    0% { left: 0; }
-    50% { left: calc(100% - 50px); transform: rotate(360deg); }
-    100% { left: 0; }
+    0% {
+      left: 0;
+    }
+    50% {
+      left: calc(100% - 50px);
+      transform: rotate(360deg);
+    }
+    100% {
+      left: 0;
+    }
   }
-
 }

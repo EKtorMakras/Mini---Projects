@@ -1,0 +1,161 @@
+@use "../Abstracts" as *;
+
+//$ --------------- glowingIcon1 --------------- $//
+.glowingIcon1 {
+  &__bg {
+    background-color: #1b1b1b;
+  }
+
+  &__item-wrapper {
+    position: relative;
+  }
+
+  &__label {
+    position: relative;
+    cursor: pointer;
+  }
+
+  &__checkbox {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+  }
+
+  &__icon {
+    @include flex;
+    font-size: 4rem;
+    padding: 2.5rem;
+    background-color: var(--clr-grey-light-2);
+    border: 0.3rem solid transparent;
+    border-radius: 1rem;
+    transition: all 0.5s ease-in-out;
+
+    i {
+      color: #0044b1;
+      transition: all 0.5s ease-in-out;
+    }
+  }
+
+  &__checkbox:checked ~ &__icon {
+    background-color: #333;
+    border: 0.3rem solid #fff;
+    transform: scale(1.1);
+    box-shadow:
+      0 0 1rem #44f32180,
+      0 0 2rem #44f32180,
+      0 0 3rem #44f32180,
+      inset 0 0 1rem #44f32180;
+  }
+
+  &__checkbox:checked ~ &__icon i {
+    color: #fff;
+    text-shadow:
+      0 0 1rem #44f32180,
+      0 0 2rem #44f32180;
+  }
+}
+//$ --------------- End Of glowingIcon1 --------------- $//
+
+//$ --------------- neomorphicIcon1 --------------- $//
+.neomorphicIcon1 {
+  &__bg {
+    background-color: #ebf5fc;
+    box-shadow:
+      -0.2rem -0.2rem 0.5rem #ffffff,
+      0.3rem 0.3rem 0.5rem rgba(0, 0, 0, 0.1);
+  }
+
+  &__label {
+    position: relative;
+    cursor: pointer;
+  }
+
+  &__checkbox {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+  }
+
+  &__icon {
+    font-size: 4rem;
+    padding: 2.5rem;
+    background-color: #ebf5fc;
+    box-shadow:
+      -0.2rem -0.2rem 0.5rem #ffffff,
+      0.3rem 0.3rem 0.5rem rgba(0, 0, 0, 0.2);
+    border: 0.3rem solid transparent;
+    border-radius: 1rem;
+    transition: all 0.3s ease-in-out;
+
+    i {
+      color: #4c77bd;
+      transition: all 0.2s ease-in-out;
+    }
+  }
+
+  &__checkbox:checked ~ &__icon {
+    box-shadow:
+      inset -0.2rem -0.2rem 0.5rem #ffffff,
+      inset 0.3rem 0.3rem 0.5rem rgba(0, 0, 0, 0.2);
+  }
+
+  &__checkbox:checked ~ &__icon i {
+    transform: scale(0.9);
+  }
+}
+//$ --------------- End Of neomorphicIcon1 --------------- $//
+
+//$ --------------- pulsingIcon1 --------------- $//
+.pulsingIcon1 {
+  $clr-primary: #58ea00;
+
+  &__bg {
+    background-color: #454545;
+  }
+
+  &__icon-wrapper {
+    @include flex;
+    height: 11rem;
+    width: 11rem;
+    background-color: $clr-primary;
+    color: #fff;
+    border-radius: 50%;
+    position: relative;
+
+    &:hover::before,
+    &:hover::after {
+      animation: pulsingIcon1 1.5s linear infinite;
+    }
+
+    &:hover::after {
+      animation-delay: 0.5s;
+    }
+
+    &::before,
+    &::after {
+      content: "";
+      position: absolute;
+      inset: -20px;
+      border: 1px solid $clr-primary;
+      border-radius: 50%;
+    }
+  }
+
+  @keyframes pulsingIcon1 {
+    0% {
+      transform: scale(0.5);
+      opacity: 0;
+    }
+
+    50% {
+      transform: scale(1);
+      opacity: 1;
+    }
+
+    100% {
+      transform: scale(1.2);
+      opacity: 0;
+    }
+  }
+}
+//$ --------------- End Of pulsingIcon1 --------------- $//

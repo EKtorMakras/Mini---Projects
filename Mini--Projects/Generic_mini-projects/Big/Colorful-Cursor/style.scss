@@ -33,19 +33,9 @@ body {
     content: "";
     position: absolute;
     inset: 0;
-    background: radial-gradient(circle, lime, transparent 30%),
-      conic-gradient(
-        red,
-        blue,
-        green,
-        yellow,
-        purple,
-        magenta,
-        cyan,
-        yellow,
-        orangered,
-        red
-      );
+    background:
+      radial-gradient(circle, lime, transparent 30%),
+      conic-gradient(red, blue, green, yellow, purple, magenta, cyan, yellow, orangered, red);
     mix-blend-mode: color-burn;
     animation: rotateHue 4s linear infinite;
   }

@@ -1,66 +1,66 @@
 :root {
-    --transition: 0.3s ease;
-    --bgColor: #9bb6d1;
+  --transition: 0.3s ease;
+  --bgColor: #9bb6d1;
 }
 
 *,
 *::after,
 *::before {
-    padding: 0;
-    margin: 0;
-    box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
 }
 
 body {
-    overflow-x: hidden;
-    background-color: var(--bgColor);
-    transition: var(--transition);
-    line-height: 1.6;
+  font-family: system-ui, sans-serif;
+  overflow-x: hidden;
+  background-color: var(--bgColor);
+  transition: var(--transition);
+  line-height: 1.6;
 }
 
 p {
-    max-width: 45em;
+  max-width: 45em;
 }
 
 ul {
-    list-style-type: none;
+  list-style-type: none;
 }
 
 a {
-    display: inline-block;
-    text-decoration: none;
-    transition: var(--transition);
+  display: inline-block;
+  text-decoration: none;
+  transition: var(--transition);
 }
 
 img,
 picture,
 svg,
 video {
-    max-width: 100%;
-    display: block;
-    object-fit: cover;
+  max-width: 100%;
+  display: block;
+  object-fit: cover;
 }
 
 input,
 textarea,
 select,
 button {
-    font: inherit;
-    color: inherit;
-    border: none;
-    outline: none;
+  font: inherit;
+  color: inherit;
+  border: none;
 }
 
 button,
 input[type="submit"] {
-    cursor: pointer;
-    transition: var(--transition);
+  cursor: pointer;
+  transition: var(--transition);
 }
 
 .container {
-    display: grid;
-    place-items: center;
-    min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  min-height: 100dvh;
 }
 
 /* ---------------------------------------- Comments---------------------------------------------- */
@@ -76,3 +76,8 @@ input[type="submit"] {
 
 /* //@ ********* Comment  ********* // */
 /* //@ ********* End Of Comment  ********* // */
+
+:root :where(a, button, input, textarea, select, summary, [tabindex]):focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}

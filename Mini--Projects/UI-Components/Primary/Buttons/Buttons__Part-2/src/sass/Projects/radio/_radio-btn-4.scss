@@ -1,56 +1,56 @@
 @use "../../Abstracts" as *;
 
 .radioBtn4 {
-    $clr-bg: #f3fffd;
-    $clr-primary: #009578;
-    $clr-primary-dark: #097560;
-    $clr-text: #eee;
+  $clr-bg: #f3fffd;
+  $clr-primary: #009578;
+  $clr-primary-dark: #097560;
+  $clr-text: #eee;
 
-    $btn-height: 4rem;
-    $btn-padding: 1.5rem;
-    $border-radius: 15rem;
+  $btn-height: 4rem;
+  $btn-padding: 1.5rem;
+  $border-radius: 15rem;
 
-    $transition: all 0.4s ease-in-out;
+  $transition: all 0.4s ease-in-out;
 
-    .bg {
-        background: $clr-bg;
+  .bg {
+    background: $clr-bg;
+  }
+
+  &__wrapper {
+    display: inline-flex;
+    overflow: hidden;
+    border-radius: $border-radius;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+
+    &:has(.radioBtn4__input:focus-visible + .radioBtn4__label) {
+      @include focus-styles($clr-primary);
     }
+  }
 
-    &__wrapper {
-        display: inline-flex;
-        overflow: hidden;
-        border-radius: $border-radius;
-        box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+  &__input {
+    appearance: none;
+    opacity: 0;
+    pointer-events: none;
+    position: absolute;
 
-        &:has(.radioBtn4__input:focus-visible + .radioBtn4__label) {
-            @include focus-styles($clr-primary);
-        }
+    &:checked + .radioBtn4__label {
+      background-color: $clr-primary-dark;
     }
+  }
 
-    &__input {
-        appearance: none;
-        opacity: 0;
-        pointer-events: none;
-        position: absolute;
-
-        &:checked + .radioBtn4__label {
-            background-color: $clr-primary-dark;
-        }
+  &__item {
+    &:not(:last-of-type) .radioBtn4__label {
+      border-right: 2px solid $clr-primary-dark;
     }
+  }
 
-    &__item {
-        &:not(:last-of-type) .radioBtn4__label {
-            border-right: 2px solid $clr-primary-dark;
-        }
-    }
-
-    &__label {
-        display: block;
-        padding: 1.2rem 1.8rem;
-        font-size: fs(lg);
-        color: $clr-text;
-        background-color: $clr-primary;
-        cursor: pointer;
-        transition: $transition;
-    }
+  &__label {
+    display: block;
+    padding: 1.2rem 1.8rem;
+    font-size: fs(lg);
+    color: $clr-text;
+    background-color: $clr-primary;
+    cursor: pointer;
+    transition: $transition;
+  }
 }

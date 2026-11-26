@@ -1,5 +1,6 @@
 android
-node_modules
-public
-resources
-*.scss
+node_modules/
+dist/
+coverage/
+pnpm-lock.yaml
+**/vendor/**

@@ -1,0 +1,48 @@
+@use "../../Abstracts" as *;
+
+.genericBtn2 {
+  $clr-bg: #101031;
+  $clr-text: #270e31;
+  $clr-primary: #a5be72;
+
+  &__btn {
+    background-color: #101031;
+    padding: 1.5rem 3.5rem;
+    border: 1px solid $clr-text;
+    transition: all 0.5s linear;
+
+    @include focus-state($clr-primary);
+
+    &::before {
+      content: "Hover Me";
+      @include pseudo;
+      @include center-flex;
+      background-color: $clr-primary;
+      color: $clr-text;
+      font-size: 2rem;
+    }
+
+    &::after {
+      content: "Hover Me";
+      @include pseudo;
+      @include center-flex;
+      background-color: $clr-primary;
+      color: $clr-text;
+      font-size: 2rem;
+      transform: translateX(-100%) translateY(100%);
+    }
+
+    &:hover::before {
+      transform: translate(100%, -100%);
+    }
+
+    &:hover::after {
+      transform: translate(0, 0);
+    }
+  }
+
+  &__text {
+    color: transparent;
+    font-size: 2rem;
+  }
+}

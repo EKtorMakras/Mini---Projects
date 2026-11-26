@@ -1,0 +1,27 @@
+@use "../../Abstracts" as *;
+
+.fillOnHoverBtn4 {
+  &__btn {
+    border: 3px solid var(--clr-grey-light-9);
+    background-color: #5b3e6b;
+
+    &::before {
+      content: "Yeah!";
+      @include pseudo;
+      @include center-flex;
+      z-index: 2;
+      background-color: #90272c;
+      color: var(--clr-grey-light-9);
+      transform: translateY(-101%);
+    }
+  }
+
+  &__text {
+    position: relative;
+    color: var(--clr-grey-light-9);
+  }
+
+  &__btn:hover::before {
+    transform: translateY(0);
+  }
+}

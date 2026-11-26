@@ -1,12 +1,12 @@
-/* eslint-disable no-undef */
 import { defineConfig } from "vite";
-import path from "path";
+import { fileURLToPath, URL } from "node:url";
 
 export default defineConfig({
+  base: "./",
   resolve: {
     alias: {
-      "@": path.resolve(__dirname, "./src"),
-      "~": path.resolve(__dirname, "./"),
+      "@": fileURLToPath(new URL("./src", import.meta.url)),
+      "~": fileURLToPath(new URL("./", import.meta.url)),
     },
   },
 });

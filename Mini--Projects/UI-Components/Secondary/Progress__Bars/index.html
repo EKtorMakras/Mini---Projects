@@ -1,8 +1,11 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
 
     <!-- Font-awesome -->
     <link
@@ -19,19 +22,20 @@
     />
 
     <!-- CSS  -->
-    <link rel="stylesheet" href="css/normalize.css" />
-
-    <link rel="stylesheet" href="css/style.css" />
 
     <!-- Js -->
-    <script type="module" src="Js/main.js" defer></script>
+    <script
+      type="module"
+      src="./src/js/main.js"
+      defer
+    ></script>
 
     <title>Progress Bars</title>
   </head>
 
   <body>
     <div class="container">
-      <h1 class="heading--main"> Progress Bars </h1>
+      <h1 class="heading--main">Progress Bars</h1>
 
       <div class="projects-container">
         <div class="separator">Line Bars</div>
@@ -39,11 +43,16 @@
         <!--* -------------- Line Bars -------------- *-->
         <!--& ----- Start Of lineBar1 ----- -->
         <div class="project lineBar1">
-          <h2 class="project-title"> lineBar1 </h2>
+          <h2 class="project-title">lineBar1</h2>
 
           <div class="progress-wrapper">
             <div class="lineBar1__progress">
-              <div class="lineBar1__progress-done" data-done="80"> 80% </div>
+              <div
+                class="lineBar1__progress-done"
+                data-done="80"
+              >
+                80%
+              </div>
             </div>
           </div>
         </div>
@@ -51,7 +60,7 @@
 
         <!--& ----- Start Of lineBar2 ----- -->
         <div class="project lineBar2">
-          <h2 class="project-title"> lineBar2 </h2>
+          <h2 class="project-title">lineBar2</h2>
 
           <div class="progress-wrapper">
             <div class="lineBar2__progress">
@@ -64,7 +73,7 @@
 
         <!--& ----- Start Of lineBar3 ----- -->
         <div class="project lineBar3">
-          <h2 class="project-title"> lineBar3 </h2>
+          <h2 class="project-title">lineBar3</h2>
 
           <div class="progress-wrapper">
             <div class="lineBar3__progress">
@@ -72,8 +81,9 @@
               <div
                 class="lineBar3__progress--text"
                 data-stages="0:Initial Setup, 20:Loading Assets, 100:Done!"
-                >Example</div
               >
+                Example
+              </div>
             </div>
           </div>
         </div>
@@ -84,7 +94,7 @@
         <!--* -------------- Circular Bars -------------- *-->
         <!--& ----- Start Of circularBar1 ----- -->
         <div class="project circularBar1">
-          <h2 class="project-title"> circularBar1 </h2>
+          <h2 class="project-title">circularBar1</h2>
 
           <div class="progress-wrapper">
             <div class="circularBar1__progress"></div>
@@ -94,7 +104,7 @@
 
         <!--& ----- Start Of circularBar2 ----- -->
         <div class="project circularBar2">
-          <h2 class="project-title"> circularBar2 </h2>
+          <h2 class="project-title">circularBar2</h2>
 
           <div class="progress-wrapper">
             <div class="circularBar2__box">
@@ -112,11 +122,22 @@
               >
                 <defs>
                   <linearGradient id="circularBar2-gradient-color">
-                    <stop offset="0%" stop-color="#DA22FF" />
-                    <stop offset="100%" stop-color="#9733EE" />
+                    <stop
+                      offset="0%"
+                      stop-color="#DA22FF"
+                    />
+                    <stop
+                      offset="100%"
+                      stop-color="#9733EE"
+                    />
                   </linearGradient>
                 </defs>
-                <circle cx="80" cy="80" r="70" stroke-linecap="round" />
+                <circle
+                  cx="80"
+                  cy="80"
+                  r="70"
+                  stroke-linecap="round"
+                />
               </svg>
             </div>
           </div>
@@ -125,12 +146,16 @@
 
         <!--& ----- Start Of circularBar3 ----- -->
         <div class="project circularBar3">
-          <h2 class="project-title"> circularBar3 </h2>
+          <h2 class="project-title">circularBar3</h2>
 
           <div class="progress-wrapper">
             <div class="circularBar3__progress">
               <div class="circularBar3__dot"></div>
-              <svg width="140" height="140" viewBox="0 0 140 140">
+              <svg
+                width="140"
+                height="140"
+                viewBox="0 0 140 140"
+              >
                 <circle
                   cx="70"
                   cy="70"
@@ -145,10 +170,9 @@
                 ></circle>
               </svg>
               <div class="circularBar3__number">
-                <p class="circularBar3__number-title"
-                  ><span class="circularBar3__number-value"></span
-                  ><span class="circularBar3__number-percent">%</span></p
-                >
+                <p class="circularBar3__number-title">
+                  <span class="circularBar3__number-value"></span><span class="circularBar3__number-percent">%</span>
+                </p>
                 <p class="circularBar3__number-text">Html</p>
               </div>
             </div>

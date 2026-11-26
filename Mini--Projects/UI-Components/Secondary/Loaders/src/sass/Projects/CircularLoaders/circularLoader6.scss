@@ -2,7 +2,6 @@
 @use "sass:map";
 
 .circularLoader6 {
-
   $clr-bg: transparent;
   $clr-primary: #aee4e1;
   $size: 22rem;
@@ -15,12 +14,11 @@
   --circularLoader6-anim-function: ease-in-out;
 
   &:hover &__loader-sector {
-    animation: circularLoader6-rotate var(--circularLoader6-anim-duration)
-      var(--circularLoader6-anim-function) infinite;
+    animation: circularLoader6-rotate var(--circularLoader6-anim-duration) var(--circularLoader6-anim-function) infinite;
   }
   &:hover &__loader-text {
-    animation: circularLoader6-text var(--circularLoader6-anim-duration)
-      var(--circularLoader6-anim-function) infinite alternate;
+    animation: circularLoader6-text var(--circularLoader6-anim-duration) var(--circularLoader6-anim-function) infinite
+      alternate;
   }
 
   &__bg {
@@ -45,7 +43,9 @@
       border-radius: 50%;
       border: 15px solid transparent;
       pointer-events: none;
-      &[data-color="red"] { border-top-color: map.get($colors, "red"); }
+      &[data-color="red"] {
+        border-top-color: map.get($colors, "red");
+      }
       &[data-color="blue"] {
         --circularLoader6-anim-duration: 2s;
         --circularLoader6-anim-function: ease-in;
@@ -60,13 +60,22 @@
   }
 
   @keyframes circularLoader6-rotate {
-    0% { transform: rotate(0); }
-    100% { transform: rotate(360deg); }
+    0% {
+      transform: rotate(0);
+    }
+    100% {
+      transform: rotate(360deg);
+    }
   }
   @keyframes circularLoader6-text {
-    0% { color: rgba(0, 0, 0, 0.1); }
-    50% { color: rgba(0, 0, 0, 0.5); }
-    100% { color: rgba(0, 0, 0, 0.1); }
+    0% {
+      color: rgba(0, 0, 0, 0.1);
+    }
+    50% {
+      color: rgba(0, 0, 0, 0.5);
+    }
+    100% {
+      color: rgba(0, 0, 0, 0.1);
+    }
   }
-
 }

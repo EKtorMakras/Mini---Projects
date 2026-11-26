@@ -1,7 +1,6 @@
 @use "../../Abstracts" as *;
 
 .circularLoader3 {
-
   &:hover &__wrapper div {
     animation: circularLoader3 0.8s linear infinite;
   }
@@ -68,5 +67,4 @@
       transform: rotate(360deg);
     }
   }
-
 }

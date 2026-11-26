@@ -76,4 +76,10 @@ nav {
 }
 .nav-list ::view-transition-group(activeNavTab) {
   animation-duration: 500ms;
-}/*# sourceMappingURL=style.css.map */
+}
+
+:root :where(a, button, input, textarea, select, summary, [tabindex]):focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+/*# sourceMappingURL=style.css.map */

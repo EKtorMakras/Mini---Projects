@@ -1,3 +1,4 @@
+@use "colors" as palette;
 @use "sass:math";
 @use "sass:meta";
 @use "sass:map";
@@ -7,106 +8,91 @@
 //& ******* Custom props ******* //
 // Return custom prop with prefix
 @function getColor($name, $prefix: clr) {
-    @return var(--#{$prefix}-#{$name});
+  @return var(--#{$prefix}-#{$name});
 }
 
 //& ******* Px Conversions ******* //
 // Convert px to em
 @function em($pixels, $context: 16) {
-    @return (math.div($pixels, $context)) * 1em;
+  @return (math.div($pixels, $context)) * 1em;
 }
 
 // Convert px to rem
 @function rem($pixels, $context: 16) {
-    @return (math.div($pixels, $context)) * 1rem;
+  @return (math.div($pixels, $context)) * 1rem;
 }
 
 //& ******* Other ******* //
 // Separates string to arguments by delimiter
 @function str-explode($string, $delimiter: "") {
-    @if meta.type-of($string) != "string" {
-        @error 'The argument $string: `#{$string}` is of incorrect type: `#{meta.type-of($string)}`. Type of `String` is required!';
-    } @else if meta.type-of($delimiter) != "string" {
-        @error 'The argument $string: `#{$string}` is of incorrect type: `#{meta.type-of($string)}`. Type of `String` is required!';
+  @if meta.type-of($string) != "string" {
+    @error 'The argument $string: `#{$string}` is of incorrect type: `#{meta.type-of($string)}`. Type of `String` is required!';
+  } @else if meta.type-of($delimiter) != "string" {
+    @error 'The argument $string: `#{$string}` is of incorrect type: `#{meta.type-of($string)}`. Type of `String` is required!';
+  }
+
+  @if string.length($string) == 0 {
+    @return ();
+  }
+
+  $result: ();
+  $running: true;
+
+  @if string.length($delimiter) ==0 {
+    @for $i from 1 through string.length($string) {
+      $result: list.append($result, string.slice($string, $i, $i));
     }
 
-    $result: ();
-    $running: true;
+    @return $result;
+  }
 
-    @if string.length($delimiter) ==0 {
-        @for $i from 1 through string.length($string) {
-            $result: list.append($result, string.slice($string, $i, $i));
-        }
+  @while $running {
+    $index: string.index($string, $delimiter);
 
-        @return $result;
+    @if $index !=null {
+      $item: string.slice($string, 1, ($index - 1));
+      $result: list.append($result, $item);
+      $string: string.slice($string, ($index + string.length($delimiter)));
+    } @else {
+      $running: false;
     }
+  }
 
-    @while $running {
-        $index: string.index($string, $delimiter);
-
-        @if $index !=null {
-            $item: string.slice($string, 1, ($index - 1));
-            $result: list.append($result, $item);
-            $string: string.slice($string, ($index + string.length($delimiter)));
-        } @else {
-            $running: false;
-        }
-    }
-
-    @return list.append($result, $string);
+  @return list.append($result, $string);
 }
 
 // Get values of nested map
 @function deep-map-get($map, $keys...) {
-    @if meta.type-of($map) != "map" {
-        @error "The argument $map: '#{$map}' is of incorrect type: #{meta.type-of($map)}.Type of 'map' is required.";
-    }
+  @if meta.type-of($map) != "map" {
+    @error "The argument $map: '#{$map}' is of incorrect type: #{meta.type-of($map)}.Type of 'map' is required.";
+  }
 
-    @each $key in $keys {
-        $map: map.get($map, $key);
-    }
+  @each $key in $keys {
+    $map: map.get($map, $key);
+  }
 
-    @return $map;
+  @return $map;
 }
 
+// Compatibility helper: nested palette entries default to their base variant.
 @function colorTest($color-name, $color-variant: null, $true-val: false) {
-    //https://codepen.io/jakealbaugh/post/css4-variables-and-sass
-    // if we enable css var
-    @if $use-css-var == true {
-        // we need to return the color value
-        @if $true-val == true {
-            // color variant is optional
-            @if ($color-variant != null) {
-                // map inception, need two deep
-                @return map.get(
-                    map.get($color-themes, $color-name),
-                    $color-variant
-                );
-            } @else {
-                // Default color
-                @return map.get(map.get($color-themes, $color-name), base);
-            } // if we're only returning the CSS4 variable
-        } @else {
-            // color variant is optional
-            @if ($color-variant != null) {
-                // map inception, need two names
-                @return var(#{$color-prefix}#{$color-name}-#{$color-variant});
-            } @else {
-                // Default color, one name
-                @return var(#{$color-prefix}#{$color-name}-base);
-            }
-        }
-    } @else {
-        // color variant is optional
-        @if ($color-variant != null) {
-            // map inception, need two deep
-            @return map.get(
-                map.get($color-themes, $color-name),
-                $color-variant
-            );
-        } @else {
-            // Default color
-            @return map.get(map.get($color-themes, $color-name), base);
-        }
+  $value: map.get(palette.$colors, $color-name);
+  $name: $color-name;
+  @if meta.type-of($value) == "map" {
+    @if $color-variant == null {
+      $color-variant: "base";
     }
+    $value: map.get($value, $color-variant);
+    $name: "#{$color-name}-#{$color-variant}";
+  } @else if $color-variant != null {
+    $name: "#{$color-name}-#{$color-variant}";
+    $value: map.get(palette.$colors, $name);
+  }
+  @if $value == null {
+    @error "Unknown color: #{$name}";
+  }
+  @if $true-val {
+    @return $value;
+  }
+  @return getColor($name);
 }

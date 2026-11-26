@@ -38,4 +38,5 @@ h1 {
 }
 .avatar:hover + .avatar, .avatar:focus + .avatar, .avatar:has(+ .avatar:hover), .avatar:has(+ .avatar:focus) {
   scale: 1.5;
-}/*# sourceMappingURL=style.css.map */
+}
+/*# sourceMappingURL=style.css.map */

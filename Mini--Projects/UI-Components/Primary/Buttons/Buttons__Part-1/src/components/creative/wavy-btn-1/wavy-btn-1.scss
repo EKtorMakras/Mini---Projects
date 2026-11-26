@@ -1,0 +1,60 @@
+@use "@/sass/Abstracts/abstracts" as *;
+
+.wavyBtn1 {
+  $clr-bg: #333;
+  $clr-primary: #00aeff;
+  $clr-hover-text: var(--clr-grey-light-9);
+
+  .btn-container {
+    background-color: $clr-bg;
+  }
+
+  &__btn {
+    background-color: transparent;
+    border: 1px solid $clr-primary;
+    letter-spacing: 2.3px;
+
+    @include focus-state($clr-primary);
+  }
+
+  &__text {
+    text-transform: uppercase;
+    font-size: 1.8rem;
+    color: $clr-primary;
+    position: relative;
+    z-index: 2;
+  }
+
+  &__btn:hover &__text {
+    color: $clr-hover-text;
+  }
+
+  &__wave {
+    @include pseudo;
+    top: calc(100% + 22px);
+    background-color: $clr-primary;
+
+    &::before {
+      content: "";
+      @include pseudo;
+      top: -22px;
+      height: 22px;
+      background: url(@/assets/images/wavyBtn1/wave.png);
+      animation: wavy 0.5s linear infinite;
+    }
+  }
+
+  &__btn:hover &__wave {
+    top: 0;
+  }
+
+  @keyframes wavy {
+    0% {
+      background-position-x: 0;
+    }
+
+    100% {
+      background-position-x: 118px;
+    }
+  }
+}

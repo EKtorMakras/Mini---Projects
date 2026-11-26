@@ -12,7 +12,6 @@ body {
   font-size: 1.25rem;
   background: var(--body-bg);
   color: white;
-
 }
 
 .container {
@@ -30,12 +29,12 @@ nav {
   height: 100%;
 }
 
- .nav-list {
+.nav-list {
   margin: 0;
   padding: 0;
   list-style: none;
   font-size: 1.2rem;
-  
+
   display: grid;
   gap: 1.2rem;
   padding-block: 2rem;
@@ -61,8 +60,9 @@ nav {
       position: relative;
       view-transition-name: activeNavTab;
 
-      &::before, &::after {
-        content: '';
+      &::before,
+      &::after {
+        content: "";
         position: absolute;
         width: var(--border-radius);
         height: var(--border-radius);
@@ -87,4 +87,9 @@ nav {
   ::view-transition-group(activeNavTab) {
     animation-duration: 500ms;
   }
- }
+}
+// Keep keyboard focus visible after control resets.
+:root :where(a, button, input, textarea, select, summary, [tabindex]):focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}

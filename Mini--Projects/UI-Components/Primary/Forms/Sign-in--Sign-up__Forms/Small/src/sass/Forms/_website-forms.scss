@@ -1,0 +1,200 @@
+@use "sass:color";
+
+@use "../Abstracts" as *;
+
+//$ --------------- netflixForm --------------- $//
+
+.netflixForm {
+  // Colors
+  $primary: #e50914;
+  $secondary: #e87c03;
+  $gray: #323232;
+  $gray2: #8c8c8c;
+  $gray3: #454545;
+  $white: #ffffff;
+
+  background-color: rgb(22, 22, 33);
+
+  a {
+    color: $gray2;
+  }
+
+  .project-title {
+    color: color(grey-light-5);
+  }
+
+  .alert {
+    color: #e87c03;
+    display: block;
+    margin-bottom: 1rem;
+    text-align: center;
+    font-size: fs(sm-1);
+  }
+
+  &__form-container {
+    background-image:
+      linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url(~/img/Netflix/netflix-library-photo-scaled-1.jpg);
+    background-size: cover;
+    display: block;
+
+    height: 100%;
+    min-height: 60rem;
+    padding: 4rem 2rem;
+
+    @include respond(tab-port) {
+      background-image: none;
+      background-color: rgba(0, 0, 0, 0.83);
+    }
+  }
+
+  &__content-wrapper {
+    background-color: rgba(0, 0, 0, 0.83);
+    max-width: 60rem;
+    padding: 3rem 5rem;
+    color: #fff;
+    border-radius: 10px;
+    @include center-mar;
+
+    @include respond(tab-port) {
+      max-width: unset;
+      width: 100%;
+      height: 100%;
+    }
+  }
+
+  &__form {
+    padding: 2rem;
+    width: 100%;
+
+    &-title {
+      color: color(grey-light-9);
+      font-size: fs(head-3);
+      font-weight: bold;
+      margin-bottom: 3rem;
+      text-align: left;
+    }
+
+    &-group {
+      @include flex;
+      margin-bottom: 1.2rem;
+      margin-top: 2.5rem;
+      position: relative;
+    }
+
+    &-input {
+      flex: 1;
+      padding: 2.2rem 1.3rem 1.2rem;
+      background-color: $gray;
+      border: none;
+      outline: none;
+      border-radius: 6px;
+      color: color(grey-light-8);
+      font-size: fs(sm-3);
+
+      &:focus {
+        outline: 1px solid $gray2;
+
+        & ~ label {
+          font-size: 1rem;
+          top: 20%;
+        }
+      }
+    }
+
+    &-label {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      left: 1.3rem;
+      font-size: fs(sm-2);
+      color: $gray2;
+      @include transition;
+
+      &.valid {
+        font-size: 1rem;
+        top: 20%;
+      }
+    }
+
+    &-toggle-password {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      right: 1.3rem;
+      color: $gray2;
+      cursor: pointer;
+    }
+
+    &-submit {
+      display: block;
+      width: 100%;
+      padding: 1.6rem 1rem;
+      background-color: $primary;
+      color: color(grey-light-9);
+      font-size: fs(rg);
+      border-radius: 5px;
+      border: none;
+      outline: none;
+      cursor: pointer;
+      @include transition;
+      margin-top: 5rem;
+      margin-bottom: 3rem;
+
+      &:hover {
+        background-color: color.adjust($primary, $lightness: -13%, $space: hsl);
+      }
+    }
+
+    &-actions {
+      @include flex($justifycontent: space-between);
+      margin-bottom: 7rem;
+
+      &--remember {
+        input {
+          margin-right: 5px;
+        }
+
+        label {
+          font-size: fs(sm-2);
+        }
+      }
+
+      &--help {
+        a {
+          font-size: fs(sm-2);
+
+          &:hover {
+            color: color.adjust($gray2, $lightness: -10%, $space: hsl);
+          }
+        }
+      }
+    }
+  }
+
+  &__bottom-content {
+    @include flex($direction: column, $alignitems: start);
+    gap: 1.2rem;
+    padding: 0 2rem;
+
+    &--facebook {
+      font-size: fs(sm-2);
+    }
+
+    &--new-user {
+      font-size: fs(sm-2);
+
+      span {
+        margin-left: 6px;
+        color: color(grey-light-8);
+        font-size: fs(sm-3);
+        @include transition;
+
+        &:hover {
+          color: color.adjust(color(grey-light-8), $lightness: -20%, $space: hsl);
+        }
+      }
+    }
+  }
+}
+
+//$ --------------- End Of netflixForm --------------- $//

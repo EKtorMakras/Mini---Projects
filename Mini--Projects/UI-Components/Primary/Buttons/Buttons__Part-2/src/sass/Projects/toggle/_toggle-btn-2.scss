@@ -2,53 +2,53 @@
 @use "../../Abstracts" as *;
 
 .toggleBtn2 {
-    $total-width: 10rem;
-    $total-height: math.div($total-width, 3);
+  $total-width: 10rem;
+  $total-height: math.div($total-width, 3);
 
-    $thumb-size: $total-height;
-    $offset: calc(($total-width - $total-height) + 0.2rem);
+  $thumb-size: $total-height;
+  $offset: calc(($total-width - $total-height) + 0.2rem);
 
-    $radius: 4rem;
-    $shadow:
-        0 4px 6px -1px rgba(0, 0, 0, 0.1),
-        0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  $radius: 4rem;
+  $shadow:
+    0 4px 6px -1px rgba(0, 0, 0, 0.1),
+    0 2px 4px -1px rgba(0, 0, 0, 0.06);
 
-    $clr-bg: #f1f1f1;
-    $clr-circle-off: #424458;
-    $clr-circle-on: #525bbe;
+  $clr-bg: #f1f1f1;
+  $clr-circle-off: #424458;
+  $clr-circle-on: #525bbe;
 
-    &__input {
-        -webkit-appearance: none;
-        appearance: none;
-        position: relative;
-        background-color: $clr-bg;
-        width: $total-width;
-        height: $total-height;
-        border-radius: $radius;
-        box-shadow: $shadow;
-        cursor: pointer;
+  &__input {
+    -webkit-appearance: none;
+    appearance: none;
+    position: relative;
+    background-color: $clr-bg;
+    width: $total-width;
+    height: $total-height;
+    border-radius: $radius;
+    box-shadow: $shadow;
+    cursor: pointer;
 
-        &:focus-visible {
-            @include focus-styles($clr-circle-on);
-        }
-
-        &::before {
-            content: "";
-            position: absolute;
-            width: $thumb-size;
-            height: $thumb-size;
-            border-radius: 50%;
-            transform: scale(1.1);
-            transition: all 0.7s ease;
-            background: $clr-circle-off;
-            left: 0;
-        }
-
-        &:checked {
-            &::before {
-                background-color: $clr-circle-on;
-                transform: translateX($offset);
-            }
-        }
+    &:focus-visible {
+      @include focus-styles($clr-circle-on);
     }
+
+    &::before {
+      content: "";
+      position: absolute;
+      width: $thumb-size;
+      height: $thumb-size;
+      border-radius: 50%;
+      transform: scale(1.1);
+      transition: all 0.7s ease;
+      background: $clr-circle-off;
+      left: 0;
+    }
+
+    &:checked {
+      &::before {
+        background-color: $clr-circle-on;
+        transform: translateX($offset);
+      }
+    }
+  }
 }

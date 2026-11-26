@@ -1,5 +1,6 @@
 @use "sass:list";
 @use "sass:meta";
+@use "sass:color";
 @use "variables" as *;
 @use "functions" as *;
 @use "themes" as *;
@@ -20,11 +21,7 @@
 
 // Gradient
 @mixin gradient($color1, $color2, $direction: to right bottom) {
-  background-image: linear-gradient(
-    $direction,
-    getColor($color1),
-    getColor($color2)
-  );
+  background-image: linear-gradient($direction, getColor($color1), getColor($color2));
 }
 
 // Clearfix
@@ -58,8 +55,13 @@
 
   &:hover,
   &:active {
-    $adjustment-function: get-function($adjustment);
-    background-color: call($adjustment-function, $bgColor, $amount);
+    @if $adjustment == darken {
+      background-color: color.adjust($bgColor, $lightness: -$amount, $space: hsl);
+    } @else if $adjustment == lighten {
+      background-color: color.adjust($bgColor, $lightness: $amount, $space: hsl);
+    } @else {
+      @error "adjustBgColor supports darken or lighten; received #{$adjustment}.";
+    }
     @if $color {
       color: $color;
     }
@@ -75,8 +77,8 @@
 }
 
 @mixin dvh($value: 100) {
-  height: #{$value}vw;
-  height: #{$value}dvw;
+  height: #{$value}vh;
+  height: #{$value}dvh;
 }
 //% ***************   *************** //
 
@@ -86,7 +88,9 @@
   &:focus-visible {
     outline: 3px solid transparent;
     outline-offset: 4px;
-    box-shadow: 0 0 3px 2px #ffffff, 0 0 4px 4px $color;
+    box-shadow:
+      0 0 3px 2px #ffffff,
+      0 0 4px 4px $color;
   }
 }
 
@@ -133,13 +137,7 @@
 
 //% ***************  Layout Tools *************** //
 // Flexbox
-@mixin flex(
-  $direction: row,
-  $justify: center,
-  $align: center,
-  $gap: 0,
-  $wrap: nowrap
-) {
+@mixin flex($direction: row, $justify: center, $align: center, $gap: 0, $wrap: nowrap) {
   display: flex;
   flex-direction: $direction;
   flex-wrap: $wrap;
@@ -263,12 +261,7 @@
 }
 
 // Card
-@mixin card(
-  $bgColor: #fff,
-  $min-height: 20rem,
-  $radius: var(--radius-3),
-  $shadow: var(--shadow-dark)
-) {
+@mixin card($bgColor: #fff, $min-height: 20rem, $radius: var(--radius-3), $shadow: var(--shadow-dark)) {
   min-height: $min-height;
   background-color: $bgColor;
   border-radius: $radius;

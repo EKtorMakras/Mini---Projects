@@ -1,0 +1,134 @@
+@use "@/sass/Abstracts/abstracts" as *;
+
+.glassmorphismBtn2 {
+  $clr-bg: #131c30;
+  $clr-text: #333;
+  $clr-primary: #36bdf2;
+
+  $transition-duration: 200ms;
+  $radius: 1rem;
+  $frostiness: 0.5;
+  $motion-factor: 0.3;
+
+  $hover-opacity: 0.4;
+  $pressed-opacity: 0.15;
+
+  $hover-blurriness: 5px;
+  $pressed-blurriness: 10px;
+
+  $hover-offset: 0.7rem;
+  $pressed-offset: 0.5rem;
+
+  .btn-container {
+    background-color: $clr-bg;
+  }
+
+  &__btn {
+    background-color: transparent;
+    color: $clr-text;
+    border-radius: $radius;
+    padding: 0;
+    outline: 0;
+    overflow: visible;
+    transition: translate $transition-duration;
+
+    @include focus-state($clr-primary);
+
+    &::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      background-color: $clr-primary;
+      z-index: -1;
+      transition:
+        translate $transition-duration,
+        scale $transition-duration;
+      animation: glassmorphismBtn2-exit forwards $transition-duration;
+    }
+
+    &:hover,
+    &:focus-visible {
+      .glassmorphismBtn2__text {
+        outline: 1px solid rgba(color(white-1), 0.7);
+        translate: 0 $hover-offset * -1;
+        background-color: rgba(color("white-1"), $hover-opacity);
+        backdrop-filter: blur($hover-blurriness);
+
+        &::before {
+          opacity: $frostiness;
+        }
+      }
+
+      &::after {
+        scale: 0.95;
+        translate: 0 $hover-offset * 0.6;
+
+        animation: glassmorphismBtn2-enter forwards $transition-duration;
+      }
+    }
+
+    &:active {
+      .glassmorphismBtn2__text {
+        translate: 0 $pressed-offset * -1;
+        background-color: rgba(color("white-1"), $pressed-opacity);
+        backdrop-filter: blur($pressed-blurriness);
+      }
+
+      &::after {
+        translate: 0 $pressed-offset * 0.6;
+        scale: 0.85;
+        animation: none;
+      }
+    }
+  }
+
+  &__text {
+    background-color: rgba(color("white-1"), 0);
+    backdrop-filter: blur(0px);
+    padding: 1.6rem 5rem;
+    border-radius: inherit;
+    overflow: hidden;
+    font-size: 2.7rem;
+    transition:
+      translate $transition-duration,
+      background-color $transition-duration,
+      backdrop-filter $transition-duration;
+
+    &::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background-image: url("data:image/svg+xml, %3C!-- svg: first layer --%3E%3Csvg viewBox='0 0 171 171' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='3.74' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+      opacity: 0;
+      transition: opacity $transition-duration;
+    }
+  }
+
+  @keyframes glassmorphismBtn2-enter {
+    from {
+      transform: translate(0, 0);
+    }
+
+    to {
+      transform: translate(
+        calc(var(--glassmorphismBtn2-x-motion) * $motion-factor * -1),
+        calc(var(--glassmorphismBtn2-y-motion) * $motion-factor * -1)
+      );
+    }
+  }
+
+  @keyframes glassmorphismBtn2-exit {
+    from {
+      transform: translate(
+        calc(var(--glassmorphismBtn2-x-motion) * $motion-factor * -1),
+        calc(var(--glassmorphismBtn2-y-motion) * $motion-factor * -1)
+      );
+    }
+
+    to {
+      transform: translate(0, 0);
+    }
+  }
+}

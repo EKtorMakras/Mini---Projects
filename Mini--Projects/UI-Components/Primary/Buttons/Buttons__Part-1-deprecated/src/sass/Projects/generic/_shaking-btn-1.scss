@@ -1,0 +1,46 @@
+@use "../../Abstracts" as *;
+
+.shakingButton1 {
+  $clr-primary: #caca9b;
+  $clr-bg: #29254d;
+  $clr-border: #fff;
+  $clr-text: #fff;
+
+  .btn-container {
+    background-color: $clr-bg;
+  }
+
+  &__btn {
+    background-color: transparent;
+    border: 1px solid $clr-border;
+
+    @include focus-state($clr-primary);
+
+    &:hover {
+      border-color: $clr-primary;
+      animation: shakingButton1 0.3s linear 1;
+    }
+
+    &:hover p {
+      color: $clr-primary;
+    }
+  }
+
+  &__text {
+    color: #fff;
+  }
+
+  @keyframes shakingButton1 {
+    33% {
+      transform: rotate(10deg);
+    }
+
+    66% {
+      transform: rotate(-10deg);
+    }
+
+    100% {
+      transform: rotate(10deg);
+    }
+  }
+}

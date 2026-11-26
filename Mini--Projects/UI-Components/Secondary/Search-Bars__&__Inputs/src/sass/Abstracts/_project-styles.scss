@@ -1,0 +1,125 @@
+@use "abstracts" as *;
+@use "base" as *;
+
+//* -------- Generic -------- * //
+
+.heading {
+  &--main {
+    text-align: center;
+    margin-bottom: 5rem;
+    padding-block: 2rem;
+
+    & span.part {
+      font-size: 3.2rem;
+      vertical-align: middle;
+      text-transform: capitalize;
+    }
+  }
+}
+
+.projects-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(45rem, 100%), 1fr));
+  column-gap: 4rem;
+  row-gap: 8rem;
+}
+
+.project {
+  padding: 2rem 2.5rem;
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  min-height: 35rem;
+
+  &-title {
+    text-transform: capitalize;
+    text-align: center;
+    font-size: 3rem;
+    // margin-bottom: 1rem;
+
+    &::after {
+      content: "";
+      display: block;
+      height: 1px;
+      width: 100%;
+      background-color: hsla(44, 96%, 39%, 0.945);
+      @include center-mar;
+      margin-top: 1.5rem;
+    }
+
+    &-comment {
+      font-size: 1.5rem;
+      color: var(--clr-grey-dark-4);
+      line-height: 2;
+      vertical-align: middle;
+      display: inline-block;
+      text-transform: none;
+    }
+  }
+
+  &-comment {
+    color: var(--clr-grey-light-2);
+    text-align: center;
+    font-style: italic;
+    font-size: 1.8rem;
+  }
+
+  &-l {
+    grid-column: 1/-1;
+
+    @include respond(desktop) {
+      grid-column: span 2;
+    }
+  }
+
+  &-xl {
+    grid-column: 1/-1;
+    max-width: 170rem;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
+
+.separator {
+  grid-column: 1/-1;
+  text-align: center;
+  overflow: hidden;
+  font-size: fs(lg-3);
+  color: var(--clr-grey-light-1);
+  margin-top: 6rem;
+  text-transform: capitalize;
+
+  &::before,
+  &::after {
+    content: "";
+    display: inline-block;
+    vertical-align: middle;
+    height: 1.2px;
+    width: 45%;
+    background-color: var(--clr-grey-light-1);
+    position: relative;
+  }
+
+  &::before {
+    margin-left: -50%;
+    right: 2rem;
+  }
+
+  &::after {
+    margin-right: -50%;
+    left: 2rem;
+  }
+
+  &-comment {
+    font-size: 1.5rem;
+    color: var(--clr-grey-dark-4);
+    line-height: 2;
+    vertical-align: middle;
+    display: inline-block;
+    text-transform: none;
+  }
+}
+
+//* --------  -------- * //

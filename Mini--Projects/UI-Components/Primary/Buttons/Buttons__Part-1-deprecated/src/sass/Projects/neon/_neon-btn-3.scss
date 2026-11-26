@@ -1,0 +1,79 @@
+@use "../../Abstracts" as *;
+
+.neonBtn3 {
+  $clr-bg-container: #00041d;
+  $clr-bg-btn: #000c52;
+  $clr-text: #555;
+  $clr-primary: #e61498;
+  $clr-secondary: #7a00ff;
+
+  $transition-duration: 2s;
+  $scale: 3;
+
+  .btn-container {
+    background-color: $clr-bg-container;
+  }
+
+  &__btn {
+    background: $clr-bg-btn;
+    color: $clr-text;
+    border-radius: 40px;
+    padding-inline: 4rem;
+    overflow: visible;
+    transition: $transition-duration;
+
+    @include focus-state($clr-primary);
+
+    &::before,
+    &::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      z-index: -1;
+      filter: blur(4px);
+      border-radius: 50%;
+      transition: $transition-duration;
+      width: 25%;
+      height: 100%;
+    }
+
+    &::before {
+      background: rgba($clr-primary, 0);
+      left: 0;
+      transform-origin: left;
+    }
+
+    &::after {
+      background: rgba($clr-secondary, 0);
+      right: 0;
+      mix-blend-mode: lighten;
+      transform-origin: right;
+    }
+
+    &:hover {
+      color: #fff;
+      box-shadow:
+        -15px 0 50px $clr-primary,
+        15px 0 50px $clr-secondary;
+      text-shadow:
+        0 0 10px rgba(#fff, 0.5),
+        0 0 25px rgba(#fff, 0.5),
+        0 0 35px rgba(#fff, 0.5);
+    }
+
+    &:hover::before {
+      background: $clr-primary;
+      transform: scaleX($scale);
+    }
+
+    &:hover::after {
+      background: $clr-secondary;
+      transform: scaleX($scale);
+    }
+  }
+
+  &__text {
+    text-transform: uppercase;
+    letter-spacing: 6px;
+  }
+}

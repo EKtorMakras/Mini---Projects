@@ -2,83 +2,83 @@
 @use "../../Abstracts" as *;
 
 .toggleBtn12 {
-    $total-width: 10rem;
-    $total-height: math.div($total-width, 1.8);
+  $total-width: 10rem;
+  $total-height: math.div($total-width, 1.8);
 
-    $thumb-size: $total-height * 0.8;
+  $thumb-size: $total-height * 0.8;
 
-    $offset: $total-width * 0.06;
-    $translateX: calc(($total-width - $thumb-size) - ($offset * 2));
+  $offset: $total-width * 0.06;
+  $translateX: calc(($total-width - $thumb-size) - ($offset * 2));
 
-    $clr-btn: #eee;
-    $clr-thumb: #333;
-    $clr-primary: #009e81;
+  $clr-btn: #eee;
+  $clr-thumb: #333;
+  $clr-primary: #009e81;
 
-    $radius: 100vmax;
-    $transition: all 0.3s ease;
+  $radius: 100vmax;
+  $transition: all 0.3s ease;
 
-    %active-styles {
-        background-color: $clr-primary;
-        opacity: 1;
-        scale: 1;
+  %active-styles {
+    background-color: $clr-primary;
+    opacity: 1;
+    scale: 1;
+  }
+  %inactive-styles {
+    background-color: $clr-thumb;
+    opacity: 0;
+    scale: 0;
+  }
+
+  &__label {
+    width: $total-width;
+    height: $total-height;
+    position: relative;
+    border-radius: $radius;
+    cursor: pointer;
+
+    &:has(:focus-visible) {
+      @include focus-styles($clr-primary);
     }
-    %inactive-styles {
-        background-color: $clr-thumb;
-        opacity: 0;
-        scale: 0;
-    }
+  }
 
-    &__label {
-        width: $total-width;
-        height: $total-height;
-        position: relative;
-        border-radius: $radius;
-        cursor: pointer;
+  &__input {
+    -webkit-appearance: none;
+    appearance: none;
 
-        &:has(:focus-visible) {
-            @include focus-styles($clr-primary);
+    &:checked + .toggleBtn12__track {
+      & .toggleBtn12__thumb {
+        &--1 {
+          @extend %inactive-styles;
         }
-    }
-
-    &__input {
-        -webkit-appearance: none;
-        appearance: none;
-
-        &:checked + .toggleBtn12__track {
-            & .toggleBtn12__thumb {
-                &--1 {
-                    @extend %inactive-styles;
-                }
-                &--2 {
-                    @extend %active-styles;
-                }
-            }
-        }
-    }
-
-    &__track {
-        position: absolute;
-        inset: 0;
-        background-color: $clr-btn;
-        border-radius: inherit;
-        transition: $transition;
-    }
-
-    &__thumb {
-        position: absolute;
-        left: $offset;
-        top: 50%;
-        transform: translateY(-50%);
-        width: $thumb-size;
-        height: $thumb-size;
-        border-radius: 50%;
-        background-color: $clr-thumb;
-        transition: $transition;
-
         &--2 {
-            right: $offset;
-            left: initial;
-            @extend %inactive-styles;
+          @extend %active-styles;
         }
+      }
     }
+  }
+
+  &__track {
+    position: absolute;
+    inset: 0;
+    background-color: $clr-btn;
+    border-radius: inherit;
+    transition: $transition;
+  }
+
+  &__thumb {
+    position: absolute;
+    left: $offset;
+    top: 50%;
+    transform: translateY(-50%);
+    width: $thumb-size;
+    height: $thumb-size;
+    border-radius: 50%;
+    background-color: $clr-thumb;
+    transition: $transition;
+
+    &--2 {
+      right: $offset;
+      left: initial;
+      @extend %inactive-styles;
+    }
+  }
 }

@@ -1,0 +1,35 @@
+@use "../../Abstracts" as *;
+
+.genericBtn1 {
+  $clr-bg: #d8dde2;
+  $clr-primary: #e1332d;
+
+  &__btn {
+    background-color: var(--clr-grey-light-9);
+    padding: 1.5rem 3.5rem;
+    border: 1.5px solid $clr-primary;
+    border-radius: 0;
+    transition: all 0.3s ease-in;
+
+    @include focus-state($clr-primary);
+  }
+
+  &__text {
+    color: $clr-primary;
+    font-size: 2rem;
+    font-weight: 300;
+    text-transform: uppercase;
+    transition: all 0.3s ease-in;
+    letter-spacing: -0.2px !important;
+  }
+
+  &__btn:hover {
+    border: 3px solid $clr-primary;
+    background-color: $clr-bg;
+  }
+
+  &__btn:hover &__text {
+    letter-spacing: 6px !important;
+    font-weight: 700;
+  }
+}

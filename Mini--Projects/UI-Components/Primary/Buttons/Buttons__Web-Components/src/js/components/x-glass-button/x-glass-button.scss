@@ -1,0 +1,80 @@
+@use "@/sass/01-Abstracts" as *;
+
+// <x-glass-button>Label</x-glass-button>
+// Best on a dark or colourful background. The coloured layer behind the
+// frosted label drifts against the pointer through --x-glass-x / --x-glass-y.
+.x-glass-button {
+  --x-glass-accent: #{getColor(cyan-400)};
+  --x-glass-motion: 0.3;
+
+  display: inline-block;
+
+  &__control {
+    position: relative;
+    padding: 0;
+    color: #{getColor(white)};
+    background-color: transparent;
+    border-radius: 1rem;
+    overflow: visible;
+
+    &::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      border-radius: inherit;
+      background-color: var(--x-glass-accent);
+      transform: translate(
+        calc(var(--x-glass-x, 0px) * var(--x-glass-motion) * -1),
+        calc(var(--x-glass-y, 0px) * var(--x-glass-motion) * -1)
+      );
+    }
+
+    &:hover:not(:disabled)::after,
+    &:focus-visible::after {
+      scale: 0.95;
+    }
+
+    &:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      &::after {
+        transition:
+          transform 0.15s ease-out,
+          scale 0.2s ease;
+      }
+    }
+  }
+
+  &__label {
+    display: block;
+    padding: 1.4rem 4rem;
+    font-size: fs(lg-1);
+    border-radius: inherit;
+    background-color: rgb(255 255 255 / 0.12);
+    outline: 1px solid rgb(255 255 255 / 0.35);
+    backdrop-filter: blur(0);
+
+    @media (prefers-reduced-motion: no-preference) {
+      transition:
+        translate 0.2s ease,
+        background-color 0.2s ease,
+        backdrop-filter 0.2s ease;
+    }
+  }
+
+  &__control:hover:not(:disabled) &__label,
+  &__control:focus-visible &__label {
+    translate: 0 -0.7rem;
+    background-color: rgb(255 255 255 / 0.4);
+    backdrop-filter: blur(5px);
+  }
+
+  &__control:active:not(:disabled) &__label {
+    translate: 0 -0.4rem;
+    backdrop-filter: blur(10px);
+  }
+}

@@ -1,6 +1,6 @@
 // ========= Strings ========= //
 export function toProperCase(str) {
-  return str[0].toUpperCase() + str.substring(1).toLowerCase();
+  return str.charAt(0).toUpperCase() + str.substring(1).toLowerCase();
 }
 
 // ========= Numbers ========= //
@@ -17,7 +17,8 @@ export function numberIsEven(number) {
 }
 
 export function getAverage(...nums) {
-  nums.reduce((a, b) => a + b) / nums.length;
+  // An empty sample has no average.
+  return nums.length === 0 ? NaN : nums.reduce((a, b) => a + b, 0) / nums.length;
 }
 
 export function formatNumber(number, notation, locale) {
@@ -40,18 +41,16 @@ export function formatCurrency(number, currency = "USD", locale = "en-US") {
 // ========= Dates ========= //
 export function getNextDay(i, length = 7) {
   const days = ["SUN", "MON", "TUE", "WED", "THU", "FRI", "SAT"];
-  const nextDayNumber = new Date().getDay() + 1;
-  const nextDay = days[(nextDayNumber + i) % length];
-
-  return nextDay;
+  if (!Number.isInteger(length) || length < 1 || length > days.length) {
+    throw new RangeError("Day cycle length must be an integer between 1 and 7");
+  }
+  if (!Number.isInteger(i)) throw new TypeError("Day offset must be an integer");
+  const index = new Date().getDay() + 1 + i;
+  return days[((index % length) + length) % length];
 }
 
 export function formatDate(date = new Date()) {
-  return [
-    date.getFullYear(),
-    padTo2Digits(date.getMonth() + 1),
-    padTo2Digits(date.getDate()),
-  ].join("-");
+  return [date.getFullYear(), padTo2Digits(date.getMonth() + 1), padTo2Digits(date.getDate())].join("-");
 }
 
 export function formatRelativeDate(toDate, fromDate = new Date(), locale) {
@@ -70,14 +69,12 @@ export function formatRelativeDate(toDate, fromDate = new Date(), locale) {
   });
 
   let duration = (toDate - fromDate) / 1000;
+  if (!Number.isFinite(duration)) throw new RangeError("Dates must produce a finite duration");
 
-  for (let i = 0; i <= DIVISIONS.length; i++) {
+  for (let i = 0; i < DIVISIONS.length; i++) {
     const division = DIVISIONS[i];
     if (Math.abs(duration) < division.amount) {
-      return RELATIVE_DATE_FORMATTER.format(
-        Math.round(duration),
-        division.name
-      );
+      return RELATIVE_DATE_FORMATTER.format(Math.round(duration), division.name);
     }
     duration /= division.amount;
   }
@@ -85,9 +82,7 @@ export function formatRelativeDate(toDate, fromDate = new Date(), locale) {
 
 // ========= Colors ========= //
 export function getColorFromCustomProps(colorName) {
-  const color = getComputedStyle(document.documentElement).getPropertyValue(
-    `--clr-${colorName}`
-  );
+  const color = getComputedStyle(document.documentElement).getPropertyValue(`--clr-${colorName}`);
   return color;
 }
 
@@ -119,11 +114,11 @@ export function arrGetUniqueValues(array, value) {
 export function arrGroupBy(array, key) {
   return array.reduce((group, element) => {
     const keyValue = element[key];
-
-    return {
-      ...group,
-      [keyValue]: [...(group[keyValue] ?? []), element],
-    };
+    if (!Object.hasOwn(group, keyValue)) {
+      Object.defineProperty(group, keyValue, { value: [], enumerable: true, writable: true, configurable: true });
+    }
+    group[keyValue].push(element);
+    return group;
   }, {});
 }
 
@@ -132,26 +127,25 @@ export function arrIsNotEmpty(array) {
 }
 
 export function arrShuffle(array) {
-  return array.sort(() => 0.5 - Math.random());
+  // Fisher-Yates preserves the original in-place API without random-sort bias.
+  for (let i = array.length - 1; i > 0; i--) {
+    const j = randomNumberBetween(0, i);
+    [array[i], array[j]] = [array[j], array[i]];
+  }
+  return array;
 }
 
 // ========= DOM ========= //
 
 // Global Event Listener
-export function addGlobalEventListener(
-  type = "click",
-  selector,
-  callback,
-  parent = document,
-  options
-) {
-  parent.addEventListener(
-    type,
-    (e) => {
-      if (e.target.matches(selector)) callback(e);
-    },
-    options
-  );
+export function addGlobalEventListener(type = "click", selector, callback, parent = document, options) {
+  const listener = (event) => {
+    const target = event.target?.nodeType === 1 ? event.target : event.target?.parentElement;
+    const match = target?.closest(selector);
+    if (match && parent.contains(match)) callback(event, match);
+  };
+  parent.addEventListener(type, listener, options);
+  return () => parent.removeEventListener(type, listener, options);
 }
 
 //  Get Dom Element //
@@ -182,25 +176,55 @@ export function createHtmlElement(htmlString) {
 
 export function createElement(options = {}, type = "div") {
   const element = document.createElement(type);
+  const booleanAttributes = new Set([
+    "allowfullscreen",
+    "async",
+    "autofocus",
+    "autoplay",
+    "checked",
+    "controls",
+    "default",
+    "defer",
+    "disabled",
+    "formnovalidate",
+    "hidden",
+    "inert",
+    "ismap",
+    "itemscope",
+    "loop",
+    "multiple",
+    "muted",
+    "nomodule",
+    "novalidate",
+    "open",
+    "playsinline",
+    "readonly",
+    "required",
+    "reversed",
+    "selected",
+  ]);
 
   Object.entries(options).forEach(([key, value]) => {
+    if (value == null) return;
     if (key === "class") {
-      element.classList.add(value);
+      const classes = String(value).trim().split(/\s+/).filter(Boolean);
+      element.classList.add(...classes);
       return;
     }
-
     if (key === "dataset") {
       Object.entries(value).forEach(([dataKey, dataValue]) => {
-        element.dataset[dataKey] = dataValue;
+        if (dataValue != null) element.dataset[dataKey] = dataValue;
       });
       return;
     }
-
     if (key === "text") {
       element.textContent = value;
       return;
     }
-
+    if (booleanAttributes.has(key.toLowerCase()) && typeof value === "boolean") {
+      if (value) element.setAttribute(key, "");
+      return;
+    }
     element.setAttribute(key, value);
   });
   return element;
@@ -208,11 +232,7 @@ export function createElement(options = {}, type = "div") {
 
 //  Delete All Child Elements  //
 export function deleteChildElements(parentElement) {
-  let child = parentElement.lastElementChild;
-  while (child) {
-    parentElement.removeChild(child);
-    child = parentElement.lastElementChild;
-  }
+  parentElement.replaceChildren();
 }
 
 // ========= Local Storage ========= //
@@ -226,7 +246,7 @@ export function setObjectLs(key, obj) {
 }
 
 export function updateItemLs(key, property, value) {
-  var obj = getObjectLs(key);
+  const obj = getObjectLs(key);
 
   if (obj) {
     obj[property] = value;
@@ -246,15 +266,11 @@ export function sanitizeInput(inputValue) {
 }
 
 export function copyToClipboard(text) {
-  navigator.clipboard.writeText(text);
+  return navigator.clipboard.writeText(text);
 }
 
 // Get parameters by name from url
 export function getParameterValue(paramName, url = window.location.href) {
-  if (!url) url = window.location.href;
-  const regex = new RegExp(`[?&]${paramName}(=([^&#]*))`);
-  const results = regex.exec(url);
-  if (!results) return null;
-  if (!results[2]) return "";
-  return decodeURIComponent(results[2].replace(/\+/g, " "));
+  const parsedUrl = new URL(url || window.location.href, window.location.href);
+  return parsedUrl.searchParams.get(paramName);
 }

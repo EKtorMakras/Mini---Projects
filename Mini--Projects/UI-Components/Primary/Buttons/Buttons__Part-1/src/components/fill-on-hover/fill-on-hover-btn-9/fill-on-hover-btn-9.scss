@@ -1,0 +1,75 @@
+@use "@/sass/Abstracts/abstracts" as *;
+
+.fillOnHoverBtn9 {
+  &__btn {
+    background-color: transparent;
+    box-shadow: none;
+    overflow: visible;
+
+    &::before,
+    &::after {
+      content: "";
+      position: absolute;
+      top: 50%;
+      width: 2rem;
+      height: 2rem;
+      background-color: #012762;
+      border-radius: 50%;
+      transform: translateY(-50%);
+      transition: all 0.5s ease;
+      opacity: 0;
+    }
+
+    &::before {
+      left: 0;
+      box-shadow: -5rem 0 0 #012762;
+    }
+
+    &::after {
+      right: 0;
+      box-shadow: 5rem 0 0 #012762;
+    }
+
+    &:hover::before {
+      left: 50%;
+      box-shadow: 3rem 0 0 #012762;
+      transform: translateX(-50%) translateY(-50%);
+      opacity: 1;
+    }
+
+    &:hover::after {
+      right: 50%;
+      box-shadow: -3rem 0 0 #012762;
+      transform: translateX(50%) translateY(-50%);
+      opacity: 1;
+    }
+  }
+
+  &__text {
+    color: #013b62;
+    transition: all 0.3s ease;
+    transition-delay: 0.4s;
+  }
+
+  &__btn:hover &__text {
+    color: var(--clr-grey-light-9);
+    position: relative;
+    z-index: 3;
+  }
+
+  &__span {
+    @include pseudo;
+    @include center-flex;
+    z-index: 2;
+    background-color: #013b62;
+    border-radius: 8px;
+    transform: scale(0);
+    transition: all 0.2s ease;
+    transition-delay: 0.4s;
+  }
+
+  &__btn:hover &__span {
+    transform: scale(1);
+    box-shadow: 0.3rem 0.6rem 1rem 0 rgba(0, 0, 0, 0.1);
+  }
+}

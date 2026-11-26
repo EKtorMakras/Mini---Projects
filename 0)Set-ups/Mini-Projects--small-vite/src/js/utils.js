@@ -1,6 +1,6 @@
 // ========= Strings ========= //
 export function toProperCase(str) {
-  return str[0].toUpperCase() + str.substring(1).toLowerCase();
+  return str.charAt(0).toUpperCase() + str.substring(1).toLowerCase();
 }
 
 // ========= Numbers ========= //
@@ -17,7 +17,8 @@ export function numberIsEven(number) {
 }
 
 export function getAverage(...nums) {
-  nums.reduce((a, b) => a + b) / nums.length;
+  // An empty sample has no average.
+  return nums.length === 0 ? NaN : nums.reduce((a, b) => a + b, 0) / nums.length;
 }
 
 export function formatNumber(number, notation, locale) {
@@ -110,11 +111,11 @@ export function arrGetUniqueValues(array, value) {
 export function arrGroupBy(array, key) {
   return array.reduce((group, element) => {
     const keyValue = element[key];
-
-    return {
-      ...group,
-      [keyValue]: [...(group[keyValue] ?? []), element],
-    };
+    if (!Object.hasOwn(group, keyValue)) {
+      Object.defineProperty(group, keyValue, { value: [], enumerable: true, writable: true, configurable: true });
+    }
+    group[keyValue].push(element);
+    return group;
   }, {});
 }
 
@@ -129,13 +130,13 @@ export function arrShuffle(array) {
 // ========= DOM ========= //
 // Global Event Listener
 export function addGlobalEventListener(type = "click", selector, callback, parent = document, options) {
-  parent.addEventListener(
-    type,
-    (e) => {
-      if (e.target.matches(selector)) callback(e);
-    },
-    options
-  );
+  const listener = (event) => {
+    const target = event.target?.nodeType === 1 ? event.target : event.target?.parentElement;
+    const match = target?.closest(selector);
+    if (match && parent.contains(match)) callback(event, match);
+  };
+  parent.addEventListener(type, listener, options);
+  return () => parent.removeEventListener(type, listener, options);
 }
 
 //  Get Dom Element //
@@ -166,25 +167,55 @@ export function createHtmlElement(htmlString) {
 
 export function createElement(options = {}, type = "div") {
   const element = document.createElement(type);
+  const booleanAttributes = new Set([
+    "allowfullscreen",
+    "async",
+    "autofocus",
+    "autoplay",
+    "checked",
+    "controls",
+    "default",
+    "defer",
+    "disabled",
+    "formnovalidate",
+    "hidden",
+    "inert",
+    "ismap",
+    "itemscope",
+    "loop",
+    "multiple",
+    "muted",
+    "nomodule",
+    "novalidate",
+    "open",
+    "playsinline",
+    "readonly",
+    "required",
+    "reversed",
+    "selected",
+  ]);
 
   Object.entries(options).forEach(([key, value]) => {
+    if (value == null) return;
     if (key === "class") {
-      element.classList.add(value);
+      const classes = String(value).trim().split(/\s+/).filter(Boolean);
+      element.classList.add(...classes);
       return;
     }
-
     if (key === "dataset") {
       Object.entries(value).forEach(([dataKey, dataValue]) => {
-        element.dataset[dataKey] = dataValue;
+        if (dataValue != null) element.dataset[dataKey] = dataValue;
       });
       return;
     }
-
     if (key === "text") {
       element.textContent = value;
       return;
     }
-
+    if (booleanAttributes.has(key.toLowerCase()) && typeof value === "boolean") {
+      if (value) element.setAttribute(key, "");
+      return;
+    }
     element.setAttribute(key, value);
   });
   return element;
@@ -229,15 +260,11 @@ export function sanitizeInput(inputValue) {
 }
 
 export function copyToClipboard(text) {
-  navigator.clipboard.writeText(text);
+  return navigator.clipboard.writeText(text);
 }
 
 // Get parameters by name from url
 export function getParameterValue(paramName, url = window.location.href) {
-  if (!url) url = window.location.href;
-  const regex = new RegExp(`[?&]${paramName}(=([^&#]*))`);
-  const results = regex.exec(url);
-  if (!results) return null;
-  if (!results[2]) return "";
-  return decodeURIComponent(results[2].replace(/\+/g, " "));
+  const parsedUrl = new URL(url || window.location.href, window.location.href);
+  return parsedUrl.searchParams.get(paramName);
 }

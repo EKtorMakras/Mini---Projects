@@ -2,88 +2,88 @@
 @use "../../Abstracts" as *;
 
 .toggleBtn4 {
-    $total-width: 9rem;
-    $total-height: math.div($total-width, 2);
-    $radius: 100vmax;
+  $total-width: 9rem;
+  $total-height: math.div($total-width, 2);
+  $radius: 100vmax;
 
-    $thumb-size: $total-height * 0.8;
+  $thumb-size: $total-height * 0.8;
 
-    $offset: $total-width * 0.05;
-    $translateX: calc(($total-width - $total-height));
+  $offset: $total-width * 0.05;
+  $translateX: calc(($total-width - $total-height));
 
-    $clr-bg: #b8bbbd;
-    $clr-thumb: #dfe9fa;
-    $clr-primary: #002f95;
+  $clr-bg: #b8bbbd;
+  $clr-thumb: #dfe9fa;
+  $clr-primary: #002f95;
 
-    $transition: all 0.3s ease-in-out;
+  $transition: all 0.3s ease-in-out;
 
-    &__label {
-        @include flex;
-        width: $total-width;
-        border-radius: $radius;
-        cursor: pointer;
+  &__label {
+    @include flex;
+    width: $total-width;
+    border-radius: $radius;
+    cursor: pointer;
 
-        &:has(:focus-visible) {
-            @include focus-styles($clr-primary);
-        }
+    &:has(:focus-visible) {
+      @include focus-styles($clr-primary);
     }
+  }
 
-    &__input {
-        -webkit-appearance: none;
-        appearance: none;
+  &__input {
+    -webkit-appearance: none;
+    appearance: none;
 
-        &:checked {
-            & ~ .toggleBtn4__track {
-                background-color: $clr-primary;
-            }
-        }
+    &:checked {
+      & ~ .toggleBtn4__track {
+        background-color: $clr-primary;
+      }
     }
+  }
 
-    &__track {
-        position: relative;
-        width: $total-width;
-        height: $total-height;
-        border-radius: $radius;
-        background-color: $clr-bg;
-        transition: $transition;
-    }
+  &__track {
+    position: relative;
+    width: $total-width;
+    height: $total-height;
+    border-radius: $radius;
+    background-color: $clr-bg;
+    transition: $transition;
+  }
 
-    &__thumb {
-        position: absolute;
-        top: 50%;
-        left: $offset;
-        transform: translateY(-50%);
-        height: $thumb-size;
-        width: $thumb-size;
-        border-radius: 50%;
-        background-color: $clr-thumb;
-    }
+  &__thumb {
+    position: absolute;
+    top: 50%;
+    left: $offset;
+    transform: translateY(-50%);
+    height: $thumb-size;
+    width: $thumb-size;
+    border-radius: 50%;
+    background-color: $clr-thumb;
+  }
 
-    // Animations
-    @keyframes toggleBtn4-on {
-        0% {
-            width: $thumb-size;
-        }
-        40% {
-            width: $thumb-size * 1.5;
-        }
-        100% {
-            width: $thumb-size;
-            transform: translate($translateX, -50%);
-        }
+  // Animations
+  @keyframes toggleBtn4-on {
+    0% {
+      width: $thumb-size;
     }
+    40% {
+      width: $thumb-size * 1.5;
+    }
+    100% {
+      width: $thumb-size;
+      transform: translate($translateX, -50%);
+    }
+  }
 
-    @keyframes toggleBtn4-off {
-        0% {
-            width: $thumb-size;
-            transform: translate($translateX, -50%);
-        }
-        60% {
-            width: $thumb-size * 1.5;
-        }
-        100% {
-            width: $thumb-size;
-            transform: translate(0, -50%);
-        }
+  @keyframes toggleBtn4-off {
+    0% {
+      width: $thumb-size;
+      transform: translate($translateX, -50%);
     }
+    60% {
+      width: $thumb-size * 1.5;
+    }
+    100% {
+      width: $thumb-size;
+      transform: translate(0, -50%);
+    }
+  }
 }

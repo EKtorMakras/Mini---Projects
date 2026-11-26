@@ -1,0 +1,112 @@
+@use "abstracts";
+
+//& ---------- Resets ---------- //
+
+*,
+*::after,
+*::before {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+
+  //# ---- Media ---- //
+
+  @include abstracts.respond(desktop-big) {
+    font-size: 75%; // 1rem = 12px //
+  }
+
+  @include abstracts.respond(tab-land) {
+    font-size: 56.25%; // 1rem = 9px //
+  }
+
+  @include abstracts.respond(tab-port) {
+    font-size: 50%; // 1rem = 8px //
+  }
+
+  @include abstracts.respond(phone-big) {
+    font-size: 43.75%; // 1rem = 7px //
+  }
+
+  //# ---- ---- //
+}
+
+//& ----------  ---------- //
+
+//& ---------- Generic Styles ---------- //
+
+body {
+  font-family: abstracts.$ff-primary;
+  font-size: abstracts.font-size(medium);
+  font-weight: abstracts.font-weight(regular);
+  line-height: 1.5;
+  overflow-x: hidden;
+}
+
+ul {
+  list-style-type: none;
+}
+
+a {
+  text-decoration: none;
+  transition: abstracts.$transition;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+p {
+  font-size: abstracts.font-size(medium);
+  line-height: 1.7;
+  color: abstracts.color(grey-light-2);
+  margin-bottom: 1.25rem;
+  // max-width: 40em;
+}
+
+//^ --- Headings --- //
+
+h1,
+h2,
+h3,
+h4 {
+  letter-spacing: abstracts.$spacing;
+  text-transform: capitalize;
+  line-height: 1.25;
+  margin-bottom: 0.75rem;
+  text-align: center;
+  color: abstracts.color(grey-dark-3);
+}
+
+h1 {
+  font-size: abstracts.font-size(head-1);
+  font-weight: abstracts.font-weight(thin);
+}
+
+h2 {
+  font-size: abstracts.font-size(head-2);
+  font-weight: abstracts.font-weight(light);
+}
+
+h3 {
+  font-size: abstracts.font-size(head-3);
+  font-weight: abstracts.font-weight(light);
+}
+
+h4 {
+  font-size: abstracts.font-size(head-4);
+  font-weight: abstracts.font-weight(light);
+}
+
+//^ ---  --- //
+
+// Retain a visible keyboard focus indicator after control resets.
+:root :where(a, button, input, textarea, select, summary, [tabindex]):focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}

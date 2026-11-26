@@ -1,5 +1,3 @@
-import { dom } from "./DOM.js";
-
 const cursor = document.querySelector(".cursor");
 
 document.addEventListener("mousemove", (e) => {

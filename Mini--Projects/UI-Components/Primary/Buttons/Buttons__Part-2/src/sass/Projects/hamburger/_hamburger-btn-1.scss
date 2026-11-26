@@ -1,75 +1,75 @@
 @use "../../Abstracts" as *;
 
 .hamburgerBtn1 {
-    $btn-size: 8rem;
-    $offset: 16px;
+  $btn-size: 8rem;
+  $offset: 16px;
 
-    $burger-line-width: 5rem;
-    $burger-line-height: 5px;
+  $burger-line-width: 5rem;
+  $burger-line-height: 5px;
 
-    $clr-bg: #272727;
-    $clr-burger: #fff;
+  $clr-bg: #272727;
+  $clr-burger: #fff;
 
-    .bg {
-        background: $clr-bg;
+  .bg {
+    background: $clr-bg;
+  }
+
+  &__btn {
+    @include flex;
+    @include focus-state($clr-burger);
+    width: $btn-size;
+    height: $btn-size;
+    border: 4px solid $clr-burger;
+    border-radius: 3px;
+    background-color: transparent;
+
+    &-burger {
+      width: $burger-line-width;
+      flex-shrink: 0;
+      height: $burger-line-height;
+      background-color: $clr-burger;
+      border-radius: 5px;
+      box-shadow: 0 2px 5px rgba(255, 101, 47, 0.2);
+      transition: $transition;
+
+      &:after,
+      &::before {
+        content: "";
+        position: absolute;
+        width: $burger-line-width;
+        flex-shrink: 0;
+        height: $burger-line-height;
+        background-color: $clr-burger;
+        border-radius: 5px;
+        box-shadow: 0 2px 5px rgba(255, 101, 47, 0.2);
+        transition: $transition;
+      }
+
+      &::before {
+        transform: translateX(-50%) translateY(($offset * -1));
+      }
+      &::after {
+        transform: translateX(-50%) translateY($offset);
+      }
     }
 
-    &__btn {
-        @include flex;
-        @include focus-state($clr-burger);
-        width: $btn-size;
-        height: $btn-size;
-        border: 4px solid $clr-burger;
-        border-radius: 3px;
-        background-color: transparent;
+    &[aria-expanded="true"] {
+      .hamburgerBtn1__btn-burger {
+        $offset: 35px;
 
-        &-burger {
-            width: $burger-line-width;
-            flex-shrink: 0;
-            height: $burger-line-height;
-            background-color: $clr-burger;
-            border-radius: 5px;
-            box-shadow: 0 2px 5px rgba(255, 101, 47, 0.2);
-            transition: $transition;
+        transform: translateX(-50px);
+        background: transparent;
+        box-shadow: none;
 
-            &:after,
-            &::before {
-                content: "";
-                position: absolute;
-                width: $burger-line-width;
-                flex-shrink: 0;
-                height: $burger-line-height;
-                background-color: $clr-burger;
-                border-radius: 5px;
-                box-shadow: 0 2px 5px rgba(255, 101, 47, 0.2);
-                transition: $transition;
-            }
-
-            &::before {
-                transform: translateX(-50%) translateY(($offset * -1));
-            }
-            &::after {
-                transform: translateX(-50%) translateY($offset);
-            }
+        &::before {
+          transform: rotate(45deg) translate($offset, $offset * -1);
+          left: 0;
         }
-
-        &[aria-expanded="true"] {
-            .hamburgerBtn1__btn-burger {
-                $offset: 35px;
-
-                transform: translateX(-50px);
-                background: transparent;
-                box-shadow: none;
-
-                &::before {
-                    transform: rotate(45deg) translate($offset, $offset * -1);
-                    left: 0;
-                }
-                &::after {
-                    transform: rotate(-45deg) translate($offset, $offset);
-                    left: 0;
-                }
-            }
+        &::after {
+          transform: rotate(-45deg) translate($offset, $offset);
+          left: 0;
         }
+      }
     }
+  }
 }

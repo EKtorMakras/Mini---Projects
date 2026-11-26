@@ -1,7 +1,6 @@
 @use "../../Abstracts" as *;
 
 .creativeLoader1 {
-
   $clr-bg: #111;
   $clr-primary: #e7e7e7;
   $size: 15rem;
@@ -26,9 +25,17 @@
       height: 100%;
       border-radius: 50%;
       border: 2px solid $clr-primary;
-      &:nth-child(1) { border-radius: 63% 37% 51% 49% / 24% 77% 23% 76%; }
-      &:nth-child(2) { border-radius: 20% 80% 38% 62% / 55% 22% 78% 45%; animation-direction: reverse !important; }
-      &:nth-child(3) { border-radius: 49% 51% 33% 67% / 36% 22% 78% 64%; animation-duration: 3s !important; }
+      &:nth-child(1) {
+        border-radius: 63% 37% 51% 49% / 24% 77% 23% 76%;
+      }
+      &:nth-child(2) {
+        border-radius: 20% 80% 38% 62% / 55% 22% 78% 45%;
+        animation-direction: reverse !important;
+      }
+      &:nth-child(3) {
+        border-radius: 49% 51% 33% 67% / 36% 22% 78% 64%;
+        animation-duration: 3s !important;
+      }
     }
   }
 
@@ -39,8 +46,11 @@
   }
 
   @keyframes creativeLoader1 {
-    0% { transform: rotate(0deg); }
-    100% { transform: rotate(360deg); }
+    0% {
+      transform: rotate(0deg);
+    }
+    100% {
+      transform: rotate(360deg);
+    }
   }
-
 }

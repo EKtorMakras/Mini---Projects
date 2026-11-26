@@ -1,0 +1,53 @@
+@use "@/sass/Abstracts/abstracts" as *;
+
+.genericBtn3 {
+  $clr-bg: #776d6d;
+  $clr-border: #ff0;
+  $clr-before-after-bg: #333;
+  $clr-before-after-text: #ff0;
+
+  &__btn {
+    background-color: $clr-bg;
+    border: 2px solid $clr-border;
+
+    @include focus-state($clr-border);
+
+    &::before {
+      content: "Button";
+      @include pseudo;
+      @include center-flex;
+      text-transform: uppercase;
+      background-color: $clr-before-after-bg;
+      color: $clr-before-after-text;
+    }
+
+    &::after {
+      content: "Button";
+      @include pseudo;
+      @include center-flex;
+      left: -100%;
+      text-transform: uppercase;
+      background-color: $clr-before-after-bg;
+      color: $clr-before-after-text;
+      transform: scale(0) rotateY(0);
+      opacity: 0;
+    }
+
+    &:hover::before {
+      left: 100%;
+      transform: scale(0) rotateY(360deg);
+      opacity: 0;
+    }
+
+    &:hover::after {
+      left: 0;
+      transform: scale(1) rotateY(360deg);
+      opacity: 1;
+    }
+  }
+
+  &__text {
+    color: transparent;
+    text-transform: uppercase;
+  }
+}

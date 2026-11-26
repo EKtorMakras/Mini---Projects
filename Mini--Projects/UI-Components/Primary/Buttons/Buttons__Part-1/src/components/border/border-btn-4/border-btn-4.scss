@@ -1,0 +1,34 @@
+@use "@/sass/Abstracts/abstracts" as *;
+
+.borderBtn4 {
+  $clr-primary: #928f8e;
+  $clr-secondary: #4f4441;
+  $border-size: 3px;
+
+  &__btn {
+    background-color: $clr-primary;
+
+    @include focus-state($clr-primary);
+
+    &::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: $border-size;
+      background-color: $clr-secondary;
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.4s ease-in-out;
+    }
+
+    &:hover::before {
+      transform: scaleX(1);
+    }
+  }
+
+  &__text {
+    font-size: 1.6rem;
+  }
+}

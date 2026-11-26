@@ -1,0 +1,86 @@
+@use "@/sass/Abstracts/abstracts" as *;
+
+.neonBtn5 {
+  $clr-primary: #0f0;
+  $clr-bg-container: #14141d;
+  $transition-duration: 0.5s;
+
+  .btn-container {
+    background-color: $clr-bg-container;
+  }
+
+  &__btn {
+    background: transparent;
+    border: 2px solid $clr-primary;
+    color: #fff;
+    -webkit-box-reflect: below 0px linear-gradient(transparent, #0002);
+    overflow: visible;
+    transition: $transition-duration 0s;
+
+    @include focus-state($clr-primary);
+
+    &:hover {
+      transition-delay: 1.5s;
+      color: $clr-bg-container;
+      box-shadow:
+        0 0 0.4em $clr-primary,
+        0 0 0.8em $clr-primary,
+        0 0 1.6em $clr-primary,
+        0 0 3.2em $clr-primary,
+        0 0 6.4em $clr-primary;
+    }
+
+    &::before,
+    &::after {
+      content: "";
+      position: absolute;
+      background-color: $clr-primary;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 20px;
+      height: 2px;
+      transition:
+        width $transition-duration,
+        left $transition-duration,
+        height $transition-duration,
+        box-shadow $transition-duration;
+      transition-delay: 0.5s, 0.5s, 0s, 0s;
+      z-index: -1;
+    }
+
+    &::before {
+      left: -20px;
+      box-shadow:
+        5px -8px 0 $clr-primary,
+        5px 8px 0 $clr-primary;
+    }
+
+    &::after {
+      right: -20px;
+      box-shadow:
+        -5px -8px 0 $clr-primary,
+        -5px 8px 0 $clr-primary;
+    }
+
+    &:hover::before,
+    &:hover::after {
+      width: 60%;
+      height: 100%;
+      transition-delay: 0s, 0.5s, 1s, 1s;
+    }
+
+    &:hover::before {
+      box-shadow:
+        5px 0 0 $clr-primary,
+        5px 0 0 $clr-primary;
+      left: -2px;
+    }
+
+    &:hover::after {
+      box-shadow:
+        -5px 0 0 $clr-primary,
+        -5px 0 0 $clr-primary;
+      right: -2px;
+    }
+  }
+}

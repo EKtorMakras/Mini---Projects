@@ -1,7 +1,6 @@
 @use "../../Abstracts" as *;
 
 .textLoader2 {
-
   $clr-primary: #f6b93b;
 
   &:hover &__text::before {
@@ -28,9 +27,14 @@
   }
 
   @keyframes textLoader2 {
-    0% { width: 0; }
-    50% { width: 100%; }
-    100% { width: 0; }
+    0% {
+      width: 0;
+    }
+    50% {
+      width: 100%;
+    }
+    100% {
+      width: 0;
+    }
   }
-
 }

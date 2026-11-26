@@ -1,0 +1,17 @@
+{
+  "name": "standalone-colorful-cursor",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node --test"
+  },
+  "miniProjects": {
+    "starter": "Simple",
+    "starterVersion": "1.0.0"
+  }
+}

@@ -1,49 +1,51 @@
 @use "../../Abstracts" as *;
 
 .themeToggleBtn1 {
-    &__btn {
-        $size: 60px;
+  &__btn {
+    $size: 60px;
 
-        width: $size;
-        height: $size;
-        padding: 0;
-        border-radius: 50%;
-        background-color: color(grey-light-7);
-        @include flex();
-        @include focus-state();
+    width: $size;
+    height: $size;
+    padding: 0;
+    border-radius: 50%;
+    background-color: color(grey-light-7);
+    @include flex();
+    @include focus-state();
+  }
+
+  &__icon {
+    $icon-size: 30px;
+
+    fill: color(grey-dark-2);
+    position: absolute; // Icons stack on top of each other
+    opacity: 0; // Initially hidden
+    transform: scale(0.9); // Shrink slightly for the transition effect
+    width: $icon-size;
+    height: $icon-size;
+    transition:
+      opacity 0.3s ease,
+      transform 0.3s ease;
+
+    &--light {
+      opacity: 1; // Default visible
+      transform: scale(1); // Default scale
     }
 
-    &__icon {
-        $icon-size: 30px;
+    &--dark {
+      opacity: 0; // Initially hidden
+      transform: scale(0.9); // Shrink slightly
+    }
+  }
 
-        fill: color(grey-dark-2);
-        position: absolute; // Icons stack on top of each other
-        opacity: 0; // Initially hidden
-        transform: scale(0.9); // Shrink slightly for the transition effect
-        width: $icon-size;
-        height: $icon-size;
-        transition: opacity 0.3s ease, transform 0.3s ease;
-
-        &--light {
-            opacity: 1; // Default visible
-            transform: scale(1); // Default scale
-        }
-
-        &--dark {
-            opacity: 0; // Initially hidden
-            transform: scale(0.9); // Shrink slightly
-        }
+  &--dark-mode {
+    .themeToggleBtn1__icon--light {
+      opacity: 0;
+      transform: scale(0.9); // Shrink slightly
     }
 
-    &--dark-mode {
-        .themeToggleBtn1__icon--light {
-            opacity: 0;
-            transform: scale(0.9); // Shrink slightly
-        }
-
-        .themeToggleBtn1__icon--dark {
-            opacity: 1;
-            transform: scale(1); // Grow to full size
-        }
+    .themeToggleBtn1__icon--dark {
+      opacity: 1;
+      transform: scale(1); // Grow to full size
     }
+  }
 }

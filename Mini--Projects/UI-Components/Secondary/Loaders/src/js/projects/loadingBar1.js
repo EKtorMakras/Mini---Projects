@@ -1,10 +1,6 @@
 const loadingBar1El = document.querySelector(".loadingBar1");
-const loadingBar1Counter = document.querySelector(
-  ".loadingBar1__loader-counter"
-);
-const loadingBar1LineFront = document.querySelector(
-  ".loadingBar1__loader-line--front"
-);
+const loadingBar1Counter = document.querySelector(".loadingBar1__loader-counter");
+const loadingBar1LineFront = document.querySelector(".loadingBar1__loader-line--front");
 
 let loadingBar1AnimFinished = true;
 

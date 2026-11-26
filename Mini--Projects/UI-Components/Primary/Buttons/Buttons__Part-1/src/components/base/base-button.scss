@@ -1,0 +1,5 @@
+// The custom element only wraps the real <button>. It adds no box of its own, so the button
+// stays a direct child of whatever layout (flex, grid) the page puts the element in.
+:where([data-base-button]) {
+  display: contents;
+}

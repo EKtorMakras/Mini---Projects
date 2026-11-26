@@ -1,99 +1,99 @@
 @use "../../Abstracts" as *;
 
 .nextPrevBtn1 {
-    $size: 7rem;
-    $icon-size: $size * 0.26;
+  $size: 7rem;
+  $icon-size: $size * 0.26;
 
-    $arrow-thickness-ratio: 0.18;
-    $arrow-length: $icon-size * 0.8;
-    $arrow-thickness: $icon-size * $arrow-thickness-ratio;
-    $border-thickness: $icon-size * $arrow-thickness-ratio;
-    $arrow-overlap: 0.18 * $icon-size;
+  $arrow-thickness-ratio: 0.18;
+  $arrow-length: $icon-size * 0.8;
+  $arrow-thickness: $icon-size * $arrow-thickness-ratio;
+  $border-thickness: $icon-size * $arrow-thickness-ratio;
+  $arrow-overlap: 0.18 * $icon-size;
 
-    $clr-off: #262626;
-    $clr-primary: #0b27c5;
-    $arrow-color: #fff;
+  $clr-off: #262626;
+  $clr-primary: #0b27c5;
+  $arrow-color: #fff;
 
-    $radius: 50%;
+  $radius: 50%;
 
-    &__wrapper {
-        @include flex($gap: 2rem, $align: center);
+  &__wrapper {
+    @include flex($gap: 2rem, $align: center);
+  }
+
+  &__btn {
+    @include flex;
+    @include focus-state($clr-primary);
+    background-color: $clr-off;
+    border: none;
+    width: $size;
+    height: $size;
+    border-radius: $radius;
+    transition: $transition;
+    cursor: pointer;
+
+    &:hover {
+      background-color: $clr-primary;
+    }
+  }
+
+  &__icon {
+    width: $icon-size;
+    height: $icon-size;
+    border: $border-thickness solid $arrow-color;
+    transition: $transition;
+    position: relative;
+    display: inline-block;
+
+    &::before {
+      content: "";
+      position: absolute;
+      width: calc(#{$arrow-length} + #{$border-thickness} + #{$arrow-overlap});
+      height: $arrow-thickness;
+      background-color: $arrow-color;
+      left: 50%;
+      top: 50%;
+      opacity: 0;
+      transform: scaleX(0);
+      transition:
+        opacity $transition,
+        transform $transition;
+      transition-delay: 0.2s;
     }
 
-    &__btn {
-        @include flex;
-        @include focus-state($clr-primary);
-        background-color: $clr-off;
-        border: none;
-        width: $size;
-        height: $size;
-        border-radius: $radius;
-        transition: $transition;
-        cursor: pointer;
+    &--next {
+      border-bottom: none;
+      border-left: none;
+      transform: translateX(0) rotate(45deg);
+      transition: transform $transition;
 
-        &:hover {
-            background-color: $clr-primary;
-        }
-    }
-
-    &__icon {
-        width: $icon-size;
-        height: $icon-size;
-        border: $border-thickness solid $arrow-color;
-        transition: $transition;
-        position: relative;
-        display: inline-block;
-
+      &::before {
+        transform: translate(-50%, -50%) rotate(-45deg) scaleX(0);
+      }
+      .nextPrevBtn1__btn:hover & {
+        transform: translateX(10%) rotate(45deg);
         &::before {
-            content: "";
-            position: absolute;
-            width: calc(#{$arrow-length} + #{$border-thickness} + #{$arrow-overlap});
-            height: $arrow-thickness;
-            background-color: $arrow-color;
-            left: 50%;
-            top: 50%;
-            opacity: 0;
-            transform: scaleX(0);
-            transition:
-                opacity $transition,
-                transform $transition;
-            transition-delay: 0.2s;
+          opacity: 1;
+          transform: translate(-50%, -50%) rotate(-45deg) scaleX(1);
         }
-
-        &--next {
-            border-bottom: none;
-            border-left: none;
-            transform: translateX(0) rotate(45deg);
-            transition: transform $transition;
-
-            &::before {
-                transform: translate(-50%, -50%) rotate(-45deg) scaleX(0);
-            }
-            .nextPrevBtn1__btn:hover & {
-                transform: translateX(10%) rotate(45deg);
-                &::before {
-                    opacity: 1;
-                    transform: translate(-50%, -50%) rotate(-45deg) scaleX(1);
-                }
-            }
-        }
-
-        &--prev {
-            border-bottom: none;
-            border-left: none;
-            transform: translateX(0) rotate(-135deg);
-            transition: transform $transition;
-
-            &::before {
-                transform: translate(-50%, -50%) rotate(-45deg) scaleX(0);
-            }
-            .nextPrevBtn1__btn:hover & {
-                transform: translateX(-10%) rotate(-135deg);
-                &::before {
-                    opacity: 1;
-                    transform: translate(-50%, -50%) rotate(-45deg) scaleX(1);
-                }
-            }
-        }
+      }
     }
+
+    &--prev {
+      border-bottom: none;
+      border-left: none;
+      transform: translateX(0) rotate(-135deg);
+      transition: transform $transition;
+
+      &::before {
+        transform: translate(-50%, -50%) rotate(-45deg) scaleX(0);
+      }
+      .nextPrevBtn1__btn:hover & {
+        transform: translateX(-10%) rotate(-135deg);
+        &::before {
+          opacity: 1;
+          transform: translate(-50%, -50%) rotate(-45deg) scaleX(1);
+        }
+      }
+    }
+  }
 }

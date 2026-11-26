@@ -1,17 +1,12 @@
-import { dom } from "./DOM.js";
+// Module scripts run after HTML parsing; initialize directly.
+// Import DOM references from "./DOM.js" and helpers from "./utils.js" as needed.
 
-//  ================ Variables ================ //
-
-//  ================ Init ================ //
-document.addEventListener("DOMContentLoaded", initApp);
+initApp();
 
 function initApp() {
   loadEventListeners();
 }
 
-//  ================ Listeners ================ //
-function loadEventListeners() {}
-
-//  ================ Calculate ================ //
-
-//  ================ Display ================ //
+function loadEventListeners() {
+  // Add this page's event handlers here.
+}

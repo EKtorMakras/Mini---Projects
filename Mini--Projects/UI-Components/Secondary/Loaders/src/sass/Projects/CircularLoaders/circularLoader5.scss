@@ -2,7 +2,6 @@
 @use "sass:map";
 
 .circularLoader5 {
-
   $clr-bg: #eaecff;
   $clr-primary: #8969c5;
   $gradient: conic-gradient(#3dffc9, #f7c723, #eb0ea5, #3dffc9);
@@ -35,7 +34,8 @@
   }
 
   @keyframes circularLoader5 {
-    to { transform: rotate(360deg); }
+    to {
+      transform: rotate(360deg);
+    }
   }
-
 }

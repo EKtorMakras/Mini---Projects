@@ -1,0 +1,64 @@
+@use "@/sass/Abstracts/abstracts" as *;
+
+.borderBtn9 {
+  $clr-bg-container: #0e1538;
+  $clr-primary: #00ccff;
+  $clr-secondary: #d400d4;
+  $transition-duration: 0.5s;
+
+  .btn-container {
+    background: $clr-bg-container;
+  }
+
+  &__btn {
+    color: #fff;
+    overflow: visible;
+    padding-block: 3rem;
+
+    @include focus-state($clr-primary);
+
+    &::before,
+    &::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(45deg, $clr-primary, $clr-bg-container, $clr-bg-container, $clr-secondary);
+      transition: 0.5s;
+    }
+
+    &:hover::before,
+    &:hover::after {
+      inset: -3px;
+    }
+
+    &:hover::after {
+      filter: blur(10px);
+    }
+  }
+
+  &__text {
+    @include center-flex;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background: $clr-bg-container;
+    z-index: 10;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    border: 1px solid #040a29;
+    overflow: hidden;
+
+    &::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -50%;
+      width: 100%;
+      height: 100%;
+      background: rgba(255, 255, 255, 0.075);
+      transform: skew(25deg);
+    }
+  }
+}

@@ -2,54 +2,54 @@
 @use "../../Abstracts" as *;
 
 .hamburgerBtn6 {
-    $btn-size: 7rem;
-    $span-height: $btn-size * 0.1;
-    $offset: math.div($btn-size, 2) - math.div($span-height, 2);
+  $btn-size: 7rem;
+  $span-height: $btn-size * 0.1;
+  $offset: math.div($btn-size, 2) - math.div($span-height, 2);
 
-    $clr-bg: #0a171d;
-    $clr-foreground: #eee;
+  $clr-bg: #0a171d;
+  $clr-foreground: #eee;
 
-    .bg {
-        background: $clr-bg;
+  .bg {
+    background: $clr-bg;
+  }
+
+  &__btn {
+    width: $btn-size;
+    height: $btn-size;
+    background-color: transparent;
+    @include flex(column, $justify: space-between);
+    @include focus-state($clr-foreground);
+    padding: 0;
+    overflow: visible;
+
+    span {
+      display: block;
+      background-color: $clr-foreground;
+      display: block;
+      width: $btn-size;
+      height: $span-height;
+      position: relative;
+      top: 0;
+      border-radius: 2px;
+      transition: all 0.4s ease-in-out;
     }
 
-    &__btn {
-        width: $btn-size;
-        height: $btn-size;
-        background-color: transparent;
-        @include flex(column, $justify: space-between);
-        @include focus-state($clr-foreground);
-        padding: 0;
-        overflow: visible;
-
-        span {
-            display: block;
-            background-color: $clr-foreground;
-            display: block;
-            width: $btn-size;
-            height: $span-height;
-            position: relative;
-            top: 0;
-            border-radius: 2px;
-            transition: all 0.4s ease-in-out;
+    &[aria-expanded="true"] {
+      span {
+        &:nth-child(2),
+        &:nth-child(3) {
+          width: 0;
+          opacity: 0;
         }
-
-        &[aria-expanded="true"] {
-            span {
-                &:nth-child(2),
-                &:nth-child(3) {
-                    width: 0;
-                    opacity: 0;
-                }
-                &:nth-child(1) {
-                    transform: rotate(-45deg);
-                    top: $offset;
-                }
-                &:nth-child(4) {
-                    transform: rotate(45deg);
-                    top: $offset * -1;
-                }
-            }
+        &:nth-child(1) {
+          transform: rotate(-45deg);
+          top: $offset;
         }
+        &:nth-child(4) {
+          transform: rotate(45deg);
+          top: $offset * -1;
+        }
+      }
     }
+  }
 }

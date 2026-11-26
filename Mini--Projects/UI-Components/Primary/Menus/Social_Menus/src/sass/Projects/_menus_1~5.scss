@@ -1,0 +1,278 @@
+@use "../Abstracts" as *;
+
+//$ --------------- socialMenu1 --------------- $//
+.socialMenu1 {
+  $clr-primary: #10ac84;
+  --li-size: 8rem;
+
+  .bg {
+    background-color: #f1f1f1;
+  }
+
+  li {
+    background-color: #fff;
+    color: $clr-primary;
+    position: relative;
+    border-radius: 25%;
+    box-shadow: 0 5px 15px -5px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+
+    &::before {
+      content: "";
+      position: absolute;
+      width: 140%;
+      height: 130%;
+      background-color: $clr-primary;
+      left: -110%;
+      top: 90%;
+      transform: rotate(45deg);
+    }
+
+    &:hover i {
+      transform: scale(1.15);
+      color: #fff;
+    }
+
+    &:hover::before {
+      animation: overlay 0.7s 1 ease forwards;
+    }
+  }
+
+  i {
+    transition: 0.4s ease;
+  }
+
+  @keyframes overlay {
+    0% {
+      left: -110%;
+      top: 90%;
+    }
+
+    50% {
+      left: 15%;
+      top: -35%;
+    }
+
+    100% {
+      left: -10%;
+      top: -10%;
+    }
+  }
+}
+//$ --------------- End Of socialMenu1 --------------- $//
+
+//$ --------------- socialMenu2 --------------- $//
+.socialMenu2 {
+  $clr-primary: #10ac84;
+  $size: 6rem;
+
+  // grid-column: 1/-1;
+
+  .bg {
+    background-color: #cee7ed;
+    width: 100%;
+  }
+
+  ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(#{$size * 2}, 100%), 1fr));
+    justify-items: center;
+  }
+
+  li {
+    display: block;
+    background-color: #fff;
+    width: $size;
+    height: $size;
+    border-radius: 50px;
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease-out;
+
+    &:hover {
+      width: $size * 3;
+
+      @each $name, $color in $social-colors {
+        &.#{$name} {
+          color: $color;
+        }
+      }
+    }
+  }
+
+  i {
+    display: inline-block;
+    text-align: center;
+    width: $size;
+    height: $size;
+    line-height: $size;
+    font-size: 2.3rem;
+    border-radius: 50%;
+    color: inherit;
+  }
+
+  &__text {
+    font-size: 2rem;
+    line-height: $size;
+    margin-left: 5px;
+    color: inherit;
+  }
+}
+//$ --------------- End Of socialMenu2 --------------- $//
+
+//$ --------------- socialMenu3 --------------- $//
+.socialMenu3 {
+  $clr-bg: #262626;
+  --li-size: 7rem;
+
+  .bg {
+    background-color: $clr-bg;
+  }
+
+  li {
+    background-color: #fff;
+    border-radius: 50%;
+    z-index: 1;
+
+    &::before {
+      content: "";
+      position: absolute;
+      top: 100%;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      transition: 0.5s;
+      z-index: 2;
+    }
+
+    &:hover::before {
+      top: 0;
+      transition: 0.5s;
+    }
+
+    &:hover {
+      @each $name, $color in $social-colors {
+        &.#{$name} {
+          &::before {
+            background-color: $color;
+          }
+        }
+      }
+    }
+
+    &:hover i {
+      transform: rotateY(360deg);
+      transition: 0.5s;
+      color: #fff;
+    }
+  }
+
+  i {
+    color: $clr-bg;
+    position: relative;
+    z-index: 3;
+  }
+}
+//$ --------------- End Of socialMenu3 --------------- $//
+
+//$ --------------- socialMenu4 --------------- $//
+.socialMenu4 {
+  $clr-bg: #dde1ef;
+  $clr-primary: #dde1e7;
+  --li-size: 10rem;
+
+  .bg {
+    background-color: $clr-bg;
+  }
+
+  li {
+    background-color: $clr-primary;
+    border-radius: 50%;
+    box-shadow:
+      -3px -3px 7px #fff,
+      3px 3px 5px rgba(94, 104, 121, 0.712);
+
+    &::after {
+      content: "";
+      position: absolute;
+      height: 80%;
+      width: 80%;
+      background-color: transparent;
+      border-radius: 50%;
+      box-shadow:
+        inset -3px -3px 7px #fff,
+        inset 3px 3px 5px rgba(94, 104, 121, 0.712);
+    }
+
+    &:hover {
+      @each $name, $color in $social-colors {
+        &.#{$name} {
+          i {
+            color: $color;
+            transition: 0.7s;
+          }
+        }
+      }
+    }
+  }
+
+  i {
+    color: $clr-primary;
+    text-shadow:
+      -3px -3px 7px #fff,
+      3px 3px 5px rgba(0, 0, 0, 0.4);
+  }
+}
+//$ --------------- End Of socialMenu4 --------------- $//
+
+//$ --------------- socialMenu5 --------------- $//
+.socialMenu5 {
+  $clr-bg: #02081c;
+  $clr-primary: #dde1e7;
+  $clr-glitch-1: #f44336;
+  $clr-glitch-2: #2196f3;
+  --li-size: 7rem;
+
+  .bg {
+    background-color: $clr-bg;
+  }
+
+  li {
+    &:hover i {
+      animation: socialMenu5 300ms infinite;
+    }
+  }
+
+  i {
+    color: $clr-primary;
+    line-height: var(--li-size);
+  }
+
+  @keyframes socialMenu5 {
+    0% {
+      text-shadow:
+        5px 4px $clr-glitch-1,
+        -5px -6px $clr-glitch-2;
+    }
+    25% {
+      text-shadow:
+        -5px -6px $clr-glitch-1,
+        5px 4px $clr-glitch-2;
+    }
+    50% {
+      text-shadow:
+        5px -4px $clr-glitch-1,
+        -8px 4px $clr-glitch-2;
+    }
+    75% {
+      text-shadow:
+        -8px -4px $clr-glitch-1,
+        -5px -4px $clr-glitch-2;
+    }
+    100% {
+      text-shadow:
+        -5px 0 $clr-glitch-1,
+        5px -4px $clr-glitch-2;
+    }
+  }
+}
+//$ --------------- End Of socialMenu5 --------------- $//

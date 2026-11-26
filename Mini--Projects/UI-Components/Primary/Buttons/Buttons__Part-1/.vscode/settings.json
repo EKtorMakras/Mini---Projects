@@ -3,7 +3,6 @@
     "source.fixAll.eslint": "explicit"
   },
   "editor.formatOnSave": true,
-  "vs-code-prettier-eslint.prettierLast": true,
   "editor.tabSize": 2,
   "editor.guides.indentation": false,
   "editor.indentSize": "tabSize",
@@ -17,7 +16,7 @@
     "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
   "[scss]": {
-    "editor.defaultFormatter": "HookyQR.beautify"
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
   "[html]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode"

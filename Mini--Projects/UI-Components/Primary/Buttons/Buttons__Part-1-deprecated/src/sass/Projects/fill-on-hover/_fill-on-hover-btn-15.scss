@@ -1,0 +1,78 @@
+@use "../../Abstracts" as *;
+
+.fillOnHoverBtn15 {
+  // Colors
+  $clr-bg: #f3f3f3;
+  $border-clr: linear-gradient(to bottom right, red, blue);
+
+  // Clip path
+  $border-width: 0.25em;
+  $edge-size: 0.7em;
+  $edge-multiplier: 0.25;
+  $adjusted-edge-size: calc(#{$edge-size} + (#{$border-width} * #{$edge-multiplier}));
+
+  // Subtract calculations
+  $subtract-border-width: calc(100% - #{$border-width});
+  $subtract-edge-size: calc(100% - #{$edge-size});
+  $subtract--adjusted-edge-size: calc(100% - #{$adjusted-edge-size});
+
+  // Transition
+  $transition-duration: 500ms;
+  $transition-function: ease;
+
+  &__btn {
+    background-color: $clr-bg;
+    font-size: 2.3rem;
+    transition: color calc(#{$transition-duration} * 0.2) $transition-function;
+    clip-path: polygon(
+      /* top-left 1*/ 0% $edge-size,
+      /* top-left 2*/ $edge-size 0,
+      /* top-right */ 100% 0,
+      /* bottom-right 1*/ 100% $subtract-edge-size,
+      /* bottom-right 2*/ $subtract-edge-size 100%,
+      /* bottom-left*/ 0 100%
+    );
+
+    &::before,
+    &::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+    }
+
+    &::before {
+      background: $border-clr;
+      z-index: -2;
+    }
+
+    &::after {
+      background: $clr-bg;
+      z-index: -1;
+      clip-path: polygon(
+        /* top-left 1*/ $border-width $adjusted-edge-size,
+        /* top-left 2*/ $adjusted-edge-size $border-width,
+        /* top-right */ $subtract-border-width $border-width,
+        /* bottom-right 1*/ $subtract-border-width $subtract--adjusted-edge-size,
+        /* bottom-right 2*/ $subtract--adjusted-edge-size $subtract-border-width,
+        /* bottom-left*/ $border-width $subtract-border-width
+      );
+
+      transition: clip-path $transition-duration $transition-function;
+    }
+
+    &:where(:hover, :focus) {
+      color: $clr-bg;
+    }
+
+    &:where(:hover, :focus)::after {
+      clip-path: polygon(
+        /* top-left 1*/ $subtract-border-width $subtract--adjusted-edge-size,
+        /* top-left 2*/ $subtract-border-width $border-width,
+        /* top-right */ $subtract-border-width $border-width,
+        /* bottom-right 1*/ $subtract-border-width $subtract--adjusted-edge-size,
+        /* bottom-right 2*/ $subtract--adjusted-edge-size $subtract-border-width,
+        /* bottom-left*/ $subtract--adjusted-edge-size $subtract-border-width
+      );
+    }
+  }
+}

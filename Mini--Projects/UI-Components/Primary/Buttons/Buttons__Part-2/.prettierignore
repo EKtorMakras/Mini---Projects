@@ -1,4 +1,6 @@
 android
-node_modules
-public
-resources
+node_modules/
+dist/
+coverage/
+pnpm-lock.yaml
+**/vendor/**

@@ -1,0 +1,59 @@
+@use "@/sass/Abstracts/abstracts" as *;
+
+.gradientBtn1 {
+  $clr-bg-container: #05042d;
+  $clr-text: #fff;
+  $gradient: linear-gradient(90deg, #03a9f4, #f441a5, #ffeb3b, #03a9f4);
+  $radius: 60px;
+
+  .btn-container {
+    background-color: $clr-bg-container;
+  }
+
+  &__btn {
+    font-size: 2.2rem;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    color: $clr-text;
+    background-color: transparent;
+    background-image: $gradient;
+    border-radius: $radius;
+    padding: 2rem 5rem;
+    background-size: 400%;
+    overflow: visible;
+
+    @include focus-state(#03a9f4);
+
+    &::before {
+      content: "";
+      position: absolute;
+      inset: -5px;
+      z-index: -1;
+      background-image: $gradient;
+      background-size: 400%;
+      border-radius: $radius;
+      opacity: 0;
+      transition: 0.5s;
+    }
+
+    &:hover {
+      animation: gradientBtn1 8s linear infinite;
+      opacity: 1;
+    }
+
+    &:hover::before {
+      filter: blur(20px);
+      animation: gradientBtn1 8s linear infinite;
+      opacity: 1;
+    }
+
+    @keyframes gradientBtn1 {
+      0% {
+        background-position: 0%;
+      }
+      100% {
+        background-position: 400%;
+      }
+    }
+  }
+}

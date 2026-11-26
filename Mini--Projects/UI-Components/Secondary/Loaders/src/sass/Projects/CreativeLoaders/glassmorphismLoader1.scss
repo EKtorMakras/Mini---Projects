@@ -1,7 +1,6 @@
 @use "../../Abstracts" as *;
 
 .glassmorphismLoader1 {
-
   $clr-bg: #020e33;
   $clr-primary: #ff3e3e;
   $size: 13rem;
@@ -49,10 +48,21 @@
   }
 
   @keyframes glassmorphismLoader1 {
-    0% { transform: translate($offset-lg * -1, $offset-sm) scale(0.4) rotate(0deg); z-index: 1; }
-    50% { transform: translate($offset-lg, $offset-sm * -1) scale(0.4) rotate(180deg); z-index: 1; }
-    51% { transform: translate($offset-lg, $offset-sm * -1) scale(0.4) rotate(180deg); z-index: 3; }
-    100% { transform: translate($offset-lg * -1, $offset-sm) scale(0.4) rotate(360deg); z-index: 3; }
+    0% {
+      transform: translate($offset-lg * -1, $offset-sm) scale(0.4) rotate(0deg);
+      z-index: 1;
+    }
+    50% {
+      transform: translate($offset-lg, $offset-sm * -1) scale(0.4) rotate(180deg);
+      z-index: 1;
+    }
+    51% {
+      transform: translate($offset-lg, $offset-sm * -1) scale(0.4) rotate(180deg);
+      z-index: 3;
+    }
+    100% {
+      transform: translate($offset-lg * -1, $offset-sm) scale(0.4) rotate(360deg);
+      z-index: 3;
+    }
   }
-
 }

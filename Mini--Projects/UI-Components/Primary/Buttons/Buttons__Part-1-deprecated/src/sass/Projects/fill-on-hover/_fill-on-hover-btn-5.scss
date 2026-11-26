@@ -1,0 +1,30 @@
+@use "../../Abstracts" as *;
+
+.fillOnHoverBtn5 {
+  &__btn {
+    border: 2px solid #444;
+    background-color: #e9c9af;
+
+    &::before {
+      content: "See More";
+      @include pseudo;
+      @include center-flex;
+      z-index: 2;
+      background-color: #444;
+      color: var(--clr-grey-light-9);
+      transform: scale(4);
+      opacity: 0;
+    }
+
+    &:hover::before {
+      transform: scale(1);
+      opacity: 1;
+    }
+  }
+
+  &__text {
+    position: relative;
+    color: #444;
+    font-weight: 500;
+  }
+}

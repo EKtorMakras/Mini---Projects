@@ -1,165 +1,195 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
     <title>Login Forms</title>
 
     <!-- font-awesome -->
-    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.7.1/css/all.css"
-        integrity="sha384-fnmOCqbTlWIlj8LyTjo7mOUStjsKC4pOpQbqyi7RrhN7udi9RwhKkMHpvLbHG9Sr" crossorigin="anonymous" />
-
+    <link
+      rel="stylesheet"
+      href="https://use.fontawesome.com/releases/v5.7.1/css/all.css"
+      integrity="sha384-fnmOCqbTlWIlj8LyTjo7mOUStjsKC4pOpQbqyi7RrhN7udi9RwhKkMHpvLbHG9Sr"
+      crossorigin="anonymous"
+    />
 
     <!-- CSS  -->
-    <link rel="stylesheet" href="css/style.css">
 
     <!-- Js -->
-    <script src="Js/main.js" defer></script>
+    <script
+      src="./src/js/main.js"
+      defer
+      type="module"
+    ></script>
+  </head>
 
-</head>
-
-
-<body>
-
-
+  <body>
     <div class="container">
+      <h1 class="heading--main">Login Forms</h1>
 
-        <h1 class="heading--main">
-            Login Forms
-        </h1>
+      <div class="projects-container">
+        <!--* -------------- Generic Forms -------------- *-->
 
-        <div class="projects-container">
+        <div class="separator">Generic forms</div>
 
+        <!--& ----- Start Of genericForm1 ----- -->
 
-            <!--* -------------- Generic Forms -------------- *-->
+        <div class="project genericForm1">
+          <h2 class="project-title">genericForm1</h2>
 
-            <div class="separator">Generic forms</div>
+          <div class="genericForm1__form-container">
+            <form
+              action=""
+              class="genericForm1__form"
+            >
+              <h3 class="genericForm1__form-title">Log In</h3>
 
-            <!--& ----- Start Of genericForm1 ----- -->
+              <!-- First Name -->
+              <div class="genericForm1__form-input-group">
+                <input
+                  type="text"
+                  class="genericForm1__form-input"
+                  name="first-name"
+                  required
+                />
+                <label
+                  for="first-name"
+                  class="genericForm1__form-label"
+                  >First Name</label
+                >
+              </div>
 
-            <div class="project genericForm1">
+              <!-- Last Name -->
+              <div class="genericForm1__form-input-group">
+                <input
+                  type="text"
+                  class="genericForm1__form-input"
+                  name="last-name"
+                  required
+                />
+                <label
+                  for="last-name"
+                  class="genericForm1__form-label"
+                  >Last Name</label
+                >
+              </div>
 
-                <h2 class="project-title">
-                    genericForm1
-                </h2>
+              <!-- Email -->
+              <div class="genericForm1__form-input-group">
+                <input
+                  type="email"
+                  class="genericForm1__form-input"
+                  name="email"
+                  required
+                />
+                <label
+                  for="email"
+                  class="genericForm1__form-label"
+                  >Email</label
+                >
+              </div>
 
-                <div class="genericForm1__form-container">
+              <!-- Password -->
+              <div class="genericForm1__form-input-group">
+                <input
+                  type="password"
+                  class="genericForm1__form-input"
+                  name="password"
+                  required
+                />
+                <label
+                  for="password"
+                  class="genericForm1__form-label"
+                  >Password</label
+                >
+              </div>
 
-                    <form action="" class="genericForm1__form">
+              <!-- Submit Button -->
+              <div class="genericForm1__form-btn-wrapper">
+                <button
+                  type="submit"
+                  class="genericForm1__form-btn"
+                >
+                  Submit
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
 
-                        <h3 class="genericForm1__form-title">
-                            Log In
-                        </h3>
+        <!--& ----- End Of genericForm1 ----- -->
 
-                        <!-- First Name -->
-                        <div class="genericForm1__form-input-group">
-                            <input type="text" class="genericForm1__form-input" name="first-name" required>
-                            <label for="first-name" class="genericForm1__form-label">First Name</label>
-                        </div>
+        <!--& ----- Start Of genericForm2 ----- -->
 
-                        <!-- Last Name -->
-                        <div class="genericForm1__form-input-group">
-                            <input type="text" class="genericForm1__form-input" name="last-name" required>
-                            <label for="last-name" class="genericForm1__form-label">Last Name</label>
-                        </div>
+        <div class="project genericForm2">
+          <h2 class="project-title">genericForm2</h2>
 
-                        <!-- Email -->
-                        <div class="genericForm1__form-input-group">
-                            <input type="email" class="genericForm1__form-input" name="email" required>
-                            <label for="email" class="genericForm1__form-label">Email</label>
-                        </div>
+          <div class="genericForm2__form-container">
+            <form
+              action=""
+              class="genericForm2__form"
+            >
+              <h3 class="genericForm2__form-title">Sign In</h3>
 
-                        <!-- Password -->
-                        <div class="genericForm1__form-input-group">
-                            <input type="password" class="genericForm1__form-input" name="password" required>
-                            <label for="password" class="genericForm1__form-label">Password</label>
-                        </div>
-
-                        <!-- Submit Button -->
-                        <div class="genericForm1__form-btn-wrapper">
-                            <button type="submit" class="genericForm1__form-btn">
-                                Submit
-                            </button>
-                        </div>
-
-                    </form>
-
+              <!-- User Name -->
+              <div class="genericForm2__form-input-group">
+                <div class="genericForm2__form-icon">
+                  <i class="fas fa-user"></i>
                 </div>
 
-            </div>
+                <input
+                  type="text"
+                  class="genericForm2__form-input"
+                  name="username"
+                  placeholder="Username"
+                  required
+                />
+              </div>
 
-            <!--& ----- End Of genericForm1 ----- -->
-
-
-            <!--& ----- Start Of genericForm2 ----- -->
-
-            <div class="project genericForm2">
-
-                <h2 class="project-title">
-                    genericForm2
-                </h2>
-
-                <div class="genericForm2__form-container">
-
-                    <form action="" class="genericForm2__form">
-
-                        <h3 class="genericForm2__form-title">
-                            Sign In
-                        </h3>
-
-
-                        <!-- User Name -->
-                        <div class="genericForm2__form-input-group">
-
-                            <div class="genericForm2__form-icon">
-                                <i class="fas fa-user"></i>
-                            </div>
-
-                            <input type="text" class="genericForm2__form-input" name="username" placeholder="Username"
-                                required>
-
-                        </div>
-
-
-                        <!-- Password -->
-                        <div class="genericForm2__form-input-group">
-
-                            <div class="genericForm2__form-icon">
-                                <i class="fas fa-lock"></i>
-                            </div>
-
-                            <input type="password" class="genericForm2__form-input" name="password"
-                                placeholder="Password" required>
-
-                        </div>
-
-
-                        <!-- Submit Button -->
-                        <div class="genericForm2__form-btn-wrapper">
-                            <button type="submit" class="genericForm2__form-btn">
-                                Login
-                            </button>
-                        </div>
-
-
-                        <!-- Forgot Link -->
-                        <a href="#" class="genericForm2__form-forgot-pw">
-                            Forgot password?
-                        </a>
-
-                    </form>
-
+              <!-- Password -->
+              <div class="genericForm2__form-input-group">
+                <div class="genericForm2__form-icon">
+                  <i class="fas fa-lock"></i>
                 </div>
-            </div>
 
-            <!--& ----- End Of genericForm2 ----- -->
+                <input
+                  type="password"
+                  class="genericForm2__form-input"
+                  name="password"
+                  placeholder="Password"
+                  required
+                />
+              </div>
 
+              <!-- Submit Button -->
+              <div class="genericForm2__form-btn-wrapper">
+                <button
+                  type="submit"
+                  class="genericForm2__form-btn"
+                >
+                  Login
+                </button>
+              </div>
 
+              <!-- Forgot Link -->
+              <a
+                href="#"
+                class="genericForm2__form-forgot-pw"
+              >
+                Forgot password?
+              </a>
+            </form>
+          </div>
+        </div>
 
-            <!--& ----- Start Of genericForm1 ----- -->
+        <!--& ----- End Of genericForm2 ----- -->
 
-            <!-- <div class="project genericForm1">
+        <!--& ----- Start Of genericForm1 ----- -->
+
+        <!-- <div class="project genericForm1">
 
                 <h2 class="project-title">
                     genericForm1
@@ -212,739 +242,752 @@
                 </div>
             </div> -->
 
-            <!--& ----- End Of genericForm1 ----- -->
-
-
-
-
-
-
-            <!--& ----- Start Of Project-1 ----- -->
-
-
-            <!--& ----- End Of Project-1 ----- -->
-
-            <!--* -------------- End Of Generic Forms  -------------- *-->
-
-            <div class="separator">Creative forms</div>
-
-
-            <!--* -------------- Creative Design Forms  -------------- *-->
-
-            <!--& ----- Start Of transparentForm1 ----- -->
-
-            <div class="project transparentForm1">
-
-                <h2 class="project-title">
-                    transparentForm1
-                </h2>
-
-                <div class="transparentForm1__form-container">
-
-                    <form action="" class="transparentForm1__form" id="transparentForm1__form">
-
-                        <div class="transparentForm1__form-img-wrapper">
-                            <img src="./img/transparentForm1/avatar.png" alt="" class="transparentForm1__form-img">
-                        </div>
-
-                        <h3 class="transparentForm1__form-title">
-                            Log In
-                        </h3>
-
-                        <!-- User Name -->
-                        <div class="transparentForm1__form-input-group">
-                            <input type="text" class="transparentForm1__form-input" name="user-name" required>
-                            <label for="user-name" class="transparentForm1__form-label">User Name <small>or</small>
-                                Email</label>
-                        </div>
-
-
-                        <!-- Password -->
-                        <div class="transparentForm1__form-input-group">
-                            <input type="password" class="transparentForm1__form-input" name="password" required>
-                            <label for="password" class="transparentForm1__form-label">Password</label>
-                        </div>
-
-
-                        <!-- Submit Button -->
-                        <div class="transparentForm1__form-btn-wrapper">
-                            <button type="submit" class="transparentForm1__form-btn">
-                                Log in
-                            </button>
-                        </div>
-
-
-                        <a href="#transparentForm1__form-pw-container" class="transparentForm1__form-forgot-pw-btn">
-                            Forgot password?
-                        </a>
-
-                    </form>
-
-
-                </div>
-
-            </div>
-
-            <!--& ----- End Of transparentForm1 ----- -->
-
-
-
-            <!--& ----- Start Of transparentForm2 ----- -->
-
-            <div class="project transparentForm2">
-
-                <h2 class="project-title">
-                    transparentForm2
-                </h2>
-
-                <div class="transparentForm2__form-container">
-
-
-                    <form action="" class="transparentForm2__form">
-
-                        <h3 class="transparentForm2__form-title">
-                            Login
-                        </h3>
-
-
-                        <!-- User Name -->
-                        <div class="transparentForm2__form-input-group">
-
-                            <div class="transparentForm2__form-icon">
-                                <i class="fas fa-user"></i>
-                            </div>
-
-                            <input type="text" class="transparentForm2__form-input" name="username"
-                                placeholder="Username" required>
-
-                        </div>
-
-
-                        <!-- Password -->
-                        <div class="transparentForm2__form-input-group">
-
-                            <div class="transparentForm2__form-icon">
-                                <i class="fas fa-lock"></i>
-                            </div>
-
-                            <input type="password" class="transparentForm2__form-input" name="password"
-                                placeholder="Password" required>
-
-                        </div>
-
-
-                        <!-- Submit Button -->
-                        <div class="transparentForm2__form-btn-wrapper">
-                            <button type="submit" class="transparentForm2__form-btn">
-                                Login
-                            </button>
-                        </div>
-
-                    </form>
-
-                </div>
-
-            </div>
-
-            <!--& ----- End Of transparentForm2 ----- -->
-
-
-
-
-            <!--& ----- Start Of overlappingForm1 ----- -->
-
-            <div class="project project-l overlappingForm1">
-
-                <h2 class="project-title">
-                    overlappingForm1
-                </h2>
-
-
-                <div class="overlappingForm1__form-container">
-
-                    <h3 class="overlappingForm1__form-title">
-                        Sign Up
-                    </h3>
-
-
-                    <form action="" class="overlappingForm1__form">
-
-                        <!-- First Name -->
-                        <div class="overlappingForm1__form-input-group">
-
-                            <div class="overlappingForm1__form-icon">
-                                <i class="fas fa-user"></i>
-                            </div>
-
-                            <input type="text" class="overlappingForm1__form-input" name="username"
-                                placeholder="Username..." required>
-
-                            <span class="overlappingForm1__form-input-bar"></span>
-
-                        </div>
-
-
-                        <!-- Email -->
-                        <div class="overlappingForm1__form-input-group">
-
-                            <div class="overlappingForm1__form-icon">
-                                <i class="fas fa-envelope"></i>
-                            </div>
-
-                            <input type="email" class="overlappingForm1__form-input" name="email" placeholder="Email..."
-                                required>
-
-                            <span class="overlappingForm1__form-input-bar"></span>
-
-                        </div>
-
-
-                        <!-- Password -->
-                        <div class="overlappingForm1__form-input-group">
-
-                            <div class="overlappingForm1__form-icon">
-                                <i class="fas fa-lock"></i>
-                            </div>
-
-                            <input type="password" class="overlappingForm1__form-input" name="password"
-                                placeholder="Password..." required>
-
-                            <span class="overlappingForm1__form-input-bar"></span>
-
-                        </div>
-
-
-
-                        <!-- Confirm Password -->
-                        <div class="overlappingForm1__form-input-group">
-
-                            <div class="overlappingForm1__form-icon">
-                                <i class="fas fa-lock"></i>
-                            </div>
-
-                            <input type="password" class="overlappingForm1__form-input" name="password"
-                                placeholder="Confirm Password..." required>
-
-                            <span class="overlappingForm1__form-input-bar"></span>
-
-                        </div>
-
-
-                        <!-- Submit Button -->
-                        <div class="overlappingForm1__form-btn-wrapper">
-                            <button type="submit" class="overlappingForm1__form-btn">
-                                <i class="fab fa-telegram-plane"></i>
-                            </button>
-                        </div>
-
-
-                        <!-- Login -->
-                        <div class="overlappingForm1__form-login">
-                            <a href="#" class="overlappingForm1__form-login--link">
-                                Already have an account? <span>Sign In</span>
-                            </a>
-                        </div>
-
-                    </form>
-
-                </div>
-
-            </div>
-
-            <!--& ----- End Of overlappingForm1 ----- -->
-
-
-            <!--* -------------- End Of  Creative Design Forms  -------------- *-->
-
-
-            <div class="separator">
-                Dynamic forms
-                <span class="separator-comment">(Click on sign-up button to slide the forms)</span>
-            </div>
-
-
-
-
-            <!--* -------------- Dynamic Forms  -------------- *-->
-
-            <!--& ----- slidingForm1 ----- -->
-
-            <div class="project project-l slidingForm1">
-
-                <h2 class="project-title">
-                    slidingForm1
-                </h2>
-
-
-                <div class="slidingForm1__form-container" id="slidingForm1__form-container">
-
-                    <!--# ---  Sign In  ---  -->
-                    <div class="slidingForm1__form-items-wrapper slidingForm1__form-items-wrapper--sign-in">
-
-                        <div class="slidingForm1__form-img-wrapper slidingForm1__form-img-wrapper--sign-in">
-                            <img src="./img/slidingForm1/pexels-ekrulila-2128028.jpg" alt=""
-                                class="slidingForm1__form-img">
-                        </div>
-
-                        <div class="slidingForm1__form-wrapper slidingForm1__form-wrapper--sign-in">
-
-                            <form class="slidingForm1__form slidingForm1__form--sign-in">
-
-                                <h3 class="slidingForm1__form-title">
-                                    Sign In
-                                </h3>
-
-
-                                <input type="text" placeholder="Username" class="slidingForm1__form-input" />
-
-                                <input type="password" placeholder="Password" class="slidingForm1__form-input" />
-
-                                <button type="submit"
-                                    class="slidingForm1__form-btn slidingForm1__form-btn--sign-in">Sign In</button>
-
-                                <p class="slidingForm1__form-para slidingForm1__form-para--sign-up">
-                                    Don't have an account?
-                                    <span class="slidingForm1__form-link slidingForm1__form-link--sign-up">Sign
-                                        Up</span>
-                                </p>
-
-                            </form>
-
-                        </div>
-
-                    </div>
-                    <!--# ---  End Of Sign In  ---  -->
-
-
-
-                    <!--# ---  Sign Up  ---  -->
-                    <div class="slidingForm1__form-items-wrapper slidingForm1__form-items-wrapper--sign-up">
-
-                        <div class="slidingForm1__form-wrapper slidingForm1__form-wrapper--sign-up">
-
-                            <form class="slidingForm1__form">
-
-                                <h3 class="slidingForm1__form-title">
-                                    Create Account
-                                </h3>
-
-
-                                <input type="text" placeholder="Username" class="slidingForm1__form-input" />
-
-                                <input type="email" placeholder="Email Address" class="slidingForm1__form-input" />
-
-                                <input type="password" placeholder="Password" class="slidingForm1__form-input" />
-
-                                <input type="password" placeholder="Confirm Password"
-                                    class="slidingForm1__form-input" />
-
-                                <button type="submit"
-                                    class="slidingForm1__form-btn slidingForm1__form-btn--sign-up">Sign Up</button>
-
-                                <p class="slidingForm1__form-para slidingForm1__form-para--sign-in">
-                                    Already have an account?
-                                    <span class="slidingForm1__form-link slidingForm1__form-link--sign-in">Sign
-                                        In</span>
-                                </p>
-
-                            </form>
-
-                        </div>
-
-                        <div class="slidingForm1__form-img-wrapper slidingForm1__form-img-wrapper--sign-up">
-                            <img src="./img/slidingForm1/pexels-pixabay-247929.jpg" alt=""
-                                class="slidingForm1__form-img">
-                        </div>
-
-                    </div>
-                    <!--# ---  End Of Sign In  ---  -->
-
-                </div>
-
-            </div>
-
-            <!--& ----- End Of slidingForm1 ----- -->
-
-
-
-            <!--& ----- slidingForm2 ----- -->
-
-            <div class="project project-l slidingForm2">
-
-                <h2 class="project-title">
-                    slidingForm2
-                </h2>
-
-
-                <div class="slidingForm2__form-container" id="slidingForm2__form-container">
-
-                    <div class="slidingForm2__form-wrapper">
-
-                        <div class="slidingForm2__form-overlay-wrapper">
-
-                            <div class="slidingForm2__form-overlay">
-
-                                <div class="slidingForm2__form-overlay__banner">
-
-                                    <h3 class="slidingForm2__form-overlay__title">
-                                        Hello,Friend!
-                                    </h3>
-
-                                    <p class="slidingForm2__form-overlay__para">
-                                        Enter your personal details and start your journey width us
-                                    </p>
-                                </div>
-
-
-                                <button class="slidingForm2__form-overlay__btn">
-                                    Sign up
-                                </button>
-
-                            </div>
-
-                        </div>
-
-
-                        <div class="slidingForm2__form-center">
-                            <form class="slidingForm2__form">
-
-                                <h3 class="slidingForm2__form-title">Create Account</h3>
-
-                                <ul class="slidingForm2__form-social">
-
-                                    <li class="slidingForm2__form-social-item">
-                                        <a href="#" class="slidingForm2__form-social-link">
-                                            <i class="fab fa-facebook-f"></i>
-                                        </a>
-                                    </li>
-
-                                    <li class="slidingForm2__form-social-item">
-                                        <a href="#" class="slidingForm2__form-social-link">
-                                            <i class="fab fa-instagram"></i>
-                                        </a>
-                                    </li>
-
-                                    <li class="slidingForm2__form-social-item">
-                                        <a href="#" class="slidingForm2__form-social-link">
-                                            <i class="fab fa-linkedin-in"></i>
-                                        </a>
-                                    </li>
-
-                                </ul>
-
-
-                                <p class="slidingForm2__form-para">
-                                    Or use your email for registration
-                                </p>
-
-
-                                <div class="slidingForm2__form-inputs">
-
-                                    <div class="slidingForm2__form-input-group">
-
-                                        <span class="slidingForm2__form-input-icon">
-                                            <i class="fas fa-user"></i>
-                                        </span>
-
-                                        <input type="text" name="username" class="slidingForm2__form-input"
-                                            placeholder="Username">
-
-                                    </div>
-
-
-                                    <div class="slidingForm2__form-input-group">
-
-                                        <span class="slidingForm2__form-input-icon">
-                                            <i class="fas fa-envelope"></i>
-                                        </span>
-
-                                        <input type="email" name="email" class="slidingForm2__form-input"
-                                            placeholder="Email">
-
-                                    </div>
-
-
-                                    <div class="slidingForm2__form-input-group">
-
-                                        <span class="slidingForm2__form-input-icon">
-                                            <i class="fas fa-lock"></i>
-                                        </span>
-
-                                        <input type="password" name="password" class="slidingForm2__form-input"
-                                            placeholder="Password">
-
-                                    </div>
-
-                                </div>
-
-
-                                <div class="slidingForm2__form-btn-submit-wrapper">
-                                    <button type="submit" class="slidingForm2__form-btn-submit">Sign up</button>
-                                </div>
-
-                            </form>
-
-                        </div>
-
-
-                    </div>
-
-                </div>
-
-            </div>
-
-            <!--& ----- End Of slidingForm2 ----- -->
-
-
-
-
-            <!--& ----- slidingForm3 ----- -->
-
-            <div class="project project-l slidingForm3">
-
-                <h2 class="project-title">
-                    slidingForm3
-                </h2>
-
-
-                <div class="slidingForm3__form-container" id="slidingForm3__form-container">
-
-                    <!--# ---  Sign Up  ---  -->
-                    <div class="slidingForm3__form-wrapper slidingForm3__form-wrapper--sign-up">
-
-                        <form class="slidingForm3__form">
-
-                            <h3 class="slidingForm3__form-title">
-                                Create Account
-                            </h3>
-
-                            <div class="slidingForm3__form-social-container">
-                                <a href="#" class="slidingForm3__form-social"><i class="fab fa-facebook-f"></i></a>
-                                <a href="#" class="slidingForm3__form-social"><i class="fab fa-twitter"></i></a>
-                                <a href="#" class="slidingForm3__form-social"><i class="fab fa-linkedin-in"></i></a>
-                            </div>
-
-                            <span class="slidingForm3__form-use">or use your email for registration</span>
-
-                            <input type="text" placeholder="Name" class="slidingForm3__form-input" />
-
-                            <input type="email" placeholder="Email" class="slidingForm3__form-input" />
-
-                            <input type="password" placeholder="Password" class="slidingForm3__form-input" />
-
-                            <button class="slidingForm3__form-btn">Sign Up</button>
-
-                        </form>
-
-                    </div>
-                    <!--# ---  End Of Sign Up  ---  -->
-
-
-                    <!--# ---  Sign In  ---  -->
-                    <div class="slidingForm3__form-wrapper slidingForm3__form-wrapper--sign-in">
-
-                        <form action="" class="slidingForm3__form">
-
-                            <h3 class="slidingForm3__form-title">
-                                Sign In
-                            </h3>
-
-                            <div class="slidingForm3__form-social-container">
-                                <a href="#" class="slidingForm3__form-social"><i class="fab fa-facebook-f"></i></a>
-                                <a href="#" class="slidingForm3__form-social"><i class="fab fa-twitter"></i></a>
-                                <a href="#" class="slidingForm3__form-social"><i class="fab fa-linkedin-in"></i></a>
-                            </div>
-
-                            <span class="slidingForm3__form-use">or use your account</span>
-
-                            <input type="email" placeholder="Email" class="slidingForm3__form-input" />
-
-                            <input type="password" placeholder="Password" class="slidingForm3__form-input" />
-
-                            <a href="#" class="slidingForm3__form-forgot-pw">Forgot your password?</a>
-
-                            <button class="slidingForm3__form-btn">Sign In</button>
-
-                        </form>
-
-                    </div>
-                    <!--# ---  End Of Sign In  ---  -->
-
-
-
-                    <!--# ---  Overlay  ---  -->
-
-                    <div class="slidingForm3__overlay-wrapper">
-
-                        <div class="slidingForm3__overlay">
-
-                            <!-- Left -->
-                            <div class="slidingForm3__overlay-panel slidingForm3__overlay-panel--left">
-
-                                <h3 class="slidingForm3__overlay-title">
-                                    Welcome Back!
-                                </h3>
-
-                                <p class="slidingForm3__overlay-para">
-                                    To keep connected with us please login with your personal info
-                                </p>
-
-                                <button class="slidingForm3__form-btn slidingForm3__overlay-btn"
-                                    id="slidingForm3__overlay--sign-in">
-                                    Sign In
-                                </button>
-
-                            </div>
-
-
-                            <!-- Right -->
-                            <div class="slidingForm3__overlay-panel slidingForm3__overlay-panel--right">
-
-                                <h3 class="slidingForm3__overlay-title">
-                                    Hello, Friend!
-                                </h3>
-
-                                <p class="slidingForm3__overlay-para">
-                                    Enter your personal details and start journey with us
-                                </p>
-
-                                <button class="slidingForm3__form-btn slidingForm3__overlay-btn"
-                                    id="slidingForm3__overlay--sign-up">
-                                    Sign Up
-                                </button>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-                    <!--# ---  End Of Overlay  ---  -->
-
-                </div>
-
-            </div>
-
-            <!--& ----- End Of slidingForm3 ----- -->
-
-
-            <!--* -------------- End Of  Dynamic Forms  -------------- *-->
-
-
-            <div class="separator">Specific website forms</div>
-
-
-            <!--* -------------- Specific Website Forms  -------------- *-->
-
-            <!--& ----- Start Of netflixForm ----- -->
-
-            <div class="project project-xl netflixForm">
-
-                <h2 class="project-title">
-                    netflixForm
-                </h2>
-
-                <div class="netflixForm__form-container">
-
-                    <div class="netflixForm__content-wrapper">
-
-                        <form action="" class="netflixForm__form">
-
-                            <legend class="netflixForm__form-title">Sign In</legend>
-
-                            <div class="netflixForm__form-group">
-                                <input type="text" name="username" id="username" class="netflixForm__form-input">
-                                <label for="username" class="netflixForm__form-label">Email or Phone Number</label>
-                            </div>
-
-                            <div class="netflixForm__form-group">
-                                <input type="password" name="password" id="password" class="netflixForm__form-input">
-                                <label for="password" class="netflixForm__form-label">Password</label>
-                                <span class="netflixForm__form-toggle-password">Show</span>
-                            </div>
-
-                            <input type="submit" value="Sign In" class="netflixForm__form-submit">
-
-
-                            <div class="netflixForm__form-actions">
-
-                                <div class="netflixForm__form-actions--remember">
-                                    <input type="checkbox" name="remember" id="remember">
-                                    <label for="remember">Remember me</label>
-                                </div>
-
-                                <div class="netflixForm__form-actions--help">
-                                    <a href="#">Need Help?</a>
-                                </div>
-
-
-                            </div>
-
-                        </form>
-
-
-                        <div class="netflixForm__bottom-content">
-
-                            <a href="#" class="netflixForm__bottom-content--facebook">Log in with facebook</a>
-
-                            <a href="#" class="netflixForm__bottom-content--new-user">
-                                New to Netflix?
-                                <span>Sign up Now</span>
-                            </a>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-            <!--& ----- End Of netflixForm ----- -->
-
-            <!--* -------------- End Of Specific Website Forms  -------------- *-->
-
-
+        <!--& ----- End Of genericForm1 ----- -->
+
+        <!--& ----- Start Of Project-1 ----- -->
+
+        <!--& ----- End Of Project-1 ----- -->
+
+        <!--* -------------- End Of Generic Forms  -------------- *-->
+
+        <div class="separator">Creative forms</div>
+
+        <!--* -------------- Creative Design Forms  -------------- *-->
+
+        <!--& ----- Start Of transparentForm1 ----- -->
+
+        <div class="project transparentForm1">
+          <h2 class="project-title">transparentForm1</h2>
+
+          <div class="transparentForm1__form-container">
+            <form
+              action=""
+              class="transparentForm1__form"
+              id="transparentForm1__form"
+            >
+              <div class="transparentForm1__form-img-wrapper">
+                <img
+                  src="./img/transparentForm1/avatar.png"
+                  alt=""
+                  class="transparentForm1__form-img"
+                />
+              </div>
+
+              <h3 class="transparentForm1__form-title">Log In</h3>
+
+              <!-- User Name -->
+              <div class="transparentForm1__form-input-group">
+                <input
+                  type="text"
+                  class="transparentForm1__form-input"
+                  name="user-name"
+                  required
+                />
+                <label
+                  for="user-name"
+                  class="transparentForm1__form-label"
+                  >User Name <small>or</small> Email</label
+                >
+              </div>
+
+              <!-- Password -->
+              <div class="transparentForm1__form-input-group">
+                <input
+                  type="password"
+                  class="transparentForm1__form-input"
+                  name="password"
+                  required
+                />
+                <label
+                  for="password"
+                  class="transparentForm1__form-label"
+                  >Password</label
+                >
+              </div>
+
+              <!-- Submit Button -->
+              <div class="transparentForm1__form-btn-wrapper">
+                <button
+                  type="submit"
+                  class="transparentForm1__form-btn"
+                >
+                  Log in
+                </button>
+              </div>
+
+              <a
+                href="#transparentForm1__form-pw-container"
+                class="transparentForm1__form-forgot-pw-btn"
+              >
+                Forgot password?
+              </a>
+            </form>
+          </div>
         </div>
 
+        <!--& ----- End Of transparentForm1 ----- -->
+
+        <!--& ----- Start Of transparentForm2 ----- -->
+
+        <div class="project transparentForm2">
+          <h2 class="project-title">transparentForm2</h2>
+
+          <div class="transparentForm2__form-container">
+            <form
+              action=""
+              class="transparentForm2__form"
+            >
+              <h3 class="transparentForm2__form-title">Login</h3>
+
+              <!-- User Name -->
+              <div class="transparentForm2__form-input-group">
+                <div class="transparentForm2__form-icon">
+                  <i class="fas fa-user"></i>
+                </div>
+
+                <input
+                  type="text"
+                  class="transparentForm2__form-input"
+                  name="username"
+                  placeholder="Username"
+                  required
+                />
+              </div>
+
+              <!-- Password -->
+              <div class="transparentForm2__form-input-group">
+                <div class="transparentForm2__form-icon">
+                  <i class="fas fa-lock"></i>
+                </div>
+
+                <input
+                  type="password"
+                  class="transparentForm2__form-input"
+                  name="password"
+                  placeholder="Password"
+                  required
+                />
+              </div>
+
+              <!-- Submit Button -->
+              <div class="transparentForm2__form-btn-wrapper">
+                <button
+                  type="submit"
+                  class="transparentForm2__form-btn"
+                >
+                  Login
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <!--& ----- End Of transparentForm2 ----- -->
+
+        <!--& ----- Start Of overlappingForm1 ----- -->
+
+        <div class="project project-l overlappingForm1">
+          <h2 class="project-title">overlappingForm1</h2>
+
+          <div class="overlappingForm1__form-container">
+            <h3 class="overlappingForm1__form-title">Sign Up</h3>
+
+            <form
+              action=""
+              class="overlappingForm1__form"
+            >
+              <!-- First Name -->
+              <div class="overlappingForm1__form-input-group">
+                <div class="overlappingForm1__form-icon">
+                  <i class="fas fa-user"></i>
+                </div>
+
+                <input
+                  type="text"
+                  class="overlappingForm1__form-input"
+                  name="username"
+                  placeholder="Username..."
+                  required
+                />
+
+                <span class="overlappingForm1__form-input-bar"></span>
+              </div>
+
+              <!-- Email -->
+              <div class="overlappingForm1__form-input-group">
+                <div class="overlappingForm1__form-icon">
+                  <i class="fas fa-envelope"></i>
+                </div>
+
+                <input
+                  type="email"
+                  class="overlappingForm1__form-input"
+                  name="email"
+                  placeholder="Email..."
+                  required
+                />
+
+                <span class="overlappingForm1__form-input-bar"></span>
+              </div>
+
+              <!-- Password -->
+              <div class="overlappingForm1__form-input-group">
+                <div class="overlappingForm1__form-icon">
+                  <i class="fas fa-lock"></i>
+                </div>
+
+                <input
+                  type="password"
+                  class="overlappingForm1__form-input"
+                  name="password"
+                  placeholder="Password..."
+                  required
+                />
+
+                <span class="overlappingForm1__form-input-bar"></span>
+              </div>
+
+              <!-- Confirm Password -->
+              <div class="overlappingForm1__form-input-group">
+                <div class="overlappingForm1__form-icon">
+                  <i class="fas fa-lock"></i>
+                </div>
+
+                <input
+                  type="password"
+                  class="overlappingForm1__form-input"
+                  name="password"
+                  placeholder="Confirm Password..."
+                  required
+                />
+
+                <span class="overlappingForm1__form-input-bar"></span>
+              </div>
+
+              <!-- Submit Button -->
+              <div class="overlappingForm1__form-btn-wrapper">
+                <button
+                  type="submit"
+                  class="overlappingForm1__form-btn"
+                >
+                  <i class="fab fa-telegram-plane"></i>
+                </button>
+              </div>
+
+              <!-- Login -->
+              <div class="overlappingForm1__form-login">
+                <a
+                  href="#"
+                  class="overlappingForm1__form-login--link"
+                >
+                  Already have an account? <span>Sign In</span>
+                </a>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <!--& ----- End Of overlappingForm1 ----- -->
+
+        <!--* -------------- End Of  Creative Design Forms  -------------- *-->
+
+        <div class="separator">
+          Dynamic forms
+          <span class="separator-comment">(Click on sign-up button to slide the forms)</span>
+        </div>
+
+        <!--* -------------- Dynamic Forms  -------------- *-->
+
+        <!--& ----- slidingForm1 ----- -->
+
+        <div class="project project-l slidingForm1">
+          <h2 class="project-title">slidingForm1</h2>
+
+          <div
+            class="slidingForm1__form-container"
+            id="slidingForm1__form-container"
+          >
+            <!--# ---  Sign In  ---  -->
+            <div class="slidingForm1__form-items-wrapper slidingForm1__form-items-wrapper--sign-in">
+              <div class="slidingForm1__form-img-wrapper slidingForm1__form-img-wrapper--sign-in">
+                <img
+                  src="./img/slidingForm1/pexels-ekrulila-2128028.jpg"
+                  alt=""
+                  class="slidingForm1__form-img"
+                />
+              </div>
+
+              <div class="slidingForm1__form-wrapper slidingForm1__form-wrapper--sign-in">
+                <form class="slidingForm1__form slidingForm1__form--sign-in">
+                  <h3 class="slidingForm1__form-title">Sign In</h3>
+
+                  <input
+                    type="text"
+                    placeholder="Username"
+                    class="slidingForm1__form-input"
+                  />
+
+                  <input
+                    type="password"
+                    placeholder="Password"
+                    class="slidingForm1__form-input"
+                  />
+
+                  <button
+                    type="submit"
+                    class="slidingForm1__form-btn slidingForm1__form-btn--sign-in"
+                  >
+                    Sign In
+                  </button>
+
+                  <p class="slidingForm1__form-para slidingForm1__form-para--sign-up">
+                    Don't have an account?
+                    <span class="slidingForm1__form-link slidingForm1__form-link--sign-up">Sign Up</span>
+                  </p>
+                </form>
+              </div>
+            </div>
+            <!--# ---  End Of Sign In  ---  -->
+
+            <!--# ---  Sign Up  ---  -->
+            <div class="slidingForm1__form-items-wrapper slidingForm1__form-items-wrapper--sign-up">
+              <div class="slidingForm1__form-wrapper slidingForm1__form-wrapper--sign-up">
+                <form class="slidingForm1__form">
+                  <h3 class="slidingForm1__form-title">Create Account</h3>
+
+                  <input
+                    type="text"
+                    placeholder="Username"
+                    class="slidingForm1__form-input"
+                  />
+
+                  <input
+                    type="email"
+                    placeholder="Email Address"
+                    class="slidingForm1__form-input"
+                  />
+
+                  <input
+                    type="password"
+                    placeholder="Password"
+                    class="slidingForm1__form-input"
+                  />
+
+                  <input
+                    type="password"
+                    placeholder="Confirm Password"
+                    class="slidingForm1__form-input"
+                  />
+
+                  <button
+                    type="submit"
+                    class="slidingForm1__form-btn slidingForm1__form-btn--sign-up"
+                  >
+                    Sign Up
+                  </button>
+
+                  <p class="slidingForm1__form-para slidingForm1__form-para--sign-in">
+                    Already have an account?
+                    <span class="slidingForm1__form-link slidingForm1__form-link--sign-in">Sign In</span>
+                  </p>
+                </form>
+              </div>
+
+              <div class="slidingForm1__form-img-wrapper slidingForm1__form-img-wrapper--sign-up">
+                <img
+                  src="./img/slidingForm1/pexels-pixabay-247929.jpg"
+                  alt=""
+                  class="slidingForm1__form-img"
+                />
+              </div>
+            </div>
+            <!--# ---  End Of Sign In  ---  -->
+          </div>
+        </div>
+
+        <!--& ----- End Of slidingForm1 ----- -->
+
+        <!--& ----- slidingForm2 ----- -->
+
+        <div class="project project-l slidingForm2">
+          <h2 class="project-title">slidingForm2</h2>
+
+          <div
+            class="slidingForm2__form-container"
+            id="slidingForm2__form-container"
+          >
+            <div class="slidingForm2__form-wrapper">
+              <div class="slidingForm2__form-overlay-wrapper">
+                <div class="slidingForm2__form-overlay">
+                  <div class="slidingForm2__form-overlay__banner">
+                    <h3 class="slidingForm2__form-overlay__title">Hello,Friend!</h3>
+
+                    <p class="slidingForm2__form-overlay__para">
+                      Enter your personal details and start your journey width us
+                    </p>
+                  </div>
+
+                  <button class="slidingForm2__form-overlay__btn">Sign up</button>
+                </div>
+              </div>
+
+              <div class="slidingForm2__form-center">
+                <form class="slidingForm2__form">
+                  <h3 class="slidingForm2__form-title">Create Account</h3>
+
+                  <ul class="slidingForm2__form-social">
+                    <li class="slidingForm2__form-social-item">
+                      <a
+                        href="#"
+                        class="slidingForm2__form-social-link"
+                      >
+                        <i class="fab fa-facebook-f"></i>
+                      </a>
+                    </li>
+
+                    <li class="slidingForm2__form-social-item">
+                      <a
+                        href="#"
+                        class="slidingForm2__form-social-link"
+                      >
+                        <i class="fab fa-instagram"></i>
+                      </a>
+                    </li>
+
+                    <li class="slidingForm2__form-social-item">
+                      <a
+                        href="#"
+                        class="slidingForm2__form-social-link"
+                      >
+                        <i class="fab fa-linkedin-in"></i>
+                      </a>
+                    </li>
+                  </ul>
+
+                  <p class="slidingForm2__form-para">Or use your email for registration</p>
+
+                  <div class="slidingForm2__form-inputs">
+                    <div class="slidingForm2__form-input-group">
+                      <span class="slidingForm2__form-input-icon">
+                        <i class="fas fa-user"></i>
+                      </span>
+
+                      <input
+                        type="text"
+                        name="username"
+                        class="slidingForm2__form-input"
+                        placeholder="Username"
+                      />
+                    </div>
+
+                    <div class="slidingForm2__form-input-group">
+                      <span class="slidingForm2__form-input-icon">
+                        <i class="fas fa-envelope"></i>
+                      </span>
+
+                      <input
+                        type="email"
+                        name="email"
+                        class="slidingForm2__form-input"
+                        placeholder="Email"
+                      />
+                    </div>
+
+                    <div class="slidingForm2__form-input-group">
+                      <span class="slidingForm2__form-input-icon">
+                        <i class="fas fa-lock"></i>
+                      </span>
+
+                      <input
+                        type="password"
+                        name="password"
+                        class="slidingForm2__form-input"
+                        placeholder="Password"
+                      />
+                    </div>
+                  </div>
+
+                  <div class="slidingForm2__form-btn-submit-wrapper">
+                    <button
+                      type="submit"
+                      class="slidingForm2__form-btn-submit"
+                    >
+                      Sign up
+                    </button>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!--& ----- End Of slidingForm2 ----- -->
+
+        <!--& ----- slidingForm3 ----- -->
+
+        <div class="project project-l slidingForm3">
+          <h2 class="project-title">slidingForm3</h2>
+
+          <div
+            class="slidingForm3__form-container"
+            id="slidingForm3__form-container"
+          >
+            <!--# ---  Sign Up  ---  -->
+            <div class="slidingForm3__form-wrapper slidingForm3__form-wrapper--sign-up">
+              <form class="slidingForm3__form">
+                <h3 class="slidingForm3__form-title">Create Account</h3>
+
+                <div class="slidingForm3__form-social-container">
+                  <a
+                    href="#"
+                    class="slidingForm3__form-social"
+                    ><i class="fab fa-facebook-f"></i
+                  ></a>
+                  <a
+                    href="#"
+                    class="slidingForm3__form-social"
+                    ><i class="fab fa-twitter"></i
+                  ></a>
+                  <a
+                    href="#"
+                    class="slidingForm3__form-social"
+                    ><i class="fab fa-linkedin-in"></i
+                  ></a>
+                </div>
+
+                <span class="slidingForm3__form-use">or use your email for registration</span>
+
+                <input
+                  type="text"
+                  placeholder="Name"
+                  class="slidingForm3__form-input"
+                />
+
+                <input
+                  type="email"
+                  placeholder="Email"
+                  class="slidingForm3__form-input"
+                />
+
+                <input
+                  type="password"
+                  placeholder="Password"
+                  class="slidingForm3__form-input"
+                />
+
+                <button class="slidingForm3__form-btn">Sign Up</button>
+              </form>
+            </div>
+            <!--# ---  End Of Sign Up  ---  -->
+
+            <!--# ---  Sign In  ---  -->
+            <div class="slidingForm3__form-wrapper slidingForm3__form-wrapper--sign-in">
+              <form
+                action=""
+                class="slidingForm3__form"
+              >
+                <h3 class="slidingForm3__form-title">Sign In</h3>
+
+                <div class="slidingForm3__form-social-container">
+                  <a
+                    href="#"
+                    class="slidingForm3__form-social"
+                    ><i class="fab fa-facebook-f"></i
+                  ></a>
+                  <a
+                    href="#"
+                    class="slidingForm3__form-social"
+                    ><i class="fab fa-twitter"></i
+                  ></a>
+                  <a
+                    href="#"
+                    class="slidingForm3__form-social"
+                    ><i class="fab fa-linkedin-in"></i
+                  ></a>
+                </div>
+
+                <span class="slidingForm3__form-use">or use your account</span>
+
+                <input
+                  type="email"
+                  placeholder="Email"
+                  class="slidingForm3__form-input"
+                />
+
+                <input
+                  type="password"
+                  placeholder="Password"
+                  class="slidingForm3__form-input"
+                />
+
+                <a
+                  href="#"
+                  class="slidingForm3__form-forgot-pw"
+                  >Forgot your password?</a
+                >
+
+                <button class="slidingForm3__form-btn">Sign In</button>
+              </form>
+            </div>
+            <!--# ---  End Of Sign In  ---  -->
+
+            <!--# ---  Overlay  ---  -->
+
+            <div class="slidingForm3__overlay-wrapper">
+              <div class="slidingForm3__overlay">
+                <!-- Left -->
+                <div class="slidingForm3__overlay-panel slidingForm3__overlay-panel--left">
+                  <h3 class="slidingForm3__overlay-title">Welcome Back!</h3>
+
+                  <p class="slidingForm3__overlay-para">
+                    To keep connected with us please login with your personal info
+                  </p>
+
+                  <button
+                    class="slidingForm3__form-btn slidingForm3__overlay-btn"
+                    id="slidingForm3__overlay--sign-in"
+                  >
+                    Sign In
+                  </button>
+                </div>
+
+                <!-- Right -->
+                <div class="slidingForm3__overlay-panel slidingForm3__overlay-panel--right">
+                  <h3 class="slidingForm3__overlay-title">Hello, Friend!</h3>
+
+                  <p class="slidingForm3__overlay-para">Enter your personal details and start journey with us</p>
+
+                  <button
+                    class="slidingForm3__form-btn slidingForm3__overlay-btn"
+                    id="slidingForm3__overlay--sign-up"
+                  >
+                    Sign Up
+                  </button>
+                </div>
+              </div>
+            </div>
+            <!--# ---  End Of Overlay  ---  -->
+          </div>
+        </div>
+
+        <!--& ----- End Of slidingForm3 ----- -->
+
+        <!--* -------------- End Of  Dynamic Forms  -------------- *-->
+
+        <div class="separator">Specific website forms</div>
+
+        <!--* -------------- Specific Website Forms  -------------- *-->
+
+        <!--& ----- Start Of netflixForm ----- -->
+
+        <div class="project project-xl netflixForm">
+          <h2 class="project-title">netflixForm</h2>
+
+          <div class="netflixForm__form-container">
+            <div class="netflixForm__content-wrapper">
+              <form
+                action=""
+                class="netflixForm__form"
+              >
+                <legend class="netflixForm__form-title">Sign In</legend>
+
+                <div class="netflixForm__form-group">
+                  <input
+                    type="text"
+                    name="username"
+                    id="username"
+                    class="netflixForm__form-input"
+                  />
+                  <label
+                    for="username"
+                    class="netflixForm__form-label"
+                    >Email or Phone Number</label
+                  >
+                </div>
+
+                <div class="netflixForm__form-group">
+                  <input
+                    type="password"
+                    name="password"
+                    id="password"
+                    class="netflixForm__form-input"
+                  />
+                  <label
+                    for="password"
+                    class="netflixForm__form-label"
+                    >Password</label
+                  >
+                  <span class="netflixForm__form-toggle-password">Show</span>
+                </div>
+
+                <input
+                  type="submit"
+                  value="Sign In"
+                  class="netflixForm__form-submit"
+                />
+
+                <div class="netflixForm__form-actions">
+                  <div class="netflixForm__form-actions--remember">
+                    <input
+                      type="checkbox"
+                      name="remember"
+                      id="remember"
+                    />
+                    <label for="remember">Remember me</label>
+                  </div>
+
+                  <div class="netflixForm__form-actions--help">
+                    <a href="#">Need Help?</a>
+                  </div>
+                </div>
+              </form>
+
+              <div class="netflixForm__bottom-content">
+                <a
+                  href="#"
+                  class="netflixForm__bottom-content--facebook"
+                  >Log in with facebook</a
+                >
+
+                <a
+                  href="#"
+                  class="netflixForm__bottom-content--new-user"
+                >
+                  New to Netflix?
+                  <span>Sign up Now</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!--& ----- End Of netflixForm ----- -->
+
+        <!--* -------------- End Of Specific Website Forms  -------------- *-->
+      </div>
     </div>
-
-
-</body>
-
+  </body>
 </html>
-
-
-
-
-
-
-
 
 <!-- ------------------------------------------------- Comments -------------------------------------------------- -->
 
 <!--* ***************************************   Comment  *************************************** -->
 <!--* ***************************************  End Of Comment  *************************************** -->
 
-
 <!-- & ********************************  Comment  ********************************  -->
 <!-- & ********************************  End Of Comment  ********************************  -->
-
 
 <!-- $ *******************  Comment  ******************* $ -->
 <!-- $ *******************  End Of Comment  ******************* $ -->
 
-
 <!-- % ***************  Comment  ***************  -->
 <!-- % ***************  End Of Comment  ***************  -->
-
 
 <!-- @ ************  Comment  ************  -->
 <!-- @ ************  End Of Comment  ************  -->
 
-
 <!-- # ********  Comment  ********  -->
 <!-- # ********  End Of Comment  ********  -->
-
 
 <!-- ^ *****  Comment  *****  -->
 <!-- ^ *****  End Of Comment  *****  -->

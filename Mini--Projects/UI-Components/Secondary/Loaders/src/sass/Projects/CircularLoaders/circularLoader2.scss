@@ -1,7 +1,6 @@
 @use "../../Abstracts" as *;
 
 .circularLoader2 {
-
   $clr-primary: #060f5d;
 
   &:hover &__ring {
@@ -43,5 +42,4 @@
       transform: rotate(360deg);
     }
   }
-
 }

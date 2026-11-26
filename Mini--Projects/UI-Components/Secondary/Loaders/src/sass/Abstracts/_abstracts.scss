@@ -1,3 +1,5 @@
+@use "sass:color";
+
 @use "sass:math";
 @use "sass:map";
 
@@ -68,8 +70,7 @@ $colors: (
   "primary-dark-1": hsl(173, 58%, 33%),
   "primary-dark-2": hsl(172, 57%, 27%),
   "primary-dark-3": hsl(172, 58%, 20%),
-  "primary-dark-4": hsl(171, 58%, 14%),
-  //% ***************    *************** //
+  "primary-dark-4": hsl(171, 58%, 14%) //% ***************    *************** //
 );
 
 @function color($color) {
@@ -174,12 +175,7 @@ $max-width: em(1600);
 }
 
 // Flexbox
-@mixin flex(
-  $direction: row,
-  $justifycontent: center,
-  $alignitems: center,
-  $gap: 0
-) {
+@mixin flex($direction: row, $justifycontent: center, $alignitems: center, $gap: 0) {
   display: flex;
   flex-direction: $direction;
   justify-content: $justifycontent;
@@ -226,7 +222,7 @@ $max-width: em(1600);
 
   &:hover,
   &:active {
-    background-color: darken($color, 6%);
+    background-color: color.adjust($color, $lightness: -6%, $space: hsl);
   }
 }
 

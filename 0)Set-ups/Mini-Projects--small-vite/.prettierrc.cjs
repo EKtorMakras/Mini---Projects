@@ -1,4 +1,3 @@
-/* eslint-env node */
 module.exports = {
   trailingComma: "es5",
   tabWidth: 2,
@@ -7,7 +6,7 @@ module.exports = {
   bracketSpacing: true,
   bracketSameLine: false,
   useTabs: false,
-  endOfLine: "auto",
+  endOfLine: "lf",
   singleAttributePerLine: true,
   printWidth: 120,
 };

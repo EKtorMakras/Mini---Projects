@@ -1,7 +1,6 @@
 @use "../../Abstracts" as *;
 
 .circularLoader4 {
-
   $clr-primary: coral;
   $clr-bg: #16123b;
   $size: 10rem;
@@ -28,5 +27,4 @@
       transform: rotate(360deg);
     }
   }
-
 }

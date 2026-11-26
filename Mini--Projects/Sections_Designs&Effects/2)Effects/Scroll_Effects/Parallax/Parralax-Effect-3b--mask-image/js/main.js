@@ -1,9 +1,7 @@
-import { dom } from "./DOM.js";
-
 //  ================ Variables ================ //
 
 //  ================ Init ================ //
-document.addEventListener("DOMContentLoaded", initApp);
+initApp();
 
 function initApp() {
   loadEventListeners();

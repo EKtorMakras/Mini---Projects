@@ -2,7 +2,6 @@
 @use "sass:list";
 
 .dotLoader3 {
-
   $clr-bg: #161941;
   $clr-primary: #aee4e1;
   $size: 3rem;
@@ -34,12 +33,19 @@
         background-color: list.nth($dot-colors, $i);
       }
     }
-    &:nth-child(2) { animation-delay: 0.2s !important; }
-    &:nth-child(3) { animation-delay: 0.4s !important; }
+    &:nth-child(2) {
+      animation-delay: 0.2s !important;
+    }
+    &:nth-child(3) {
+      animation-delay: 0.4s !important;
+    }
   }
 
   @keyframes dotLoader3 {
-    to { width: $size; height: $size; transform: translate3d(0, -16px, 0); }
+    to {
+      width: $size;
+      height: $size;
+      transform: translate3d(0, -16px, 0);
+    }
   }
-
 }

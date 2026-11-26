@@ -1,0 +1,87 @@
+@use "@/sass/Abstracts/abstracts" as *;
+
+.fillOnHoverBtn7 {
+  &__btn {
+    border: 2px solid #f6b93b;
+    background-color: #414141;
+
+    &::before,
+    &::after {
+      content: "";
+      @include pseudo;
+      @include center-flex;
+      width: 25%;
+      background-color: #f6b93b;
+      transition: all 0.2s ease;
+    }
+
+    &::before {
+      top: 0;
+      left: -25%;
+    }
+
+    &::after {
+      width: 26%;
+      top: -100%;
+      left: 25%;
+      transition-delay: 0.1s;
+    }
+  }
+
+  &__text {
+    color: #f6b93b;
+    transition: all 0.2s ease;
+
+    span {
+      position: relative;
+      z-index: 2;
+    }
+
+    &::before,
+    &::after {
+      content: "";
+      @include pseudo;
+      @include center-flex;
+      width: 25%;
+      background-color: #f6b93b;
+      left: unset;
+      transition: all 0.2s ease;
+    }
+
+    &::before {
+      top: 100%;
+      right: 25%;
+      transition-delay: 0.2s;
+    }
+
+    &::after {
+      top: 0;
+      right: -25%;
+      transition-delay: 0.3s;
+    }
+  }
+
+  &__btn:hover::before {
+    top: 0;
+    left: 0;
+  }
+
+  &__btn:hover::after {
+    top: 0;
+    left: 25%;
+  }
+
+  &__btn:hover &__text {
+    color: var(--clr-grey-light-9);
+  }
+
+  &__btn:hover &__text::before {
+    top: 0;
+    right: 25%;
+  }
+
+  &__btn:hover &__text::after {
+    top: 0;
+    right: 0;
+  }
+}

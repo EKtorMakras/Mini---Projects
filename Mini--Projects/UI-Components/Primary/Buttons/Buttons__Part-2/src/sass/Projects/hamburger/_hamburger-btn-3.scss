@@ -1,68 +1,68 @@
 @use "../../Abstracts" as *;
 
 .hamburgerBtn3 {
-    $clr-bg: #e7c5bf;
-    $clr-line: #fff;
-    $clr-primary: #ff5c40;
+  $clr-bg: #e7c5bf;
+  $clr-line: #fff;
+  $clr-primary: #ff5c40;
 
-    $btn-size: 80px;
+  $btn-size: 80px;
 
-    $line-width: $btn-size * 0.7;
-    $line-height: $btn-size * 0.06;
+  $line-width: $btn-size * 0.7;
+  $line-height: $btn-size * 0.06;
 
-    $line-y-translation: $btn-size * 0.3;
-    $line-x-translation: $line-y-translation * -0.3;
+  $line-y-translation: $btn-size * 0.3;
+  $line-x-translation: $line-y-translation * -0.3;
 
-    $transition-duration: 0.5s;
-    $radius: 4px;
+  $transition-duration: 0.5s;
+  $radius: 4px;
 
-    .bg {
-        background: $clr-bg;
-    }
+  .bg {
+    background: $clr-bg;
+  }
 
-    &__btn {
-        @include flex(column, $gap: 1.6rem);
-        @include focus-state($clr-primary);
-        background-color: $clr-primary;
-        width: $btn-size;
-        height: $btn-size;
-        transition: $transition-duration;
+  &__btn {
+    @include flex(column, $gap: 1.6rem);
+    @include focus-state($clr-primary);
+    background-color: $clr-primary;
+    width: $btn-size;
+    height: $btn-size;
+    transition: $transition-duration;
 
-        &[aria-expanded="true"] {
-            .hamburgerBtn3__line {
-                &--middle {
-                    background-color: transparent;
-                    box-shadow: none;
-                }
-
-                &--top {
-                    top: 50%;
-                    rotate: 45deg;
-                }
-
-                &--bottom {
-                    top: 50%;
-                    rotate: 135deg;
-                }
-            }
+    &[aria-expanded="true"] {
+      .hamburgerBtn3__line {
+        &--middle {
+          background-color: transparent;
+          box-shadow: none;
         }
-    }
-
-    &__line {
-        position: absolute;
-        width: $line-width;
-        height: $line-height;
-        background-color: $clr-line;
-        display: block;
-        transition: $transition-duration;
-        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.07);
 
         &--top {
-            top: 25%;
+          top: 50%;
+          rotate: 45deg;
         }
 
         &--bottom {
-            bottom: 25%;
+          top: 50%;
+          rotate: 135deg;
         }
+      }
     }
+  }
+
+  &__line {
+    position: absolute;
+    width: $line-width;
+    height: $line-height;
+    background-color: $clr-line;
+    display: block;
+    transition: $transition-duration;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.07);
+
+    &--top {
+      top: 25%;
+    }
+
+    &--bottom {
+      bottom: 25%;
+    }
+  }
 }

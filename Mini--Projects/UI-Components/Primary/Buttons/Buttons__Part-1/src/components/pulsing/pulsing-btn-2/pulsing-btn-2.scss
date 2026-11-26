@@ -1,0 +1,50 @@
+@use "@/sass/Abstracts/abstracts" as *;
+
+.pulsingBtn2 {
+  $clr-primary: #083c00;
+  $clr-secondary: #50f100;
+
+  .btn-container {
+    background: $clr-primary;
+    overflow: hidden;
+  }
+
+  &__btn {
+    text-transform: uppercase;
+    font-size: 2rem;
+    letter-spacing: 3px;
+    color: rgba($clr-primary, 0.7);
+    background-color: $clr-secondary;
+    border-radius: 60px;
+    box-shadow:
+      0 0 15px $clr-secondary,
+      0 0 25px $clr-secondary;
+    transition: 0.5s;
+
+    @include focus-state($clr-secondary);
+
+    &:hover {
+      transform: scale(0.9);
+      animation: pulsingBtn2 1s linear forwards;
+    }
+
+    @keyframes pulsingBtn2 {
+      0% {
+        box-shadow:
+          0 0 15px $clr-secondary,
+          0 0 20px $clr-secondary;
+      }
+      50% {
+        box-shadow:
+          0 0 0 10px rgba($clr-secondary, 0.5),
+          0 0 0 25px rgba($clr-secondary, 0.5);
+        filter: blur(1px);
+      }
+      100% {
+        box-shadow:
+          0 0 0 20px,
+          0 0 0 80px;
+      }
+    }
+  }
+}

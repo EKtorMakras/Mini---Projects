@@ -43,9 +43,10 @@ body.dark {
   outline: none;
 }
 
-.theme-toggle-btn:hover, .theme-toggle-btn:focus  {
+.theme-toggle-btn:hover,
+.theme-toggle-btn:focus {
   transform: scale(1.06);
-  box-shadow: 0 2px 4px rgba(0, 0, 0, .4);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.4);
 }
 
 .sun-moon-container {
@@ -62,7 +63,8 @@ body.dark {
   transition: transform var(--transition-delay);
 }
 
-.sun,.moon {
+.sun,
+.moon {
   position: absolute;
   transition: opacity, fill, var(--transition-delay);
   width: 30px;
