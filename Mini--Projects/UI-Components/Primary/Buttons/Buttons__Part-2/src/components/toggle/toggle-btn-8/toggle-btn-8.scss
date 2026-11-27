@@ -1,0 +1,108 @@
+@use "@/sass/Abstracts/abstracts" as *;
+
+.toggleBtn8 {
+  $clr-primary-200: #a787fe;
+  $clr-primary-400: #926afe;
+  $clr-primary-500: #754de3;
+  $clr-primary-600: #3c2777;
+
+  $clr-grey-50: #eee;
+  $clr-grey-100: #dddfe5;
+  $clr-grey-200: #bbc0cc;
+  $clr-grey-300: #c1c4cc;
+  $clr-grey-500: #787c84;
+  $clr-grey-600: #555;
+
+  $clr-white-transparent: #fff5;
+  $clr-black-transparent: #0005;
+
+  $label-width: 110px;
+  $label-height: 50px;
+
+  $track-width: $label-width * 0.7;
+  $track-height: 100%;
+
+  $transition: all 0.4s ease-in-out;
+
+  &__switch {
+    appearance: none;
+    -webkit-appearance: none;
+
+    &:focus-visible {
+      & ~ .toggleBtn8__label > .toggleBtn8__track {
+        @include focus-styles($clr-primary-600);
+      }
+    }
+  }
+
+  &__label {
+    display: flex;
+    width: $label-width;
+    height: $label-height;
+    background-image: radial-gradient($clr-grey-200, $clr-grey-500);
+    border: 1px solid $clr-grey-600;
+    border-radius: 50px;
+    box-shadow: 0 3px 15px $clr-black-transparent;
+    cursor: pointer;
+  }
+
+  &__track {
+    @include flex;
+    pointer-events: none;
+    width: $track-width;
+    height: $track-height;
+    border-radius: inherit;
+    border: none;
+    background-image: linear-gradient(to right, $clr-grey-300 47%, $clr-grey-100 53%);
+    box-shadow:
+      inset -2px 0 2px -1px $clr-white-transparent,
+      inset 2px 0 2px -1px $clr-white-transparent;
+    transition: $transition;
+
+    &::after,
+    &::before {
+      width: 50%;
+      content: "o";
+      color: $clr-grey-500;
+      font-size: 3rem;
+    }
+
+    &::after {
+      content: "-";
+    }
+
+    &::before {
+      color: $clr-grey-50;
+      text-shadow:
+        0 2px 2px $clr-grey-600,
+        0 0 5px $clr-grey-50;
+    }
+
+    &::after {
+      text-shadow: 0 0 5px #fff;
+    }
+  }
+
+  &__switch:checked {
+    & ~ .toggleBtn8__label {
+      background-image: radial-gradient($clr-primary-600, $clr-primary-200);
+
+      & .toggleBtn8__track {
+        background-image: linear-gradient(to right, $clr-primary-400 47%, $clr-primary-500 53%);
+        transform: translateX(calc(#{$label-width} - #{$track-width}));
+
+        &::before {
+          color: $clr-primary-500;
+          text-shadow: 0 0 5px $clr-white-transparent;
+        }
+
+        &::after {
+          color: $clr-grey-50;
+          text-shadow:
+            0 2px 2px $clr-grey-600,
+            0 0 5px $clr-grey-50;
+        }
+      }
+    }
+  }
+}

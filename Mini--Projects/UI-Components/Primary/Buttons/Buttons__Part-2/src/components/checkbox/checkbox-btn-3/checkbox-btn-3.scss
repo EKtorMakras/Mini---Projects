@@ -1,0 +1,60 @@
+@use "@/sass/Abstracts/abstracts" as *;
+
+.checkboxBtn3 {
+  $clr-primary: #149714;
+  $clr-text: #666;
+  $clr-checkbox-border: #aaa;
+
+  $transition: all 0.4s ease;
+
+  &__input {
+    $size: 35px;
+
+    position: relative;
+    width: $size;
+    height: $size;
+    outline: none;
+    -webkit-appearance: none;
+    appearance: none;
+    transition: $transition;
+    flex-shrink: 0;
+
+    &::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 4px solid #262626;
+      transition: $transition;
+    }
+
+    &:checked::before {
+      $adjusted-size: $size * 0.5;
+      $translation: $adjusted-size * 0.5;
+
+      width: $size * 0.5;
+      border-left: none;
+      border-top: none;
+      border-color: $clr-primary;
+      transform: rotate(45deg) translate($translation * 0.5, $translation * -1);
+    }
+  }
+
+  &__label {
+    width: 80%;
+    @include center-mar;
+    @include flex(row, center, center, 1.8rem);
+    cursor: pointer;
+
+    &:has(:focus-visible) {
+      @include focus-styles($clr-primary);
+    }
+  }
+
+  &__text {
+    font-size: 2rem;
+    line-height: 1;
+    text-align: left;
+  }
+}

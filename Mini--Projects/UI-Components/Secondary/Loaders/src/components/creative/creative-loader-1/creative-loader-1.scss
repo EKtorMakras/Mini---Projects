@@ -1,0 +1,56 @@
+@use "@/sass/Abstracts/abstracts" as *;
+
+.creativeLoader1 {
+  $clr-bg: #111;
+  $clr-primary: #e7e7e7;
+  $size: 15rem;
+
+  &:hover &__loader span {
+    animation: creativeLoader1 5s linear infinite;
+  }
+
+  &__bg {
+    background-color: $clr-bg;
+  }
+
+  &__loader {
+    width: $size;
+    height: $size;
+    @include flex;
+    span {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      border: 2px solid $clr-primary;
+      &:nth-child(1) {
+        border-radius: 63% 37% 51% 49% / 24% 77% 23% 76%;
+      }
+      &:nth-child(2) {
+        border-radius: 20% 80% 38% 62% / 55% 22% 78% 45%;
+        animation-direction: reverse !important;
+      }
+      &:nth-child(3) {
+        border-radius: 49% 51% 33% 67% / 36% 22% 78% 64%;
+        animation-duration: 3s !important;
+      }
+    }
+  }
+
+  &__text {
+    margin-bottom: 0;
+    color: $clr-primary;
+    font-weight: 600;
+  }
+
+  @keyframes creativeLoader1 {
+    0% {
+      transform: rotate(0deg);
+    }
+    100% {
+      transform: rotate(360deg);
+    }
+  }
+}

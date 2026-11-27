@@ -1,0 +1,68 @@
+@use "@/sass/Abstracts/abstracts" as *;
+
+.glassmorphismLoader1 {
+  $clr-bg: #020e33;
+  $clr-primary: #ff3e3e;
+  $size: 13rem;
+  $offset-lg: $size * 0.9;
+  $offset-sm: calc($offset-lg * 1 / 3);
+  $anim-duration: 3s;
+
+  &:hover &__loader span.square {
+    animation: glassmorphismLoader1 $anim-duration ease-in-out infinite;
+  }
+  &:hover &__loader span.circle {
+    animation: glassmorphismLoader1 $anim-duration ease-in-out infinite;
+    animation-delay: $anim-duration * -0.5;
+  }
+
+  &__bg {
+    background-color: $clr-bg;
+  }
+
+  &__loader {
+    width: $size;
+    height: $size;
+    span {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      &.glass {
+        background-color: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(10px);
+        z-index: 2;
+      }
+      &.square {
+        background-color: $clr-primary;
+        border-radius: 0;
+        transform: translate($offset-lg * -1, $offset-sm) scale(0.4) rotate(0deg);
+        z-index: 1;
+      }
+      &.circle {
+        background-color: #fff;
+        transform: translate($offset-lg, $offset-sm * -1) scale(0.4) rotate(0deg);
+        z-index: 1;
+      }
+    }
+  }
+
+  @keyframes glassmorphismLoader1 {
+    0% {
+      transform: translate($offset-lg * -1, $offset-sm) scale(0.4) rotate(0deg);
+      z-index: 1;
+    }
+    50% {
+      transform: translate($offset-lg, $offset-sm * -1) scale(0.4) rotate(180deg);
+      z-index: 1;
+    }
+    51% {
+      transform: translate($offset-lg, $offset-sm * -1) scale(0.4) rotate(180deg);
+      z-index: 3;
+    }
+    100% {
+      transform: translate($offset-lg * -1, $offset-sm) scale(0.4) rotate(360deg);
+      z-index: 3;
+    }
+  }
+}

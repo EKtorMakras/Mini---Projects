@@ -1,0 +1,68 @@
+@use "@/sass/Abstracts/abstracts" as *;
+
+.hamburgerBtn8 {
+  $clr-bg: #ddedec;
+  $clr-line: #222;
+
+  $btn-width: 100px;
+  $btn-height: $btn-width * 0.7;
+  $rectangle-height: $btn-width * 0.08;
+  $rectangle-radius: 4px;
+  $offset: $btn-width * 0.21;
+  $transition-duration: 0.6s;
+
+  .bg {
+    background: $clr-bg;
+  }
+
+  &__btn {
+    width: $btn-width;
+    height: $btn-height;
+    box-shadow: none;
+    background-color: transparent;
+    @include focus-state($clr-line);
+
+    & .rectangle {
+      position: absolute;
+      height: $rectangle-height;
+      background-color: $clr-line;
+      border-radius: $rectangle-radius;
+      transition: transform $transition-duration;
+
+      &--small {
+        width: $btn-width * 0.5;
+      }
+
+      &--top {
+        top: 0;
+        left: 0;
+        transform-origin: top left;
+
+        &.open {
+          transform: translateX($offset) rotate(45deg);
+        }
+      }
+
+      &--middle {
+        width: $btn-width;
+        left: 0;
+        top: 50%;
+        transform: translateY(-50%);
+
+        &.open {
+          transform: translateY(-50%) rotate(-45deg);
+        }
+      }
+
+      &--bottom {
+        bottom: 0;
+        right: 0;
+        transform-origin: bottom right;
+
+        &.open {
+          transform: translateX($offset * -1) rotate(45deg);
+        }
+      }
+    }
+  }
+}

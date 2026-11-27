@@ -43,23 +43,39 @@ This project is a comprehensive collection of modern, reusable UI button compone
 
 ```
 src/
+├── app.js                 # Entry: global styles + every component
 ├── assets/                # Static assets (images, audio)
-├── css/                   # Global CSS styles
-├── js/                    # JavaScript functionality
-│   ├── projects/          # Component-specific JS
-│   │   ├── hamburger/     # Hamburger button functionality
-│   │   ├── theme-toggle/  # Theme toggle functionality
-│   │   └── toggle/        # Toggle button functionality
-│   └── utils.js           # Utility functions
-└── sass/                  # SCSS styles
-    ├── Abstracts/         # Variables, mixins, functions
-    └── Projects/          # Component-specific styles
-        ├── checkbox/      # Checkbox button styles
-        ├── hamburger/     # Hamburger button styles
-        ├── radio/         # Radio button styles
-        ├── theme-toggle/  # Theme toggle styles
-        └── toggle/        # Toggle button styles
+├── css/                   # normalize.css
+├── components/
+│   ├── base/              # BaseComponent class and display: contents rule
+│   ├── toggle/            # toggle-btn-1 … toggle-btn-15
+│   ├── theme-toggle/      # theme-toggle-btn-1 … theme-toggle-btn-4
+│   ├── hamburger/         # hamburger-btn-1 … hamburger-btn-11 + hamburger-utils.js
+│   ├── checkbox/          # checkbox-btn-1 … checkbox-btn-7
+│   ├── radio/             # radio-btn-1 … radio-btn-6
+│   ├── next-prev/         # next-prev-btn-1, next-prev-btn-2
+│   ├── scroll-down/       # scroll-down-btn-1 (placeholder)
+│   └── state/             # state-btn-1 (placeholder)
+└── sass/
+    └── Abstracts/         # Variables, mixins, functions, collection layout
 ```
+
+## Web components version
+
+Every demo is a custom element in `src/components/<category>/<demo-name>/` (HTML, SCSS and JS
+together), following the same pattern as `Buttons__Part-1`. `index.html` keeps the `.project`
+wrapper, title and `.bg` box; the element inside `.bg` renders the demo.
+`components/base/` contains `BaseComponent`. Its constructor accepts the demo HTML; on connection
+it inserts the markup and calls the class's optional `setup()` method. Unlike `BaseButton` in
+Part 1 there is no `[data-label]` copying, because these demos are inputs, labels and icon
+buttons with fixed text. The element has `display: contents`, so the demo stays a flex child of `.bg`.
+Every demo declares its own named class, extends `BaseComponent` and calls `super(markup)`;
+`defineComponent(tagName, ElementClass)` only registers it.
+Only toggle 4 and 15, theme toggle 1 and the hamburgers have JS; it lives in `setup()` and queries
+inside the element. The hamburgers that only flip `aria-expanded` share `hamburger/hamburger-utils.js`.
+Component SCSS must `@use "@/sass/Abstracts/abstracts"` (tokens only), never the whole
+`Abstracts` folder, which would re-emit the global CSS in every component.
+`hamburger/_boilerplate.scss` and `toggle/_boilerplate.scss` are starting templates for new demos.
 
 ## 📥 Installation
 

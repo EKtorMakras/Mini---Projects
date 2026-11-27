@@ -1,0 +1,31 @@
+@use "@/sass/Abstracts/abstracts" as *;
+
+.squareLoader1 {
+  &:hover &__loader {
+    animation: squareLoader1 1.2s linear infinite;
+  }
+
+  &__bg {
+    background-color: #26de81;
+    perspective: 30rem;
+  }
+
+  &__loader {
+    width: 80px;
+    height: 80px;
+    background-color: #fff;
+    border-radius: 12px;
+  }
+
+  @keyframes squareLoader1 {
+    0% {
+      transform: rotateX(0) rotateY(0);
+    }
+    50% {
+      transform: rotateX(0) rotateY(180deg);
+    }
+    100% {
+      transform: rotateX(180deg) rotateY(180deg);
+    }
+  }
+}

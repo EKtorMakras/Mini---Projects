@@ -1,0 +1,37 @@
+@use "@/sass/Abstracts/abstracts" as *;
+
+.textLoader4 {
+  $clr-bg: rgb(255, 246, 249);
+  $clr-primary: palevioletred;
+
+  &:hover &__text::after {
+    animation: textLoader4 steps(4, end) 2s infinite;
+  }
+
+  &__bg {
+    background-color: $clr-bg;
+  }
+
+  &__text {
+    font-family: cursive;
+    font-size: 5rem;
+    letter-spacing: 3px;
+    text-transform: capitalize;
+    color: $clr-primary;
+    font-weight: 700;
+
+    &::after {
+      content: "\2026";
+      display: inline-block;
+      width: 0;
+      overflow: hidden;
+      vertical-align: bottom;
+    }
+  }
+
+  @keyframes textLoader4 {
+    to {
+      width: 1.25em;
+    }
+  }
+}

@@ -1,0 +1,67 @@
+@use "@/sass/Abstracts/abstracts" as *;
+
+.checkboxBtn5 {
+  $clr-bg: #0c0c0c;
+  $clr-primary: #00ffe7;
+  $clr-secondary: #00a1ff;
+  $clr-icon: #666464;
+
+  $size: 8rem;
+
+  $transition: all 0.4s ease;
+
+  .bg {
+    background-color: $clr-bg;
+  }
+
+  &__label {
+    position: relative;
+    display: block;
+    width: $size;
+    height: $size;
+    border-radius: 50%;
+    cursor: pointer;
+
+    &:has(:focus-visible) {
+      @include focus-styles($clr-primary);
+    }
+  }
+
+  &__btn {
+    @include flex;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #1b1b1b;
+    border-radius: inherit;
+    box-shadow:
+      0 3px 4px #000,
+      inset 0 -2px 5px #000,
+      inset 0 2px 2px rgba(255, 255, 255, 0.5),
+      0 0 0 2px #000,
+      0 0 0 5px $clr-bg,
+      0 0 0 5.5px #080808;
+  }
+
+  &__input {
+    appearance: none;
+    -webkit-appearance: none;
+
+    &:checked + .checkboxBtn5__btn {
+      & .checkboxBtn5__icon {
+        color: $clr-primary;
+        text-shadow:
+          0 0 15px $clr-secondary,
+          0 0 30px $clr-secondary;
+      }
+    }
+  }
+
+  &__icon {
+    font-size: 3rem;
+    color: $clr-icon;
+    transition: $transition;
+  }
+}

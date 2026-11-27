@@ -1,0 +1,41 @@
+@use "@/sass/Abstracts/abstracts" as *;
+@use "sass:map";
+
+.circularLoader5 {
+  $clr-bg: #eaecff;
+  $clr-primary: #8969c5;
+  $gradient: conic-gradient(#3dffc9, #f7c723, #eb0ea5, #3dffc9);
+  $size: 15rem;
+  $inner-size: 75%;
+
+  &:hover &__loader {
+    animation: circularLoader5 1.4s linear infinite;
+  }
+
+  &__bg {
+    background-color: $clr-bg;
+  }
+
+  &__loader {
+    width: $size;
+    height: $size;
+    background-image: $gradient;
+    border-radius: 50%;
+    border: 4px solid #fff;
+    &::before {
+      content: "";
+      background-color: $clr-bg;
+      @include center-pos;
+      width: $inner-size;
+      height: $inner-size;
+      border-radius: 50%;
+      border: 4px solid #fff;
+    }
+  }
+
+  @keyframes circularLoader5 {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+}

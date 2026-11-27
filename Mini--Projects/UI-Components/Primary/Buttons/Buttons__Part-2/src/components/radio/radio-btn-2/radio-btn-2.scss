@@ -1,0 +1,74 @@
+@use "@/sass/Abstracts/abstracts" as *;
+
+.radioBtn2 {
+  $clr-bg: #ecf5f8;
+  $clr-primary: #01cc65;
+  $clr-primary-dark: #551258;
+  $clr-text: #250827;
+
+  $circle-size: 20px;
+  $circle-offset: 30px;
+
+  $transition: all 0.3s ease-in-out;
+
+  $inner-circle-size: $circle-size * 0.8;
+
+  .bg {
+    background: $clr-bg;
+  }
+
+  &__wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 2.5rem;
+  }
+
+  &__item {
+    display: flex;
+  }
+
+  &__input {
+    appearance: none;
+    opacity: 0;
+
+    &:focus-visible {
+      & + .radioBtn2__label {
+        @include focus-styles($clr-primary);
+      }
+    }
+
+    &:checked + .radioBtn2__label {
+      background: $clr-primary;
+      color: white;
+
+      &::before {
+        transform: scale(0.8);
+        border-color: white;
+        background-color: $clr-primary;
+      }
+    }
+  }
+
+  &__label {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    color: $clr-primary;
+    border: 2px solid $clr-primary;
+    border-radius: 5px;
+    padding: 0.8rem 3rem;
+    transition: $transition;
+    cursor: pointer;
+
+    &::before {
+      content: "";
+      width: $circle-size;
+      height: $circle-size;
+      border: $inner-circle-size * 0.2 solid $clr-primary;
+      border-radius: 50%;
+      transition: $transition;
+    }
+  }
+}

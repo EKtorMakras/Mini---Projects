@@ -1,0 +1,45 @@
+@use "@/sass/Abstracts/abstracts" as *;
+
+.hamburgerBtn11 {
+  $clr-bg: #f6ffff;
+  $clr-primary: #37303e;
+
+  $btn-width: 80px;
+  $radius: 1rem;
+  $transition-duration: 0.3s;
+
+  .bg {
+    background: $clr-bg;
+  }
+
+  &__btn {
+    padding: 0;
+    border-radius: $radius;
+    background-color: transparent;
+    @include focus-state($clr-primary);
+
+    &[aria-expanded="true"] {
+      .hamburgerBtn11__burger {
+        translate: 5px -5px;
+        rotate: 0.125turn;
+      }
+      .hamburgerBtn11__line {
+        stroke-dasharray: 60 105 60 300;
+        stroke-dashoffset: -90;
+      }
+    }
+  }
+
+  &__burger {
+    width: $btn-width;
+    stroke: $clr-primary;
+    transition:
+      translate 1s,
+      rotate 1s;
+  }
+
+  &__line {
+    stroke-dasharray: 60 31 60 300;
+    transition: 1s;
+  }
+}

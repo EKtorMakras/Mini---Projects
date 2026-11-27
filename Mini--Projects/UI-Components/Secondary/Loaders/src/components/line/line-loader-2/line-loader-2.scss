@@ -1,0 +1,43 @@
+@use "@/sass/Abstracts/abstracts" as *;
+@use "sass:list";
+
+.lineLoader2 {
+  &:hover &__loader span {
+    animation: lineLoader2 0.8s linear infinite;
+
+    @for $i from 1 through 8 {
+      &:nth-child(#{$i}) {
+        animation-delay: calc(0.1s * #{$i});
+      }
+    }
+  }
+
+  &__bg {
+    background-color: #044129;
+  }
+
+  &__loader {
+    display: flex;
+    gap: 1rem;
+
+    span {
+      width: 6px;
+      height: 40px;
+      background: #fff;
+      border-radius: 10px;
+      transform-origin: bottom;
+    }
+  }
+
+  @keyframes lineLoader2 {
+    0% {
+      transform: scaleY(0);
+    }
+    50% {
+      transform: scaleY(1);
+    }
+    100% {
+      transform: scaleY(0);
+    }
+  }
+}

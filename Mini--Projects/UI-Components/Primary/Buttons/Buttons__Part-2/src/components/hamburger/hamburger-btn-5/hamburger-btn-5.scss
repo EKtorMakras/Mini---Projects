@@ -1,0 +1,78 @@
+@use "@/sass/Abstracts/abstracts" as *;
+
+.hamburgerBtn5 {
+  $clr-bg: #8f99bb;
+  $clr-line: #464f52;
+  $clr-primary: #ececec;
+
+  $btn-size: 80px;
+
+  $line-width: $btn-size * 0.7;
+  $line-height: $btn-size * 0.07;
+
+  $line-y-translation: $btn-size * 0.2;
+  $line-rotation: -315deg;
+
+  $transition-duration: 0.5s;
+  $radius: 4px;
+
+  .bg {
+    background: $clr-bg;
+  }
+
+  &__btn {
+    @include flex(column, $gap: 1.6rem);
+    @include focus-state($clr-primary);
+    background-color: $clr-primary;
+    width: $btn-size;
+    height: $btn-size;
+    transition: $transition-duration;
+    overflow: hidden;
+
+    &[aria-expanded="true"] {
+      .hamburgerBtn5__line {
+        transform: rotate($line-rotation);
+        box-shadow:
+          $btn-size $line-y-translation * -1 0 $clr-line,
+          $btn-size * -1 $line-y-translation 0 $clr-line;
+        transition-property: box-shadow, transform;
+        transition-delay: 0s, $transition-duration;
+        transition-duration: $transition-duration, $transition-duration;
+
+        &::before {
+          top: 50%;
+          transition-delay: $transition-duration * 2;
+        }
+      }
+    }
+  }
+
+  &__line {
+    position: absolute;
+    width: $line-width;
+    height: $line-height;
+    background-color: $clr-line;
+    display: block;
+    transition-property: transform, box-shadow;
+    transition-duration: $transition-duration, $transition-duration;
+    transition-delay:
+      0s,
+      $transition-duration * 2;
+    box-shadow:
+      0 $line-y-translation * -1 0 $clr-line,
+      0 $line-y-translation 0 $clr-line;
+
+    &::before {
+      content: "";
+      position: absolute;
+      top: $btn-size * -1;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: $line-height;
+      height: $line-width;
+      background-color: $clr-line;
+      transition: $transition-duration;
+      transition-delay: $transition-duration;
+    }
+  }
+}

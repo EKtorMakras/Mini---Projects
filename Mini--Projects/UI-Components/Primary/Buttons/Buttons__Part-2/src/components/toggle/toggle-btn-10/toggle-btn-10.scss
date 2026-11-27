@@ -1,0 +1,109 @@
+@use "sass:math";
+@use "@/sass/Abstracts/abstracts" as *;
+
+.toggleBtn10 {
+  $total-width: 10rem;
+  $total-height: math.div($total-width, 2);
+
+  $thumb-width: $total-height * 1.125;
+  $thumb-height: $total-height;
+
+  $text-offset: $total-width * 0.6;
+
+  $clr-grey-1: #555;
+  $clr-grey-2: #3e3e3e;
+  $clr-grey-3: #303030;
+  $clr-grey-4: #292929;
+
+  $clr-text: #fff;
+  $clr-text-inactive: #8f8f8f;
+
+  $bg-gradient: radial-gradient($clr-grey-1, $clr-grey-4);
+
+  $radius: 100vmax;
+  $transition: all 0.4s ease-in-out;
+
+  %text-inactive-styles {
+    color: $clr-text-inactive;
+    filter: none;
+  }
+  %text-active-styles {
+    color: $clr-text;
+    filter: drop-shadow(0 0 15px $clr-text) drop-shadow(0 0 35px $clr-text);
+  }
+
+  .bg {
+    background-image: $bg-gradient;
+  }
+
+  &__label {
+    @include flex;
+    width: $total-width;
+    height: $total-height;
+    position: relative;
+    border-radius: $radius;
+    background-color: $clr-grey-2;
+    box-shadow: 0 0 0 4px $clr-grey-3;
+
+    cursor: pointer;
+
+    &:has(:focus-visible) {
+      @include focus-styles($clr-text);
+    }
+  }
+
+  &__input {
+    -webkit-appearance: none;
+    appearance: none;
+
+    &:checked {
+      & + .toggleBtn10__thumb {
+        left: $thumb-height;
+        transform: rotate(360deg);
+        background-image: url("@/assets/images/toggleBtn10/coffee-2.png");
+      }
+
+      & ~ .toggleBtn10__text {
+        &--on {
+          @extend %text-active-styles;
+        }
+        &--off {
+          @extend %text-inactive-styles;
+        }
+      }
+    }
+  }
+
+  &__thumb {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: $thumb-width;
+    height: $thumb-height;
+    border-radius: 50%;
+    background-image: url("@/assets/images/toggleBtn10/coffee-1.png");
+    background-size: auto $thumb-height;
+    background-repeat: no-repeat;
+    transition: $transition;
+    transform: rotate(-180deg);
+    transform-origin: $thumb-height * 0.5;
+  }
+
+  &__text {
+    position: absolute;
+    left: $text-offset * -1;
+    font-size: 2rem;
+    transition: $transition;
+
+    &--on {
+      @extend %text-inactive-styles;
+      left: initial;
+      right: $text-offset * -1;
+      transform: translateX(-50%);
+    }
+
+    &--off {
+      @extend %text-active-styles;
+    }
+  }
+}
