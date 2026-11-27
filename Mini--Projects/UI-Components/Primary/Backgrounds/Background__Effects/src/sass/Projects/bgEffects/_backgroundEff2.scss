@@ -1,0 +1,44 @@
+@use "../../Abstracts" as *;
+
+//$ --------------- backgroundEff2 --------------- $//
+
+.backgroundEff2 {
+  &:hover .square {
+    animation: backgroundEff2 10s infinite ease-in-out;
+  }
+
+  &__bg {
+    background-color: #444;
+    overflow: hidden;
+  }
+
+  .text {
+    @include center-pos;
+    width: 70%;
+    color: #fff;
+    font-size: 4rem;
+    border-top: 5px solid #fff;
+    border-bottom: 5px solid #fff;
+    text-transform: uppercase;
+  }
+
+  .square {
+    position: absolute;
+    bottom: -100px;
+    background-color: #f2f2f2;
+  }
+
+  @keyframes backgroundEff2 {
+    0% {
+      bottom: -100px;
+    }
+
+    100% {
+      bottom: 100%;
+      transform: rotate(180deg);
+      opacity: 0;
+    }
+  }
+}
+
+//$ --------------- End Of backgroundEff2 --------------- $//

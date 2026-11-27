@@ -1,0 +1,54 @@
+@use "../../Abstracts" as *;
+
+//$ --------------- menu4 --------------- $//
+
+.menu4 {
+  &__list {
+    background-color: #aae1c0;
+    column-gap: 4rem;
+  }
+
+  &__item {
+    // padding: .8rem 1.3rem;
+  }
+
+  &__link {
+    padding: 0 0 1rem 0;
+
+    &::before {
+      content: "";
+      width: 0;
+      height: 2px;
+      background-color: #cc5441;
+      position: absolute;
+      left: 0;
+      bottom: 0;
+    }
+
+    &::after {
+      content: "";
+      width: 0;
+      height: 2px;
+      background-color: #5047cf;
+      position: absolute;
+      right: 0;
+      bottom: 0;
+      transition: $transition;
+    }
+  }
+
+  &__item:hover &__link::before,
+  &__item:hover &__link::after {
+    width: 50%;
+  }
+
+  &__item:hover &__link::before {
+    transform: translateX(100%);
+  }
+
+  &__item:hover &__link::after {
+    transform: translateX(-100%);
+  }
+}
+
+//$ --------------- End Of menu4 --------------- $//

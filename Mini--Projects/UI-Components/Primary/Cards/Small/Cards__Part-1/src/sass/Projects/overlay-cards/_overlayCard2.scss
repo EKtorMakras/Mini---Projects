@@ -1,0 +1,86 @@
+@use "sass:color";
+@use "../../Abstracts" as *;
+
+//$ --------------- overlayCard2 --------------- $/
+
+.overlayCard2 {
+  $clr-primary: #013d4a;
+  $transition: 0.5s ease-in-out;
+
+  background-color: rgb(136, 194, 236);
+
+  &__card {
+    position: relative;
+    background: #fff;
+    transition: $transition;
+    padding: 2rem;
+
+    &:hover {
+      box-shadow: 0 3rem 5rem rgba(0, 0, 0, 0.2);
+    }
+
+    &-part {
+      @include pseudo;
+      @include flex;
+    }
+
+    &-content {
+      padding: 2rem;
+      text-align: center;
+      color: $clr-primary;
+    }
+
+    &-title {
+      margin-top: 5rem;
+    }
+
+    &-para {
+      text-align: left;
+    }
+
+    &-link {
+      margin-top: 2rem;
+      padding: 0.5rem 1rem;
+      color: $clr-primary;
+      border: 2px solid $clr-primary;
+      font-weight: bold;
+      transition: 0.3s ease-in-out;
+      cursor: pointer;
+
+      &:hover {
+        color: #fff;
+        background-color: $clr-primary;
+      }
+    }
+
+    &-cover {
+      background-color: $clr-primary;
+      transition: $transition;
+
+      &__title {
+        font-size: 10rem;
+        color: #fff;
+        margin-bottom: 0;
+        transition: $transition;
+      }
+    }
+
+    &:hover &-cover {
+      height: 7rem;
+      width: 7rem;
+      border-radius: 50%;
+      top: 2rem;
+      left: 50%;
+      transform: translateX(-50%);
+      background-color: #fff;
+      border: 2px solid $clr-primary;
+
+      &__title {
+        font-size: 2.4rem;
+        color: $clr-primary;
+      }
+    }
+  }
+}
+
+//$ --------------- End Of overlayCard2 --------------- $/

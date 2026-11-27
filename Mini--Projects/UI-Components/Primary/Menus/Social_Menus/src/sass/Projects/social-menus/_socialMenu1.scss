@@ -1,0 +1,64 @@
+@use "../../Abstracts" as *;
+
+//$ --------------- socialMenu1 --------------- $//
+
+.socialMenu1 {
+  $clr-primary: #10ac84;
+  --li-size: 8rem;
+
+  .bg {
+    background-color: #f1f1f1;
+  }
+
+  li {
+    background-color: #fff;
+    color: $clr-primary;
+    position: relative;
+    border-radius: 25%;
+    box-shadow: 0 5px 15px -5px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+
+    &::before {
+      content: "";
+      position: absolute;
+      width: 140%;
+      height: 130%;
+      background-color: $clr-primary;
+      left: -110%;
+      top: 90%;
+      transform: rotate(45deg);
+    }
+
+    &:hover i {
+      transform: scale(1.15);
+      color: #fff;
+    }
+
+    &:hover::before {
+      animation: overlay 0.7s 1 ease forwards;
+    }
+  }
+
+  i {
+    transition: 0.4s ease;
+  }
+
+  @keyframes overlay {
+    0% {
+      left: -110%;
+      top: 90%;
+    }
+
+    50% {
+      left: 15%;
+      top: -35%;
+    }
+
+    100% {
+      left: -10%;
+      top: -10%;
+    }
+  }
+}
+
+//$ --------------- End Of socialMenu1 --------------- $//

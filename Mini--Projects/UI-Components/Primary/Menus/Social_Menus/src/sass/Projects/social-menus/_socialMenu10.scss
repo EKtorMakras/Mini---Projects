@@ -1,0 +1,139 @@
+@use "sass:color";
+@use "../../Abstracts" as *;
+
+//$ --------------- socialMenu10 --------------- $//
+
+.socialMenu10 {
+  $clr-bg: #222;
+
+  $transition-duration: 0.5s;
+  $transition: all $transition-duration ease-in-out 0.1s;
+
+  --li-size: 10rem;
+
+  @mixin inherit {
+    font: inherit;
+    color: inherit;
+  }
+
+  min-height: 60rem;
+
+  .bg {
+    background-color: $clr-bg;
+    max-width: 80%;
+    width: 80%;
+    color: #fff;
+  }
+
+  ul {
+    gap: 0;
+    background-color: #333;
+    width: 50%;
+    min-width: 60rem;
+    max-width: 80rem;
+    overflow: hidden;
+    height: 70%;
+    justify-content: start;
+  }
+
+  li {
+    background-color: #444;
+    border-right: 1px solid #333;
+    height: 100%;
+    transition: $transition;
+    justify-content: start;
+
+    &:hover {
+      width: calc(var(--li-size) * 4);
+
+      .content {
+        opacity: 1;
+        visibility: visible;
+      }
+    }
+
+    @each $name, $color in $social-colors {
+      &.#{$name}:hover {
+        .social {
+          background-color: $color;
+        }
+      }
+    }
+  }
+
+  a {
+    @include inherit();
+  }
+
+  h4 {
+    @include inherit();
+    font-size: 3rem;
+    margin-bottom: 10px;
+  }
+
+  p {
+    @include inherit();
+    font-size: 2rem;
+  }
+
+  i {
+    color: inherit;
+  }
+
+  .social {
+    @include flex;
+    height: 100%;
+    width: var(--li-size);
+    flex-shrink: 0;
+    transition: $transition;
+    transition-delay: 0s;
+  }
+
+  .content {
+    background-color: #fff;
+    height: 100%;
+    color: #333;
+    padding: 2rem;
+    visibility: hidden;
+    opacity: 0;
+    transition: $transition;
+  }
+
+  @include media-max(976px) {
+    .bg {
+      overflow: hidden;
+    }
+
+    ul {
+      flex-direction: column;
+      justify-content: start;
+      align-items: start;
+      height: 80%;
+      flex-wrap: nowrap;
+    }
+
+    li {
+      width: 100%;
+      height: calc(var(--li-size) * 3);
+      border-right: none;
+      border-bottom: 4px solid #222;
+
+      @each $name, $color in $social-colors {
+        &.#{$name} {
+          .social {
+            background-color: $color;
+          }
+        }
+      }
+    }
+
+    .content {
+      visibility: visible;
+      opacity: 1;
+      background-color: #333;
+      color: #fff;
+    }
+  }
+}
+
+//$ --------------- End Of socialMenu10 --------------- $//

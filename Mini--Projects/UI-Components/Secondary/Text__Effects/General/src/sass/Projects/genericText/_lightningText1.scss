@@ -1,0 +1,53 @@
+@use "../../Abstracts" as *;
+
+//$ --------------- lightningText1 --------------- $//
+
+.lightningText1 {
+  $clr-primary: #484848;
+  $clr-secondary: #fff900;
+
+  &:hover &__list li {
+    animation: lightningText1 1s linear infinite;
+
+    @for $i from 1 through 8 {
+      &:nth-child(#{$i}) {
+        animation-delay: calc(0.1s * #{$i});
+      }
+    }
+  }
+
+  .text-wrapper {
+    background-color: #042234;
+  }
+
+  &__list {
+    display: flex;
+
+    li {
+      color: $clr-primary;
+      font-size: 3.5rem;
+      letter-spacing: 10px;
+    }
+  }
+
+  @keyframes lightningText1 {
+    0% {
+      color: $clr-primary;
+      text-shadow: none;
+    }
+
+    80% {
+      color: $clr-primary;
+      text-shadow: none;
+    }
+
+    100% {
+      color: $clr-secondary;
+      text-shadow:
+        0 0 7px $clr-secondary,
+        0 0 50px #ff6c00;
+    }
+  }
+}
+
+//$ --------------- End of lightningText1 --------------- $//

@@ -1,0 +1,60 @@
+@use "../../01-Abstracts" as *;
+
+//$ --------------- borderEff2 --------------- $//
+
+@property --gradient-angle {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+
+.borderEff2 {
+  $clr-1: #052b2f;
+  $clr-2: #073438;
+  $clr-3: #0e4b50;
+  $clr-4: #2d8f85;
+  $clr-5: #637c54;
+
+  @keyframes rotation {
+    0% {
+      --gradient-angle: 0deg;
+    }
+    100% {
+      --gradient-angle: 360deg;
+    }
+  }
+
+  &__bg {
+    background-color: $clr-2;
+  }
+
+  &__wrapper {
+    position: relative;
+    display: inline-block;
+
+    &::before,
+    &::after {
+      content: "";
+      position: absolute;
+      inset: -0.5rem;
+      border-radius: 0.5rem;
+      background: conic-gradient(from var(--gradient-angle), $clr-3, $clr-4, $clr-5, $clr-3);
+      animation: rotation 12s linear infinite;
+    }
+
+    &::after {
+      filter: blur(3.5rem);
+    }
+  }
+
+  &__box {
+    height: 300px;
+    aspect-ratio: 1 / 1.5;
+    background-color: $clr-1;
+    border-radius: 0.5rem;
+    position: relative;
+    z-index: 2;
+  }
+}
+
+//$ --------------- End Of borderEff2 --------------- $//

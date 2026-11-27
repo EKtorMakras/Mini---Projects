@@ -1,0 +1,185 @@
+@use "sass:color";
+@use "../../Abstracts" as *;
+
+//$ --------------- overlappingForm1 --------------- $//
+
+.overlappingForm1 {
+  $clr-primary: #f36767;
+  $clr-secondary: #ec008c;
+  $gradient: linear-gradient(to left, $clr-primary, $clr-secondary);
+  $gradient-2: linear-gradient(to right, $clr-primary, $clr-secondary);
+
+  background-color: rgba(253, 216, 216, 0.766);
+
+  &__form-container {
+    justify-content: start;
+    position: relative;
+    max-width: 60rem;
+    margin-inline: auto;
+    width: 80%;
+    margin-inline: auto;
+    background-color: color(grey-light-9);
+    padding: 10rem 3rem 4rem;
+    box-shadow: 0 1px 1.5rem rgba(0, 0, 0, 0.1);
+    border-radius: 1rem;
+    z-index: 1;
+    position: relative;
+
+    @include respond(phone-big) {
+      justify-content: center;
+      background-color: #fff;
+    }
+
+    &::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 25rem;
+      background-image: $gradient;
+      border-bottom-right-radius: 100%;
+      border-bottom-left-radius: 100%;
+      z-index: -1;
+
+      @include respond(phone-big) {
+        height: 13rem;
+      }
+    }
+  }
+
+  &__form {
+    width: 100%;
+    background-color: #fff;
+    transform: translateX(8rem);
+    padding: 4rem 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 1px 1.5rem rgba(0, 0, 0, 0.1);
+
+    @include respond(phone-big) {
+      transform: translateX(0);
+      box-shadow: none;
+      margin-top: 4rem;
+    }
+
+    &-title {
+      color: color(grey-light-9);
+      font-size: 3.2rem;
+      position: absolute;
+      top: 3rem;
+      transform: translateX(8rem);
+
+      @include respond(phone-big) {
+        transform: translateX(0);
+      }
+    }
+
+    &-input-group {
+      width: 90%;
+      margin-inline: auto;
+      position: relative;
+      display: flex;
+      align-items: center;
+      gap: 1.3rem;
+      margin-bottom: 2rem;
+    }
+
+    &-input {
+      position: relative;
+      width: 100%;
+      padding: 1.2rem 0.3rem;
+      font-size: 1.8rem;
+      color: $clr-primary;
+
+      &-bar {
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        background-color: rgba(0, 0, 0, 0.1);
+        width: 100%;
+        height: 1px;
+
+        &::before {
+          content: "";
+          background-color: $clr-primary;
+          position: absolute;
+          left: 0;
+          bottom: 0;
+          width: 0;
+          height: 1.5px;
+          transition: 0.3s ease-in-out;
+        }
+      }
+
+      &:focus + &-bar::before {
+        width: 100%;
+      }
+
+      &::placeholder {
+        font-size: 1.4rem;
+        font-weight: 500;
+        color: color.adjust($clr-primary, $lightness: -5%, $space: hsl);
+      }
+    }
+
+    &-icon {
+      i {
+        color: $clr-primary;
+        font-size: 2rem;
+      }
+    }
+
+    &-btn {
+      margin-block: 3rem;
+      font-size: 2.2rem;
+      padding: 1rem 5rem;
+      background-image: $gradient;
+      color: #fff;
+      border: none;
+      outline: none;
+      border-radius: 6rem;
+      cursor: pointer;
+      transition: 0.5s ease-in-out;
+
+      &:hover,
+      &:focus {
+        background-image: $gradient-2;
+      }
+
+      &:focus {
+        box-shadow: 0 1px 1.5rem rgba(0, 0, 0, 0.1);
+      }
+    }
+
+    &-login {
+      &--link {
+        color: #a1a1a1;
+        font-size: 1.5rem;
+
+        span {
+          color: $clr-primary;
+          transition: 0.2s ease-out;
+
+          &:hover {
+            color: color.adjust($clr-primary, $lightness: -15%, $space: hsl);
+            text-decoration: underline;
+          }
+        }
+      }
+    }
+  }
+}
+
+//$ --------------- End Of overlappingForm1 --------------- $//
+
+//$ --------------- End Of transparentForm1 --------------- $//
+
+//$ --------------- End Of transparentForm1 --------------- $//
+
+//$ --------------- End Of transparentForm1 --------------- $//
+
+//$ --------------- transparentForm1 --------------- $//
+
+//$ --------------- transparentForm1 --------------- $//
+
+//$ --------------- transparentForm1 --------------- $//

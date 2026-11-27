@@ -1,0 +1,39 @@
+@use "../../Abstracts" as *;
+
+//$ --------------- verticalMenu2 --------------- $//
+
+.verticalMenu2 {
+  $clr-primary: #00ade1;
+  $clr-bg: #252839;
+
+  &__list {
+    background-color: $clr-bg;
+  }
+
+  &__link {
+    position: relative;
+    font-size: 4rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: transparent;
+    -webkit-text-stroke: 1px rgba(255, 255, 255, 0.5);
+    padding-inline: 0;
+
+    &::before {
+      content: attr(data-text);
+      position: absolute;
+      color: $clr-primary;
+      border-right: 8px solid $clr-primary;
+      -webkit-text-stroke: 1px $clr-primary;
+      width: 0;
+      overflow: hidden;
+      transition: 1s;
+    }
+
+    &:hover::before {
+      width: 100%;
+    }
+  }
+}
+
+//$ --------------- End Of verticalMenu2 --------------- $//

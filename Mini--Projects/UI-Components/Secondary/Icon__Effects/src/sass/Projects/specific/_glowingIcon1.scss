@@ -1,0 +1,59 @@
+@use "../../Abstracts" as *;
+
+//$ --------------- glowingIcon1 --------------- $//
+
+.glowingIcon1 {
+  &__bg {
+    background-color: #1b1b1b;
+  }
+
+  &__item-wrapper {
+    position: relative;
+  }
+
+  &__label {
+    position: relative;
+    cursor: pointer;
+  }
+
+  &__checkbox {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+  }
+
+  &__icon {
+    @include flex;
+    font-size: 4rem;
+    padding: 2.5rem;
+    background-color: var(--clr-grey-light-2);
+    border: 0.3rem solid transparent;
+    border-radius: 1rem;
+    transition: all 0.5s ease-in-out;
+
+    i {
+      color: #0044b1;
+      transition: all 0.5s ease-in-out;
+    }
+  }
+
+  &__checkbox:checked ~ &__icon {
+    background-color: #333;
+    border: 0.3rem solid #fff;
+    transform: scale(1.1);
+    box-shadow:
+      0 0 1rem #44f32180,
+      0 0 2rem #44f32180,
+      0 0 3rem #44f32180,
+      inset 0 0 1rem #44f32180;
+  }
+
+  &__checkbox:checked ~ &__icon i {
+    color: #fff;
+    text-shadow:
+      0 0 1rem #44f32180,
+      0 0 2rem #44f32180;
+  }
+}
+
+//$ --------------- End Of glowingIcon1 --------------- $//

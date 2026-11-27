@@ -1,0 +1,119 @@
+@use "sass:color";
+@use "../../01-Abstracts" as *;
+
+//$ --------------- progressStep2 --------------- $//
+
+.progressStep2 {
+  $clr-bg: #f5f5ff;
+  $clr-primary: #9c27b0;
+  $clr-line-border-empty: #bdbdbd;
+
+  $circle-size: 8rem;
+  $transition: 0.4s ease;
+
+  $icon-colors: (
+    "html": #ff5773,
+    "css": #264de4,
+    "js": #f7e018,
+    "react": #61dbfb,
+  );
+
+  .bg {
+    background-color: $clr-bg;
+    flex-direction: column;
+    gap: 5rem;
+  }
+
+  &__progress {
+    &-container {
+      @include flex($justify: space-between);
+      column-gap: 10rem;
+      width: 100%;
+      max-width: 80rem;
+      position: relative;
+      isolation: isolate;
+
+      &::before {
+        content: "";
+        background-color: $clr-line-border-empty;
+        position: absolute;
+        top: 50%;
+        left: 0;
+        transform: translateY(-50%);
+        height: 4px;
+        width: 100%;
+        z-index: -1;
+        transition: 0.4s ease;
+      }
+
+      .progress {
+        position: absolute;
+        background-color: $clr-primary;
+        top: 50%;
+        left: 0;
+        transform: translateY(-50%);
+        height: 4px;
+        width: 0;
+        z-index: -1;
+        transition: $transition;
+      }
+    }
+  }
+
+  &__circle {
+    @include flex;
+    background-color: #fff;
+    color: #999;
+    border: 3px solid $clr-line-border-empty;
+    border-radius: 50%;
+    width: $circle-size;
+    height: $circle-size;
+    transition: $transition;
+
+    @each $name, $color in $icon-colors {
+      &.#{$name} {
+        i {
+          color: $color; // Adjust the icon color if necessary
+        }
+      }
+    }
+
+    &.active {
+      border-color: $clr-primary;
+    }
+
+    i {
+      font-size: 4rem;
+    }
+  }
+
+  &__btns {
+    @include flex($gap: 3rem);
+  }
+
+  &__btn {
+    background-color: $clr-primary;
+    color: #fff;
+    border-radius: 6px;
+    border: 0;
+    outline: 0;
+    padding: 0.5rem 2rem;
+    transition: $transition;
+    @include focus-state($clr-primary);
+
+    &:disabled {
+      background-color: $clr-line-border-empty;
+      cursor: not-allowed;
+    }
+
+    &:hover:not(:disabled) {
+      background-color: color.adjust($clr-primary, $lightness: -8%, $space: hsl);
+    }
+
+    &:active {
+      transform: scale(0.95);
+    }
+  }
+}
+
+//$ --------------- End Of progressStep2 --------------- $//

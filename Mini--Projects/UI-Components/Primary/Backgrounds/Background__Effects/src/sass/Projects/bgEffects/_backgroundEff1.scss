@@ -1,0 +1,27 @@
+@use "../../Abstracts" as *;
+
+//$ --------------- backgroundEff1 --------------- $//
+
+.backgroundEff1 {
+  &:hover &__bg {
+    animation: animated-pattern 8s linear infinite;
+  }
+
+  &__bg {
+    @include darkenOverlay;
+    background: url(~/images/bg.png);
+    background-position: 0 0;
+  }
+
+  @keyframes animated-pattern {
+    from {
+      background-position: 0 0;
+    }
+
+    to {
+      background-position: 0 100%;
+    }
+  }
+}
+
+//$ --------------- End Of backgroundEff1 --------------- $//

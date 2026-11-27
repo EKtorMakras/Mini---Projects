@@ -1,0 +1,33 @@
+@use "../../Abstracts" as *;
+
+//$ --------------- clippedCard2 --------------- $//
+
+.clippedCard2 {
+  $clr-primary: #c7ecee;
+
+  &__box {
+    background-color: $clr-primary;
+    padding: 3rem 8rem 3rem 4rem;
+    border-radius: 10px;
+    transition: $transition;
+    clip-path: circle(13.7% at 73% 29%);
+
+    &:hover {
+      clip-path: circle(70.7% at 50% 50%);
+    }
+    &:hover &-text {
+      opacity: 1;
+    }
+
+    &-title {
+      text-align: left;
+    }
+
+    &-text {
+      opacity: 0;
+      transition: $transition;
+    }
+  }
+}
+
+//$ --------------- End Of clippedCard2 --------------- $//

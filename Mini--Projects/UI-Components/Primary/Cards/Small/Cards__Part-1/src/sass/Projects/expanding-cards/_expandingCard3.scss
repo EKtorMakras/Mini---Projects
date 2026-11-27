@@ -1,0 +1,87 @@
+@use "sass:color";
+@use "../../Abstracts" as *;
+
+//$ --------------- expandingCard3 --------------- $/
+
+.expandingCard3 {
+  background-color: rgb(88, 88, 88);
+  padding: 2rem 4rem 4rem;
+  $transition: 0.5s ease-in-out;
+  $clr-primary: #ff0057;
+
+  .project-title {
+    color: var(--clr-grey-light-8);
+  }
+
+  &__card {
+    position: relative;
+    padding: 2rem;
+
+    &:hover &--part-1 {
+      transform: translateY(0);
+      background: $clr-primary;
+    }
+
+    &:hover &--part-2 {
+      transform: translateY(0);
+    }
+
+    &:hover &-img,
+    &:hover &-img-title {
+      opacity: 1;
+    }
+
+    &--part-1 {
+      position: relative;
+      @include flex(column, center, center);
+      gap: 2rem;
+      transition: $transition;
+      background-color: rgb(52, 52, 52);
+      padding: 2rem 0;
+      transform: translateY(50%);
+      height: 51%;
+      z-index: 1;
+    }
+
+    &--part-2 {
+      position: relative;
+      @include flex(column, center, center);
+      background-color: var(--clr-grey-light-6);
+      padding: 3rem 4rem;
+      box-shadow: 0 2rem 5rem rgba(0, 0, 0, 0.6);
+      transition: $transition;
+      transform: translateY(-50%);
+      height: 50%;
+    }
+
+    &-img {
+      opacity: 0.2;
+      transition: $transition;
+
+      &-title {
+        color: #fff;
+        font-weight: 100;
+        opacity: 0.2;
+        transition: $transition;
+      }
+    }
+
+    &-para {
+      color: #4b4b4b;
+    }
+
+    &-link {
+      padding: 1rem 1.8rem;
+      background-color: $clr-primary;
+      color: #fff;
+      border-radius: 12px;
+      margin-top: 2rem;
+
+      &:hover {
+        background-color: color.adjust($clr-primary, $lightness: -15%, $space: hsl);
+      }
+    }
+  }
+}
+
+//$ --------------- End Of expandingCard3 --------------- $/

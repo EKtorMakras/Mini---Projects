@@ -1,0 +1,42 @@
+@use "../../Abstracts" as *;
+
+//$ --------------- menu5 --------------- $//
+
+.menu5 {
+  &__list {
+    padding: 0;
+    background-color: #d5b8b8;
+
+    &-container {
+      background-color: #d5b8b8;
+      padding: 3rem 1rem;
+    }
+  }
+
+  &__link {
+    @include pseudo;
+
+    &::before {
+      background-color: #d13a3a;
+      transition: $transition;
+      z-index: -1;
+      transform: scale(0);
+    }
+
+    &:hover {
+      color: var(--clr-grey-light-9);
+      transform: scale(1.1);
+    }
+
+    &:hover::before {
+      transform: scale(1);
+    }
+  }
+
+  &__list:hover &__link:not(:hover) {
+    opacity: 0.3;
+    filter: blur(1.5px);
+  }
+}
+
+//$ --------------- End Of menu5 --------------- $//

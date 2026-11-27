@@ -1,0 +1,67 @@
+@use "../../Abstracts" as *;
+
+//$ --------------- verticalMenu1 --------------- $//
+
+.verticalMenu1 {
+  $clr-primary: #a00000;
+  $clr-grey: #262626;
+  $padding: 0 20px;
+
+  &__item {
+    position: relative;
+    overflow: hidden;
+
+    &::before {
+      content: "";
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 100%;
+      height: 1px;
+      background-color: $clr-grey;
+      left: -100%;
+      transition: $transition;
+    }
+
+    &:hover::before {
+      left: 100%;
+    }
+  }
+
+  &__link {
+    text-transform: uppercase;
+    font-size: 5rem;
+    font-weight: bold;
+    padding: $padding;
+    color: transparent;
+    @include pseudo(before, attr(data-text));
+    @include pseudo(after, attr(data-text));
+
+    &:hover::before {
+      color: $clr-primary;
+      transform: translate(10px, -3px);
+    }
+
+    &:hover::after {
+      color: $clr-primary;
+      transform: translate(-10px, 3px);
+    }
+
+    &::before,
+    &::after {
+      padding: $padding;
+      transition-delay: 0.25s;
+      color: #262626;
+      transition: $transition;
+    }
+
+    &::before {
+      clip-path: polygon(0 0, 100% 0, 100% 50%, 0 50%);
+    }
+    &::after {
+      clip-path: polygon(0 50%, 100% 50%, 100% 100%, 0 100%);
+    }
+  }
+}
+
+//$ --------------- End Of verticalMenu1 --------------- $//

@@ -1,0 +1,41 @@
+@use "../../Abstracts" as *;
+
+//$ --------------- revealText1 --------------- $//
+
+.revealText1 {
+  $clr-bg: #0d0333;
+  $clr-text: #fff;
+
+  .text-wrapper {
+    background-color: $clr-bg;
+    color: $clr-text;
+  }
+
+  &__text {
+    position: relative;
+
+    &::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      width: 120%;
+      height: 100%;
+      background-color: $clr-bg;
+      animation: revealText1 8s linear infinite;
+    }
+  }
+
+  @keyframes revealText1 {
+    0% {
+      left: -20%;
+    }
+    50% {
+      left: 120%;
+    }
+    100% {
+      left: -20%;
+    }
+  }
+}
+
+//$ --------------- End of revealText1 --------------- $//

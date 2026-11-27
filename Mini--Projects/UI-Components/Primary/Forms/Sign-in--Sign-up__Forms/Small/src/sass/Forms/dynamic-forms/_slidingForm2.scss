@@ -1,0 +1,201 @@
+@use "sass:color";
+@use "../../Abstracts" as *;
+
+.slidingForm2 {
+  $clr-primary: #3ab19b;
+  $clr-primary-1: #3aaf9f;
+  $clr-secondary: #4cbf91;
+
+  $transition: 0.6s ease-in-out;
+
+  %btn {
+    border-radius: 3rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #fff;
+    padding: 1.8rem 5rem;
+    transition: $transition;
+  }
+
+  background-color: #eee;
+  font-family: "Montserrat", sans-serif;
+
+  &__form {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+    padding-top: 0;
+
+    &-container {
+    }
+
+    &-wrapper {
+      border-radius: 3rem;
+      box-shadow: 0 2rem 6rem rgba(0, 0, 0, 0.3);
+      width: 95%;
+      position: relative;
+      min-height: 65rem;
+      display: flex;
+      justify-content: space-between;
+      overflow: hidden;
+    }
+
+    &-center {
+      width: 58%;
+      height: 100%;
+      position: absolute;
+      right: 0;
+      top: 0;
+      transform: translateX(-100%);
+      transition: $transition;
+      @include center-flex;
+
+      @include respond(tablet-port) {
+        width: 100%;
+        transform: translateX(0);
+      }
+    }
+
+    &-overlay {
+      width: 100%;
+      height: 100%;
+      background-image: linear-gradient(to right, $clr-primary, $clr-secondary);
+      padding: 8rem 2rem 2rem;
+      position: relative;
+      z-index: 2;
+
+      &-wrapper {
+        width: 100%;
+        position: absolute;
+        left: 0;
+        top: 0;
+        height: 100%;
+        overflow: hidden;
+        transition: $transition;
+
+        @include respond(tablet-port) {
+          display: none;
+        }
+      }
+
+      &__banner {
+        position: absolute;
+        transform: translateX(-120%);
+        transition: $transition;
+      }
+
+      &__title {
+        color: var(--clr-grey-light-8);
+        font-weight: bold;
+        margin-bottom: 2rem;
+      }
+
+      &__para {
+        color: var(--clr-grey-light-8);
+        font-size: 1.8rem;
+        padding: 0 2rem;
+      }
+
+      &__btn {
+        @extend %btn;
+        position: absolute;
+        top: 60%;
+        left: 50%;
+        transform: translateX(-50%);
+        background-color: transparent;
+        border: 1px solid #fff;
+        white-space: nowrap;
+
+        &:hover {
+          background-image: linear-gradient(to right bottom, rgba(0, 0, 0, 0.025), rgba(0, 0, 0, 0.025));
+        }
+      }
+    }
+
+    &-title {
+      color: $clr-primary-1;
+      font-size: 5rem;
+    }
+
+    &-social {
+      display: flex;
+      gap: 2rem;
+      justify-content: center;
+
+      &-item {
+      }
+
+      &-link {
+        color: #777;
+        background-color: transparent;
+        height: 5rem;
+        width: 5rem;
+        border-radius: 50%;
+        border: 1px solid #777;
+        @include center-flex;
+
+        &:hover {
+          color: $clr-primary;
+          border-color: $clr-primary;
+        }
+      }
+    }
+
+    &-para {
+      font-size: 1.6rem;
+    }
+
+    &-inputs {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+    }
+
+    &-input {
+      padding: 1.2rem 2rem 1.2rem 5rem;
+      background-color: #ddd;
+      border-radius: 0.5rem;
+      font-size: 1.6rem;
+
+      &-group {
+        position: relative;
+        display: flex;
+        align-items: center;
+      }
+
+      &-icon {
+        position: absolute;
+        left: 1rem;
+        color: #555;
+      }
+    }
+
+    &-btn-submit {
+      @extend %btn;
+      background-color: $clr-primary-1;
+
+      &:hover {
+        background-color: color.adjust($clr-primary-1, $lightness: -5%, $space: hsl);
+      }
+
+      &-wrapper {
+        margin-top: 2rem;
+      }
+    }
+
+    //% *** Animation *** //
+    &-container.active &-overlay-wrapper {
+      width: 40%;
+    }
+
+    &-container.active &-overlay__banner {
+      transform: translateX(-10px);
+    }
+
+    &-container.active &-center {
+      transform: translateX(0);
+    }
+  }
+}
+
+//$ --------------- End of slidingForm2 --------------- $//

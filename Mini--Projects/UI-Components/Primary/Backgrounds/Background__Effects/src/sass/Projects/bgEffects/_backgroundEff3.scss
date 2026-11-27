@@ -1,0 +1,64 @@
+@use "../../Abstracts" as *;
+
+//$ --------------- backgroundEff3 --------------- $//
+
+.backgroundEff3 {
+  &:hover .box {
+    animation: backgroundEff3 8s infinite ease-in;
+
+    @for $i from 1 through 8 {
+      &:nth-child(#{$i}) {
+        top: calc(10% * #{$i} * 1.1);
+        left: calc(5% * #{$i} * 2);
+        animation-delay: calc(0.1s * #{$i} * 8);
+      }
+    }
+  }
+
+  &__bg {
+    background-color: #032353;
+    overflow: hidden;
+  }
+
+  .text {
+    @include center-pos;
+    width: 70%;
+    color: #fff;
+    font-size: 5rem;
+    text-transform: uppercase;
+    font-weight: 600;
+  }
+
+  .box {
+    position: absolute;
+    top: 80%;
+    left: 45%;
+    width: 10px;
+    height: 10px;
+    border: 1px solid #003298;
+    opacity: 0;
+
+    &:nth-child(even) {
+      border-color: red;
+    }
+  }
+
+  @keyframes backgroundEff3 {
+    0% {
+      transform: scale(1) rotate(0);
+      opacity: 0;
+    }
+
+    10% {
+      transform: scale(1) rotate(0);
+      opacity: 1;
+    }
+
+    100% {
+      transform: scale(20) rotate(960deg);
+      opacity: 0;
+    }
+  }
+}
+
+//$ --------------- End Of backgroundEff3 --------------- $//

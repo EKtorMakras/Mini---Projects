@@ -1,0 +1,34 @@
+@use "../../Abstracts" as *;
+
+//$ --------------- fillText1 --------------- $//
+
+.fillText1 {
+  .text-wrapper {
+    box-shadow: shadow(rg-2);
+  }
+
+  &__text {
+    color: rgb(196, 196, 196);
+    font-size: 10rem;
+    text-transform: uppercase;
+    position: relative;
+    font-weight: bold;
+
+    &::before {
+      content: attr(data-text);
+      position: absolute;
+      top: 0;
+      left: 0;
+      color: #676767;
+      transition: $transition;
+      width: 0;
+      overflow: hidden;
+    }
+
+    &:hover::before {
+      width: 100%;
+    }
+  }
+}
+
+//$ --------------- End Of fillText1 --------------- $//

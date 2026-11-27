@@ -1,0 +1,61 @@
+@use "../../Abstracts" as *;
+
+//$ --------------- socialMenu2 --------------- $//
+
+.socialMenu2 {
+  $clr-primary: #10ac84;
+  $size: 6rem;
+
+  // grid-column: 1/-1;
+
+  .bg {
+    background-color: #cee7ed;
+    width: 100%;
+  }
+
+  ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(#{$size * 2}, 100%), 1fr));
+    justify-items: center;
+  }
+
+  li {
+    display: block;
+    background-color: #fff;
+    width: $size;
+    height: $size;
+    border-radius: 50px;
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease-out;
+
+    &:hover {
+      width: $size * 3;
+
+      @each $name, $color in $social-colors {
+        &.#{$name} {
+          color: $color;
+        }
+      }
+    }
+  }
+
+  i {
+    display: inline-block;
+    text-align: center;
+    width: $size;
+    height: $size;
+    line-height: $size;
+    font-size: 2.3rem;
+    border-radius: 50%;
+    color: inherit;
+  }
+
+  &__text {
+    font-size: 2rem;
+    line-height: $size;
+    margin-left: 5px;
+    color: inherit;
+  }
+}
+
+//$ --------------- End Of socialMenu2 --------------- $//

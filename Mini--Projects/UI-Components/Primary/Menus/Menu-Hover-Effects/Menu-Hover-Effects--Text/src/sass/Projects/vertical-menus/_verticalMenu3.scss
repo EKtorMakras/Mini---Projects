@@ -1,0 +1,69 @@
+@use "../../Abstracts" as *;
+
+//$ --------------- verticalMenu3 --------------- $//
+
+.verticalMenu3 {
+  $clr-primary: #00ade1;
+  $clr-bg: #e0e3f5;
+
+  $bg-colors: (
+    "Home": #81ecec,
+    "About": #ff7675,
+    "Services": #55efc4,
+    "Team": #a29bfe,
+    "Contact": #fd79ae,
+  );
+
+  &__list {
+    background-color: $clr-bg;
+    isolation: isolate;
+    transition: 0.5s;
+    position: relative;
+
+    &:hover .verticalMenu3__link {
+      color: #0002;
+    }
+
+    @each $key, $color in $bg-colors {
+      &:has(.verticalMenu3__link[data-text="#{$key}"]:hover) {
+        background-color: $color;
+      }
+    }
+  }
+
+  &__link {
+    display: inline-flex;
+    font-size: 4.5rem;
+    font-weight: 700;
+    transition: 0.5s;
+    border-radius: 5px;
+    position: static;
+
+    &:hover {
+      color: #333 !important;
+      background-color: #f0f0f098;
+    }
+
+    &::before {
+      content: " ";
+      @include center-pos;
+      @include flex;
+      color: rgba(0, 0, 0, 0.3);
+      font-size: 9rem;
+      z-index: -1;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 500px;
+      opacity: 0;
+      transition: letter-spacing 0.5s;
+    }
+
+    &:hover::before {
+      content: attr(data-text);
+      opacity: 1;
+      letter-spacing: 10px;
+    }
+  }
+}
+
+//$ --------------- End Of verticalMenu3 --------------- $//

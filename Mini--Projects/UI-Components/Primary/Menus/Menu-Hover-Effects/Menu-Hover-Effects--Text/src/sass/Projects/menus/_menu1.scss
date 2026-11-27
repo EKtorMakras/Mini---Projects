@@ -1,0 +1,32 @@
+@use "../../Abstracts" as *;
+
+//$ --------------- menu1 --------------- $//
+
+.menu1 {
+  &__link {
+    @include pseudo;
+    @include pseudo(after);
+
+    &::before {
+      height: 2px;
+      background-color: var(--clr-grey-dark-3);
+      transform: scaleX(0);
+      transform-origin: left;
+    }
+
+    &::after {
+      height: 2px;
+      background-color: var(--clr-grey-dark-3);
+      transform: scaleX(0);
+      transform-origin: right;
+      top: 100%;
+    }
+
+    &:hover::before,
+    &:hover::after {
+      transform: scaleX(1);
+    }
+  }
+}
+
+//$ --------------- End Of menu1 --------------- $//
