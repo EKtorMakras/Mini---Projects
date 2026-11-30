@@ -1,0 +1,13 @@
+// Starting point for a new demo in this category. `pnpm new <category> <tag>` copies it
+// into <tag>/<tag>.scss and replaces `demoName` with the tag in camelCase.
+@use "@/sass/Abstracts/abstracts" as *;
+
+.demoName {
+  $clr-primary: #21ac99;
+
+  $transition: all 0.3s ease-in-out;
+
+  &__element {
+    transition: $transition;
+  }
+}

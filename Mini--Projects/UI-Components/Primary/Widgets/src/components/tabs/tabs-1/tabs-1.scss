@@ -1,0 +1,80 @@
+@use "@/sass/Abstracts/abstracts" as *;
+
+.tabs1 {
+  $clr-surface: #dfd3c3;
+  $clr-btn: #7d6e83;
+  $clr-btn-text: #e4cced;
+  $clr-hover: #d0b8a8;
+  $radius: 0.8rem;
+
+  .bg {
+    background-color: #f8ede3;
+  }
+
+  &__tabs {
+    width: 100%;
+    display: grid;
+    grid-template-rows: auto 1fr;
+    gap: 2rem;
+    background-color: $clr-surface;
+    border-radius: $radius;
+  }
+
+  &__btns {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 1fr;
+  }
+
+  &__btn {
+    padding: 1rem 0;
+    border: 0;
+    background-color: $clr-btn;
+    color: $clr-btn-text;
+    font: inherit;
+    letter-spacing: 1.5px;
+    cursor: pointer;
+    transition: all 0.4s ease-out;
+
+    &[aria-selected="true"] {
+      background-color: $clr-surface;
+      color: $clr-btn;
+    }
+
+    &:hover:not([aria-selected="true"]) {
+      background-color: $clr-hover;
+      color: $clr-btn;
+    }
+
+    &:first-child {
+      border-top-left-radius: $radius;
+    }
+
+    &:last-child {
+      border-top-right-radius: $radius;
+    }
+
+    &:focus-visible {
+      outline: 2px solid $clr-btn;
+      outline-offset: -4px;
+    }
+  }
+
+  &__content {
+    padding: 0 2rem 2rem;
+  }
+
+  &__step {
+    h3 {
+      color: #757575;
+      font-size: 1.6rem;
+    }
+
+    p {
+      margin-bottom: 0;
+      color: #483b4c;
+      font-size: 1.3rem;
+      letter-spacing: 1px;
+    }
+  }
+}

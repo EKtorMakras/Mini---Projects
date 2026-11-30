@@ -180,7 +180,7 @@ body {
   }
 }
 .nav-bars:hover {
-  color: #0c4b78;
+  color: rgb(4.8087431694%, 29.4181935069%, 46.955962713%);
 }
 .nav-header {
   display: flex;
@@ -235,4 +235,4 @@ body {
 
 .show-menu {
   height: 15rem;
-}/*# sourceMappingURL=style.css.map */
+}

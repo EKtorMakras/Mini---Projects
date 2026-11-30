@@ -204,7 +204,7 @@ p {
   display: none;
 }
 .question__icon:hover {
-  color: #7ba428;
+  color: rgb(48.3137254902%, 64.3137254902%, 15.6862745098%);
 }
 .question__text {
   display: none;
@@ -217,4 +217,4 @@ p {
 }
 .question__text-para {
   font-size: 1.2rem;
-}/*# sourceMappingURL=style.css.map */
+}

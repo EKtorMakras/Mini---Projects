@@ -210,7 +210,7 @@ $max-width: em(1600);
 
 // Bg-Image
 @mixin bg-image($image) {
-  background-image: url(~/img/#{$image});
+  background-image: url(/img/#{$image});
   background-size: cover;
   background-position: center center;
   background-repeat: no-repeat;

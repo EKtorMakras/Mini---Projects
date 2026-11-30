@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>JS Mini Projects</title>
+        <script>
+            // Apply the stored theme before first paint (no light/dark flash).
+            try {
+                const stored = localStorage.getItem("playground-theme");
+                const prefersDark = window.matchMedia(
+                    "(prefers-color-scheme: dark)",
+                ).matches;
+                document.documentElement.dataset.theme =
+                    stored || (prefersDark ? "dark" : "light");
+            } catch {
+                document.documentElement.dataset.theme = "light";
+            }
+        </script>
+    </head>
+    <body>
+        <div class="page">
+            <header class="hero">
+                <div class="hero__bar">
+                    <span class="hero__logo">{ }</span>
+                    <button
+                        id="theme-toggle"
+                        class="icon-btn"
+                        type="button"
+                        aria-label="Toggle light/dark theme"
+                    ></button>
+                </div>
+                <h1 class="hero__title">
+                    <span id="playground-name"></span>
+                    <span id="playground-title" class="gradient-text"
+                        >Playground</span
+                    >
+                </h1>
+                <p id="subtitle" class="hero__subtitle"></p>
+
+                <label class="search">
+                    <span id="search-icon" class="search__icon"></span>
+                    <input
+                        id="search"
+                        type="search"
+                        placeholder="Search topics or tags…"
+                        autocomplete="off"
+                    />
+                    <kbd>Ctrl K</kbd>
+                </label>
+
+                <div id="filters" class="chips"></div>
+                <p id="count" class="count"></p>
+            </header>
+            <main id="app"></main>
+        </div>
+        <script type="module" src="/src/main.js"></script>
+    </body>
+</html>

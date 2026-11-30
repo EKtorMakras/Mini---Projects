@@ -1,0 +1,34 @@
+@use "@/sass/Abstracts/abstracts" as *;
+
+//$ --------------- menu12 --------------- $//
+
+.menu12 {
+  &__list {
+    background-color: #8cffe0ca;
+    column-gap: 0;
+  }
+
+  &__link {
+    color: var(--clr-grey-dark-2);
+    @include pseudo;
+    padding-inline: 2.2rem;
+    z-index: 1;
+
+    &::before {
+      background-color: #c5c5c5b6;
+      transform: scaleX(0);
+      transform-origin: right;
+      transition: transform 0.5s ease-in-out;
+      z-index: -1;
+    }
+
+    &:hover::before {
+      transform: scale(1);
+      transform-origin: left;
+    }
+  }
+}
+
+//$ --------------- End Of menu12 --------------- $//
+
+//$ --------------- End Of menu13 --------------- $//

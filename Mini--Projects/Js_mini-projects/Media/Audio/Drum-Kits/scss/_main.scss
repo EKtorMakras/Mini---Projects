@@ -1,0 +1,63 @@
+@use "01-Abstracts/" as *;
+
+body {
+  background-image: linear-gradient(to right bottom, getColor(slate-50), getColor(purple-400));
+}
+
+.drumkits {
+  gap: 5rem;
+
+  &__btns {
+    @include flex($gap: 4rem);
+    flex-wrap: wrap;
+  }
+
+  &__btn {
+    @include darkenOverlay($radius: var(--radius-3));
+    padding: 6rem 10rem;
+    font-size: 4rem;
+    font-weight: fw(semibold);
+    text-transform: capitalize;
+    box-shadow: shadow(lg-3);
+    border-radius: var(--radius-3);
+    background-position: center top;
+    color: #fff;
+    font-family: cursive;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+    transition: $transition;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    &:hover::after {
+      opacity: 0.05;
+    }
+
+    &:active {
+      background-size: 125%;
+    }
+  }
+}
+
+// -------------------------------------------- Comments --------------------------------------------------- //
+
+//* ***************************************   Comment  *************************************** //
+//* ***************************************  End Of Comment  *************************************** //
+
+//& ********************************  Comment  ******************************** //
+//& ********************************  End Of Comment  ******************************** //
+
+//$ *******************  Comment  ******************* $//
+//$ *******************  End Of Comment  ******************* $//
+
+//% ***************  Comment  *************** //
+//% ***************  End Of Comment  *************** //
+
+//@ ************  Comment  ************ //
+//@ ************  End Of Comment  ************ //
+
+//# ********  Comment  ******** //
+//# ********  End Of Comment  ******** //
+
+//^ *****  Comment  ***** //
+//^ *****  End Of Comment  ***** //

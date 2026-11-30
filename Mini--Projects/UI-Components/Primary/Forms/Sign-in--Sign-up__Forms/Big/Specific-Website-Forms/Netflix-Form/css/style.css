@@ -222,7 +222,7 @@ h4 {
   font-size: calc(1.1rem + 0.2vw);
 }
 .netflixForm__form-container {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url(../images/netflix-library-photo-scaled-1.jpg);
+  background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url(../assets/netflix-library-photo-scaled-1.jpg);
   background-size: cover;
   display: flex;
   flex-direction: row;
@@ -315,7 +315,7 @@ h4 {
   margin-bottom: 3rem;
 }
 .netflixForm__form-submit:hover {
-  background-color: #a5060e;
+  background-color: rgb(64.7871148459%, 2.5462184874%, 5.6582633053%);
 }
 .netflixForm__form-actions {
   display: flex;
@@ -334,7 +334,7 @@ h4 {
   font-size: calc(1.2rem + 0.3vw);
 }
 .netflixForm__form-actions--help a:hover {
-  color: #737373;
+  color: rgb(44.9019607843%, 44.9019607843%, 44.9019607843%);
 }
 .netflixForm__bottom-content {
   display: flex;
@@ -357,5 +357,5 @@ h4 {
   transition: all 0.3s ease-in-out;
 }
 .netflixForm__bottom-content--new-user span:hover {
-  color: #9ebedf;
-}/*# sourceMappingURL=style.css.map */
+  color: rgb(61.7647058824%, 74.5098039216%, 87.2549019608%);
+}

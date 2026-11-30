@@ -1,0 +1,27 @@
+@use "@/sass/Abstracts/abstracts" as *;
+
+.example1 {
+  $clr-primary: #21ac99;
+  $clr-text: #fff;
+
+  &__btn {
+    padding: 1rem 2rem;
+    border: 2px solid $clr-primary;
+    border-radius: 0.5rem;
+    background: transparent;
+    color: $clr-primary;
+    font: inherit;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+
+    &[aria-pressed="true"] {
+      background-color: $clr-primary;
+      color: $clr-text;
+    }
+
+    &:focus-visible {
+      outline: 2px solid $clr-primary;
+      outline-offset: 3px;
+    }
+  }
+}

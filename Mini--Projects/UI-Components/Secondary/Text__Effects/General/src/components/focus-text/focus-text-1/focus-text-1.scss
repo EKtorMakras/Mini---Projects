@@ -1,0 +1,48 @@
+@use "@/sass/Abstracts/abstracts" as *;
+
+//$ --------------- focusText1 --------------- $//
+
+.focusText1 {
+  $clr-text: #fff;
+  $blur: 5px;
+
+  min-height: 60rem;
+
+  .text-wrapper {
+    position: relative;
+    color: $clr-text;
+    z-index: 1;
+
+    &::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: url("~/assets/focusText1.jpg");
+      background-size: cover;
+      filter: blur($blur);
+      z-index: -1;
+      transition: 2s;
+    }
+
+    &:hover::before {
+      filter: blur(0px);
+      background-position: 20% 70%;
+    }
+
+    &:hover .focusText1__text {
+      filter: blur($blur);
+      transform: scale(1.2);
+    }
+  }
+
+  &__text {
+    font-size: 12rem;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    text-shadow: 0 5px 25px rgba(0, 0, 0, 0.2);
+    font-weight: 800;
+    transition: 2s;
+  }
+}
+
+//$ --------------- End of focusText1 --------------- $//

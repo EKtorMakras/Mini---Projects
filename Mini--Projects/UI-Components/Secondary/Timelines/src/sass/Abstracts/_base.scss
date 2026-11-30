@@ -1,0 +1,48 @@
+@use "abstracts" as *;
+
+body {
+  overflow-x: hidden;
+  background-color: getColor(bg);
+  transition: all 0.3s ease-in-out;
+}
+
+ul {
+  list-style-type: none;
+}
+
+a {
+  display: inline-block;
+  text-decoration: none;
+  transition: $transition;
+}
+
+img,
+picture,
+svg,
+video {
+  max-width: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+input,
+textarea,
+select,
+button {
+  font: inherit;
+  color: inherit;
+  border: none;
+  outline: none;
+}
+
+button,
+input[type="submit"] {
+  cursor: pointer;
+  transition: $transition;
+}
+
+// Retain a visible keyboard focus indicator after the control reset.
+:root :where(a, button, input, textarea, select, summary, [tabindex]):focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}

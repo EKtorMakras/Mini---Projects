@@ -1,0 +1,127 @@
+@use "sass:list";
+@use "@/sass/Abstracts/abstracts" as *;
+
+//$ --------------- sideMenu1--------------- $//
+.sideMenu1 {
+  $size: 7rem;
+  $transition: 0.5s ease;
+  $clr-primary: #223160;
+
+  $colors: (#e1422e, #f6bc02, #49a84c, #4c86f9, #461447);
+
+  .bg {
+    background-color: $clr-primary;
+    transition: $transition;
+  }
+
+  .nav {
+    position: relative;
+    border-radius: 35px;
+    width: $size;
+    height: 75%;
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.2);
+    background-color: #fff;
+  }
+
+  &__list {
+    @include flex(column);
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+  }
+
+  &__item {
+    position: relative;
+    width: $size;
+    height: $size;
+    z-index: 1;
+
+    &.active .sideMenu1__icon {
+      color: #fff;
+    }
+
+    @for $i from 1 through 5 {
+      &:nth-child(#{$i}).active ~ .sideMenu1__indicator {
+        transform: translateY($size * ($i - 1));
+
+        &::before {
+          background-color: list.nth($colors, $i);
+        }
+      }
+    }
+  }
+
+  &__link {
+    @include flex;
+    width: 100%;
+    color: #333;
+    font-weight: 500;
+
+    &:hover .sideMenu1__title {
+      opacity: 1;
+      visibility: visible;
+      transform: translateX(-25px) translateY(-50%);
+
+      &::before {
+        background-color: #fff;
+        transform: rotate(45deg) translateY(-50%);
+      }
+    }
+  }
+
+  &__icon {
+    position: relative;
+    display: block;
+    line-height: calc($size + 5px);
+    text-align: center;
+
+    i {
+      font-size: 2.4rem;
+    }
+  }
+
+  &__title {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    left: 110px;
+    background-color: #fff;
+    padding: 5px 10px;
+    border-radius: 6px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    opacity: 0;
+    visibility: hidden;
+    transition: $transition;
+
+    &::before {
+      content: "";
+      position: absolute;
+      width: 12px;
+      height: 12px;
+      left: -8px;
+      top: 46%;
+      transition: $transition;
+    }
+  }
+
+  &__indicator {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: $size;
+    height: $size;
+    transition: $transition;
+
+    &::before {
+      content: "";
+      @include center-pos;
+      width: calc($size - 2rem);
+      height: calc($size - 2rem);
+      background-color: $clr-primary;
+      border-radius: 50%;
+      transition: $transition;
+    }
+  }
+}
+//$ --------------- End Of sideMenu1--------------- $//

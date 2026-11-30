@@ -261,13 +261,19 @@ a {
   transition: all 0.3s ease-in-out;
 }
 
-img, picture, svg, video {
+img,
+picture,
+svg,
+video {
   max-width: 100%;
   display: block;
   object-fit: cover;
 }
 
-input, textarea, select, button {
+input,
+textarea,
+select,
+button {
   font: inherit;
   color: inherit;
   border: none;
@@ -5132,22 +5138,27 @@ h4 {
   text-align: center;
 }
 
+.btn:focus-visible, .btn:link:focus-visible, .btn:visited:focus-visible {
+  outline: 3px solid transparent;
+  outline-offset: 4px;
+  box-shadow: 0 0 3px 2px #ffffff, 0 0 4px 4px hsl(173, 58%, 39%);
+}
 .btn, .btn:link, .btn:visited {
   padding: 1rem 2rem;
   color: #f9fafb;
   font-size: clamp(1.45rem, 1.2rem + 0.3vw, 1.8rem);
   background-color: hsl(173, 58%, 39%);
 }
-.btn:focus-visible, .btn:link:focus-visible, .btn:visited:focus-visible {
+.btn:hover, .btn:active, .btn:link:hover, .btn:link:active, .btn:visited:hover, .btn:visited:active {
+  background-color: hsl(173, 58%, 33%);
+  color: #f9fafb;
+}
+
+.btn-outlined:focus-visible, .btn-outlined:link:focus-visible, .btn-outlined:visited:focus-visible {
   outline: 3px solid transparent;
   outline-offset: 4px;
   box-shadow: 0 0 3px 2px #ffffff, 0 0 4px 4px hsl(173, 58%, 39%);
 }
-.btn:hover, .btn:active, .btn:link:hover, .btn:link:active, .btn:visited:hover, .btn:visited:active {
-  background-color: #23857a;
-  color: #f9fafb;
-}
-
 .btn-outlined, .btn-outlined:link, .btn-outlined:visited {
   padding: 1rem 2rem;
   color: #f9fafb;
@@ -5155,11 +5166,6 @@ h4 {
   background-color: #fff;
   border: 1px solid hsl(173, 58%, 39%);
   color: hsl(173, 58%, 39%);
-}
-.btn-outlined:focus-visible, .btn-outlined:link:focus-visible, .btn-outlined:visited:focus-visible {
-  outline: 3px solid transparent;
-  outline-offset: 4px;
-  box-shadow: 0 0 3px 2px #ffffff, 0 0 4px 4px hsl(173, 58%, 39%);
 }
 .btn-outlined:hover, .btn-outlined:active, .btn-outlined:link:hover, .btn-outlined:link:active, .btn-outlined:visited:hover, .btn-outlined:visited:active {
   background-color: hsl(173, 58%, 39%);
@@ -5230,16 +5236,13 @@ h4 {
   gap: 3rem;
 }
 
-.social-icon {
-  color: var(--clr-socials);
-  font-size: 1.8rem;
-  transition: all 0.3s ease-in-out;
-  cursor: pointer;
-}
 .social-icon:focus-visible {
   outline: 3px solid transparent;
   outline-offset: 4px;
   box-shadow: 0 0 3px 2px #ffffff, 0 0 4px 4px hsl(173, 58%, 39%);
+}
+.social-icon {
+  color: var(--clr-socials);
 }
 .social-icon--facebook:hover {
   color: var(--clr-facebook);
@@ -5258,6 +5261,11 @@ h4 {
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
+.social-icon {
+  font-size: 1.8rem;
+  transition: all 0.3s ease-in-out;
+  cursor: pointer;
+}
 .social-icon:hover {
   transform: scale(1.1);
 }
@@ -5271,14 +5279,6 @@ body {
   gap: 10rem;
   position: relative;
   isolation: isolate;
-  background-image: url("https://images.unsplash.com/photo-1467810563316-b5476525c0f9?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=1349&q=80");
-  background-repeat: no-repeat;
-  background-size: cover;
-  background-position: center center;
-  height: 100svh;
-  color: var(--clr-slate-50);
-  text-align: center;
-  overflow: hidden;
 }
 body::after {
   content: "";
@@ -5296,8 +5296,19 @@ body::after {
   backface-visibility: hidden;
   transition: all 0.3s ease-in-out;
 }
+body {
+  background-image: url("https://images.unsplash.com/photo-1467810563316-b5476525c0f9?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=1349&q=80");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center center;
+  height: 100svh;
+  color: var(--clr-slate-50);
+  text-align: center;
+  overflow: hidden;
+}
 
-h1, h2 {
+h1,
+h2 {
   margin: 0;
   color: inherit;
 }
@@ -5339,7 +5350,7 @@ small {
 }
 
 .newYearCelebration {
-  background: linear-gradient(90deg, #FF7F7F, #7F7F13, #7FCC7F, #7F7FFF, #9F7FFF, #FF7FFF);
+  background: linear-gradient(90deg, #ff7f7f, #7f7f13, #7fcc7f, #7f7fff, #9f7fff, #ff7fff);
   background-clip: text;
   color: transparent;
   animation: pulse 4s infinite;
@@ -5381,4 +5392,4 @@ small {
   border-radius: 50%;
   animation: explode 3s ease-out;
   box-shadow: 0 0 25px #b57625, 0 0 50px #b57625, 0 0 75px #b57625, 0 0 100px #b57625;
-}/*# sourceMappingURL=style.css.map */
+}

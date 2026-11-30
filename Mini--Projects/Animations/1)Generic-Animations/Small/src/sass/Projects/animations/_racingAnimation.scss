@@ -1,0 +1,44 @@
+@use "../../Abstracts/abstracts" as *;
+
+.racingAnimation {
+  min-height: 80rem;
+  margin-bottom: 5rem;
+
+  &:hover &__bg {
+    animation: racingAnimation 12s linear infinite;
+  }
+
+  &__bg {
+    background: url(~/images/racingAnimation/bg.jpg);
+    background-position: bottom left;
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+
+  &__img {
+    position: absolute;
+
+    &--car {
+      width: 23rem;
+      left: 25%;
+      bottom: -5rem;
+      z-index: 2;
+    }
+
+    &--motorbike {
+      width: 15rem;
+      left: 50%;
+      bottom: 5rem;
+    }
+  }
+
+  @keyframes racingAnimation {
+    from {
+      background-position: bottom left;
+    }
+
+    to {
+      background-position: bottom right;
+    }
+  }
+}

@@ -1,0 +1,51 @@
+@use "../../Abstracts/abstracts";
+
+.table1 {
+  $clr-primary: #087f5b;
+  $clr-secondary: #e6fcf5;
+  $clr-grey: #343a40;
+
+  &__container {
+    width: 100%;
+  }
+
+  table {
+    // border: 1px solid $clr-grey;
+    width: 70%;
+    @include abstracts.center-mar;
+    border-collapse: collapse;
+    box-shadow: abstracts.shadow(shadow-lg-2);
+
+    @include abstracts.media-min(900px) {
+      width: 85%;
+    }
+  }
+
+  thead th {
+    background-color: $clr-primary;
+    color: abstracts.color(grey-light-9);
+    width: 25%;
+  }
+
+  tbody {
+    th {
+      font-size: 1.8rem;
+      color: abstracts.color(grey-dark-2);
+    }
+
+    tr:nth-child(even) {
+      background-color: abstracts.color(grey-light-5);
+    }
+  }
+
+  th,
+  td {
+    // border: 1px solid $clr-grey;
+    border-collapse: collapse;
+    padding: 1.6rem 2.4rem;
+  }
+
+  td {
+    text-align: center;
+  }
+}

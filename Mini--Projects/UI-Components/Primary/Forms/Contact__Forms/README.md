@@ -15,3 +15,8 @@ pnpm preview
 Use `pnpm lint:fix` / `pnpm format` to apply fixes. Deploy the contents of `dist/`.
 The project's own demonstrations, selectors and assets are retained.
 Follow the repository [code style](../../../../../.claude/context/CODE_STYLE.md) and root `CLAUDE.md`.
+
+## Starter 2.0.0 (2026-11-30)
+
+This collection was an empty placeholder (lorem ipsum only). It was recreated from collection
+starter 2.0.0, so new demos are web components: run `pnpm new <category> <tag>`.

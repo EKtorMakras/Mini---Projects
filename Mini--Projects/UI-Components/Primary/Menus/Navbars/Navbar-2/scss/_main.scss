@@ -1,0 +1,140 @@
+@use "sass:color";
+@use "abstracts"as *;
+
+
+body {
+    background-color: #f1f5f8;
+}
+
+
+.nav {
+
+    &-main {
+        background-color: #fff;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, .1);
+
+
+        @include media-min(800px) {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 1.8rem 1.3rem;
+        }
+    }
+
+    &-bars {
+        font-size: 2rem;
+        color: var(--clr-primary);
+        cursor: pointer;
+        transition: $transition;
+
+        @include media-min(800px) {
+            display: none;
+        }
+
+        &:hover {
+            color: color.adjust(color(primary), $lightness: -10%);
+        }
+    }
+
+
+    &-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 3.2rem 1.8rem 3.2rem .5rem;
+
+        @include media-min(800px) {
+            padding: 0;
+        }
+    }
+
+
+    &-img {
+        margin-top: -10px;
+    }
+
+
+    &-list {
+        height: 0;
+        transition: all .4s ease-in-out;
+        overflow: hidden;
+
+
+        @include media-min(800px) {
+            display: flex;
+            gap: 2rem;
+            height: auto;
+        }
+    }
+
+
+    &-link {
+
+        color: var(--clr-grey-generic-1);
+        letter-spacing: 1.5px;
+        padding: .8rem 1.2rem;
+        transition: $transition;
+        display: block;
+
+        @include media-min(800px) {
+            font-size: 1.5rem;
+            padding: 0;
+        }
+
+        &:hover {
+            color: var(--clr-primary-dark);
+            background-color: var(--clr-primary-light-2);
+            padding-left: 1.7rem;
+
+            @include media-min(800px) {
+                padding: 0;
+                background-color: transparent;
+            }
+        }
+    }
+
+}
+
+
+.show-menu {
+    height: 15rem;
+}
+
+
+
+
+
+
+
+
+
+// -------------------------------------------- Comments --------------------------------------------------- //
+
+
+//* ***************************************   Comment  *************************************** //
+//* ***************************************  End Of Comment  *************************************** //
+
+
+//& ********************************  Comment  ******************************** //
+//& ********************************  End Of Comment  ******************************** //
+
+
+//$ *******************  Comment  ******************* $//
+//$ *******************  End Of Comment  ******************* $//
+
+
+//% ***************  Comment  *************** //
+//% ***************  End Of Comment  *************** //
+
+
+//@ ************  Comment  ************ //
+//@ ************  End Of Comment  ************ //
+
+
+//# ********  Comment  ******** //
+//# ********  End Of Comment  ******** //
+
+
+//^ *****  Comment  ***** //
+//^ *****  End Of Comment  ***** //

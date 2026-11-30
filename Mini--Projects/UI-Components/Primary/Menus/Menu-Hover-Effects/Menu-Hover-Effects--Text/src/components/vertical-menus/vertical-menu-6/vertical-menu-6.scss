@@ -1,0 +1,17 @@
+@use "@/sass/Abstracts/abstracts" as *;
+
+//$ --------------- verticalMenu6 --------------- $//
+
+.verticalMenu6 {
+  $clr-primary: #03f4f2;
+  $clr-bg: #a0e9be;
+
+  &__list {
+    background-color: $clr-bg;
+  }
+
+  &__link {
+  }
+}
+
+//$ --------------- End Of verticalMenu6 --------------- $//

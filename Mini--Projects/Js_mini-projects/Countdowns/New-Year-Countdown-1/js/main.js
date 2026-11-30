@@ -1,6 +1,4 @@
-import { dom } from './DOM.js';
-
-
+import { dom } from "./DOM.js";
 
 //  ================ Variables ================ //
 let timeout;
@@ -11,18 +9,15 @@ const hour = 60 * minute;
 const day = hour * 24;
 
 //  ================ Init ================ //
-document.addEventListener('DOMContentLoaded', initApp);
+document.addEventListener("DOMContentLoaded", initApp);
 
-
-function initApp() { 
+function initApp() {
   updateCountdown();
 }
 
-
-
 //  ================ Update ================ //
 
-function updateCountdown() { 
+function updateCountdown() {
   clearTimeout(timeout);
 
   // Current
@@ -36,7 +31,7 @@ function updateCountdown() {
   const futureTime = newYearDate.getTime();
 
   const timeDiff = futureTime - currentTime;
-  
+
   const days = Math.floor(timeDiff / day);
   const hours = Math.floor((timeDiff % day) / hour);
   const minutes = Math.floor((timeDiff % hour) / minute);

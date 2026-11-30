@@ -1,0 +1,58 @@
+@use "@/sass/Abstracts/abstracts" as *;
+
+//$ --------------- socialMenu3 --------------- $//
+
+.socialMenu3 {
+  $clr-bg: #262626;
+  --li-size: 7rem;
+
+  .bg {
+    background-color: $clr-bg;
+  }
+
+  li {
+    background-color: #fff;
+    border-radius: 50%;
+    z-index: 1;
+
+    &::before {
+      content: "";
+      position: absolute;
+      top: 100%;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      transition: 0.5s;
+      z-index: 2;
+    }
+
+    &:hover::before {
+      top: 0;
+      transition: 0.5s;
+    }
+
+    &:hover {
+      @each $name, $color in $social-colors {
+        &.#{$name} {
+          &::before {
+            background-color: $color;
+          }
+        }
+      }
+    }
+
+    &:hover i {
+      transform: rotateY(360deg);
+      transition: 0.5s;
+      color: #fff;
+    }
+  }
+
+  i {
+    color: $clr-bg;
+    position: relative;
+    z-index: 3;
+  }
+}
+
+//$ --------------- End Of socialMenu3 --------------- $//

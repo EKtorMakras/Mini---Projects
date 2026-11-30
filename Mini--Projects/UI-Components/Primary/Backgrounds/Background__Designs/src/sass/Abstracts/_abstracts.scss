@@ -1,0 +1,7 @@
+// Tokens only: functions, variables, themes, media queries and mixins. Emits no CSS,
+// so every component stylesheet can `@use "@/sass/Abstracts/abstracts" as *;`.
+@forward "functions";
+@forward "variables";
+@forward "themes";
+@forward "media";
+@forward "mixins";

@@ -1,0 +1,12 @@
+@use "@/sass/Abstracts/abstracts" as *;
+
+.typewriter1 {
+  .project-bg {
+    background-color: color("rose-300");
+  }
+
+  &__text {
+    font-family: $ff-secondary;
+    color: color("slate-50");
+  }
+}

@@ -1,0 +1,5 @@
+// The custom element only wraps the demo markup. It adds no box of its own, so the demo
+// stays a direct child of whatever layout (flex, grid) the page puts the element in.
+:where([data-base-component]) {
+  display: contents;
+}

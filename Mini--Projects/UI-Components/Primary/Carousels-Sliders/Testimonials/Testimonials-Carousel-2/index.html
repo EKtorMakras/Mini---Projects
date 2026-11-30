@@ -1,79 +1,84 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <link
+      rel="stylesheet"
+      href="./css/style.css"
+    />
+    <title>Testimonials-Carousel-2</title>
+    <script
+      src="./js/main.js"
+      type="module"
+    ></script>
+  </head>
 
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="stylesheet" href="style.css" />
-  <title>Testimonials-Carousel-2</title>
-</head>
+  <body>
+    <section class="testimonials">
+      <h2 class="title">Testimonials</h2>
 
-<body>
+      <div class="content">
+        <!-- Slider -->
+        <div class="slider">
+          <!-- Slide 1 -->
+          <div class="slide active">
+            <p class="slide-para">
+              " Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto autem placeat natus iste aut inventore
+              voluptas nesciunt consectetur quod sint. "
+            </p>
+            <h3 class="slide-title">John</h3>
+          </div>
 
-  <section class="testimonials">
+          <!-- Slide 2 -->
+          <div class="slide">
+            <p class="slide-para">
+              " Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto autem placeat natus iste aut inventore
+              voluptas nesciunt consectetur quod sint. "
+            </p>
+            <h3 class="slide-title">Clint</h3>
+          </div>
 
-    <h2 class="title">Testimonials</h2>
-
-    <div class="content">
-
-      <!-- Slider -->
-      <div class="slider">
-        <!-- Slide 1 -->
-        <div class="slide active">
-          <p class="slide-para">
-            " Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto
-            autem placeat natus iste aut inventore voluptas nesciunt
-            consectetur quod sint. "
-          </p>
-          <h3 class="slide-title">
-            John
-          </h3>
+          <!-- Slide 3 -->
+          <div class="slide">
+            <p class="slide-para">
+              " Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto autem placeat natus iste aut inventore
+              voluptas nesciunt consectetur quod sint. "
+            </p>
+            <h3 class="slide-title">Stacia</h3>
+          </div>
         </div>
 
-        <!-- Slide 2 -->
-        <div class="slide">
-          <p class="slide-para">
-            " Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto
-            autem placeat natus iste aut inventore voluptas nesciunt
-            consectetur quod sint. "
-          </p>
-          <h3 class="slide-title">
-            Clint
-          </h3>
-        </div>
+        <!-- Indicator -->
+        <div class="indicator">
+          <img
+            src="./assets/testimonial-1.jpg"
+            alt="testimonial-1"
+            class="indicator-img active"
+            data-id="0"
+          />
 
-        <!-- Slide 3 -->
-        <div class="slide">
-          <p class="slide-para">
-            " Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto
-            autem placeat natus iste aut inventore voluptas nesciunt
-            consectetur quod sint. "
-          </p>
-          <h3 class="slide-title">
-            Stacia
-          </h3>
-        </div>
+          <img
+            src="./assets/testimonial-2.jpg"
+            alt="testimonial-2"
+            class="indicator-img"
+            data-id="1"
+          />
 
+          <img
+            src="./assets/testimonial-3.jpg"
+            alt="testimonial-3"
+            class="indicator-img"
+            data-id="2"
+          />
+        </div>
       </div>
+    </section>
 
-      <!-- Indicator -->
-      <div class="indicator">
-
-        <img src="img/testimonial-1.jpg" alt="testimonial-1" class="indicator-img active" data-id="0" />
-
-        <img src="img/testimonial-2.jpg" alt="testimonial-2" class="indicator-img" data-id="1" />
-
-        <img src="img/testimonial-3.jpg" alt="testimonial-3" class="indicator-img" data-id="2" />
-
-      </div>
-
-    </div>
-
-  </section>
-
-  <!-- ------------------------------- -->
-  <!-- JS File -->
-  <script src="app.js"></script>
-</body>
-
+    <!-- ------------------------------- -->
+    <!-- JS File -->
+  </body>
 </html>

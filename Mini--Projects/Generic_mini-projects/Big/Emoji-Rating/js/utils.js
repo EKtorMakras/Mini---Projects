@@ -249,7 +249,7 @@ export function setObjectLs(key, obj) {
 
 
 export function updateItemLs(key, property, value) {
-    var obj = getObjectLs(key);
+    const obj = getObjectLs(key);
 
     if (obj) {
      obj[property] = value;    

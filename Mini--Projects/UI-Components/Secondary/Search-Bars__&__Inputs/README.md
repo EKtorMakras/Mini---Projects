@@ -15,3 +15,9 @@ pnpm preview
 Use `pnpm lint:fix` / `pnpm format` to apply fixes. Deploy the contents of `dist/`.
 The project's own demonstrations, selectors and assets are retained.
 Follow the repository [code style](../../../../.claude/context/CODE_STYLE.md) and root `CLAUDE.md`.
+
+## Sass layout (2026-11-30)
+
+`src/sass/Abstracts/` holds the global Sass (`_abstracts.scss` = tokens only, `_index.scss`
+emits the global CSS). Demo styles live in `src/sass/Projects/<category>/_<demo>.scss`, one
+partial per demo. The compiled CSS is byte-identical to the previous layout.

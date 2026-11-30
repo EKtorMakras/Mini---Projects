@@ -135,16 +135,16 @@ h4 {
   --clr-grey-light-7: #e2e8f0;
   --clr-grey-light-8: #eaf1f8;
   --clr-grey-light-9: #f1f5f8;
-  --clr-primary: hsl(173deg, 58%, 39%);
-  --clr-primary-light-1: hsl(173deg, 38%, 78%);
-  --clr-primary-light-2: hsl(173deg, 37%, 73%);
-  --clr-primary-light-3: hsl(173deg, 37%, 58%);
-  --clr-primary-light-4: hsl(173deg, 39%, 49%);
-  --clr-primary-light-5: hsl(173deg, 47%, 44%);
-  --clr-primary-dark-1: hsl(173deg, 58%, 33%);
-  --clr-primary-dark-2: hsl(172deg, 57%, 27%);
-  --clr-primary-dark-3: hsl(172deg, 58%, 20%);
-  --clr-primary-dark-4: hsl(171deg, 58%, 14%);
+  --clr-primary: hsl(173, 58%, 39%);
+  --clr-primary-light-1: hsl(173, 38%, 78%);
+  --clr-primary-light-2: hsl(173, 37%, 73%);
+  --clr-primary-light-3: hsl(173, 37%, 58%);
+  --clr-primary-light-4: hsl(173, 39%, 49%);
+  --clr-primary-light-5: hsl(173, 47%, 44%);
+  --clr-primary-dark-1: hsl(173, 58%, 33%);
+  --clr-primary-dark-2: hsl(172, 57%, 27%);
+  --clr-primary-dark-3: hsl(172, 58%, 20%);
+  --clr-primary-dark-4: hsl(171, 58%, 14%);
 }
 
 .container {
@@ -250,4 +250,4 @@ body {
   100% {
     left: 0;
   }
-}/*# sourceMappingURL=style.css.map */
+}

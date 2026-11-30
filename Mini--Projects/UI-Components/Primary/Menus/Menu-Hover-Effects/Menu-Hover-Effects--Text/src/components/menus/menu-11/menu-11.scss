@@ -1,0 +1,55 @@
+@use "@/sass/Abstracts/abstracts" as *;
+
+//$ --------------- menu11 --------------- $//
+
+.menu11 {
+  &__list {
+    background-color: #6f6f6f;
+  }
+
+  &__link {
+    color: #c0e7e2;
+    @include pseudo;
+    z-index: 1;
+    overflow: hidden;
+
+    &::before {
+      height: 3px;
+      top: calc(50% - 1.5px);
+      left: -100%;
+      width: 100%;
+      background-color: #2195f3f2;
+    }
+
+    &:hover::before {
+      animation: animate 0.5s linear forwards;
+    }
+
+    &:hover {
+      color: var(--clr-grey-light-9);
+    }
+
+    @keyframes animate {
+      0% {
+        height: 3px;
+        top: calc(50% - 1.5px);
+        left: -100%;
+      }
+
+      50% {
+        height: 3px;
+        top: calc(50% - 1.5px);
+        left: 0;
+      }
+
+      100% {
+        height: 100%;
+        top: 0;
+        left: 0;
+        z-index: -1;
+      }
+    }
+  }
+}
+
+//$ --------------- End Of menu11 --------------- $//

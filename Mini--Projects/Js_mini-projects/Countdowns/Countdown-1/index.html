@@ -1,92 +1,80 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>Countdown</title>
 
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Countdown</title>
+    <!-- styles -->
+    <link
+      rel="stylesheet"
+      href="css/style.css"
+    />
+  </head>
 
-  <!-- styles -->
-  <link rel="stylesheet" href="styles.css" />
-</head>
+  <body>
+    <section class="section-center">
+      <!-- Image -->
+      <article class="gift-img">
+        <img
+          src="./assets/gift.jpeg"
+          alt=""
+        />
+      </article>
 
-<body>
+      <!-- Info -->
+      <article class="gift-info">
+        <h3>Old iphone giveaway</h3>
+        <h4 class="giveaway">give away ends on</h4>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium quaerat laborum cum, ut corporis incidunt
+          eos veritatis. Commodi reprehenderit fugiat, ullam recusandae mollitia non tempora accusantium, laudantium
+          assumenda ipsum fugit!
+        </p>
 
-  <section class="section-center">
+        <div class="deadline">
+          <!-- Days -->
+          <div class="deadline-format">
+            <div>
+              <h4 class="days">34</h4>
+              <span> days </span>
+            </div>
+          </div>
 
-    <!-- Image -->
-    <article class="gift-img">
-      <img src="./gift.jpeg" alt="">
-    </article>
+          <!-- Hours -->
+          <div class="deadline-format">
+            <div>
+              <h4 class="hours">34</h4>
+              <span> hours </span>
+            </div>
+          </div>
 
-    <!-- Info -->
-    <article class="gift-info">
-      <h3>Old iphone giveaway</h3>
-      <h4 class="giveaway">
-        give away ends on
-      </h4>
-      <p>
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium quaerat laborum cum, ut corporis incidunt
-        eos veritatis. Commodi reprehenderit fugiat, ullam recusandae mollitia non tempora accusantium, laudantium
-        assumenda ipsum fugit!
-      </p>
+          <!-- Minutes -->
+          <div class="deadline-format">
+            <div>
+              <h4 class="mins">34</h4>
+              <span> mins </span>
+            </div>
+          </div>
 
-      <div class="deadline">
-
-        <!-- Days -->
-        <div class="deadline-format">
-          <div>
-            <h4 class="days">
-              34
-            </h4>
-            <span>
-              days
-            </span>
+          <!-- Seconds -->
+          <div class="deadline-format">
+            <div>
+              <h4 class="secs">34</h4>
+              <span> secs </span>
+            </div>
           </div>
         </div>
+      </article>
+    </section>
 
-        <!-- Hours -->
-        <div class="deadline-format">
-          <div>
-            <h4 class="hours">
-              34
-            </h4>
-            <span>
-              hours
-            </span>
-          </div>
-        </div>
-
-        <!-- Minutes -->
-        <div class="deadline-format">
-          <div>
-            <h4 class="mins">
-              34
-            </h4>
-            <span>
-              mins
-            </span>
-          </div>
-        </div>
-
-        <!-- Seconds -->
-        <div class="deadline-format">
-          <div>
-            <h4 class="secs">
-              34
-            </h4>
-            <span>
-              secs
-            </span>
-          </div>
-        </div>
-
-      </div>
-    </article>
-  </section>
-
-  <!-- javascript -->
-  <script src="app.js"></script>
-</body>
-
+    <!-- javascript -->
+    <script
+      type="module"
+      src="js/main.js"
+    ></script>
+  </body>
 </html>

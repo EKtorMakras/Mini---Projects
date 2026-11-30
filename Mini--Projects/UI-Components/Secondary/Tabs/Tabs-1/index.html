@@ -1,103 +1,125 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
 
     <!-- Font-awesome -->
-    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.7.1/css/all.css"
-        integrity="sha384-fnmOCqbTlWIlj8LyTjo7mOUStjsKC4pOpQbqyi7RrhN7udi9RwhKkMHpvLbHG9Sr" crossorigin="anonymous" />
-
+    <link
+      rel="stylesheet"
+      href="https://use.fontawesome.com/releases/v5.7.1/css/all.css"
+      integrity="sha384-fnmOCqbTlWIlj8LyTjo7mOUStjsKC4pOpQbqyi7RrhN7udi9RwhKkMHpvLbHG9Sr"
+      crossorigin="anonymous"
+    />
 
     <!-- Google Fonts -->
     <link
-        href="https://fonts.googleapis.com/css2?family=Baloo+Tamma+2:wght@400;500;600;700;800&family=Indie+Flower&display=swap"
-        rel="stylesheet" />
-
+      href="https://fonts.googleapis.com/css2?family=Baloo+Tamma+2:wght@400;500;600;700;800&family=Indie+Flower&display=swap"
+      rel="stylesheet"
+    />
 
     <!-- CSS  -->
-    <link rel="stylesheet" href="css/normalize.css">
+    <link
+      rel="stylesheet"
+      href="./css/normalize.css"
+    />
 
-    <link rel="stylesheet" href="css/style.css">
+    <link
+      rel="stylesheet"
+      href="./css/style.css"
+    />
 
     <title>Tabs-1</title>
+    <script
+      src="./js/main.js"
+      type="module"
+    ></script>
+  </head>
 
-</head>
-
-
-<body>
-
+  <body>
     <!--* ----------------------------- Header ----------------------------- *-->
 
     <div class="section-center">
+      <div class="img-wrapper">
+        <img
+          src="http://wallpaperset.com/w/full/c/e/f/538289.jpg"
+          alt=""
+          class="img"
+        />
+      </div>
 
-        <div class="img-wrapper">
-            <img src="http://wallpaperset.com/w/full/c/e/f/538289.jpg" alt="" class="img">
+      <div class="tabs">
+        <div class="tabs-btns">
+          <button
+            class="tabs-btn live"
+            data-id="step-1"
+          >
+            Step 1
+          </button>
+          <button
+            class="tabs-btn"
+            data-id="step-2"
+          >
+            Step 2
+          </button>
+          <button
+            class="tabs-btn"
+            data-id="step-3"
+          >
+            Step 3
+          </button>
         </div>
 
-        <div class="tabs">
+        <div class="tabs-content">
+          <div
+            class="tabs-content__step live"
+            id="step-1"
+          >
+            <h3 class="tabs-content__title">Step1</h3>
+            <p class="tabs-content__para">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis explicabo est officiis mollitia
+              natus, suscipit, cupiditate accusamus adipisci labore deleniti illo aperiam a iusto aliquam ipsa sunt
+              deserunt. Non repudiandae odit nulla totam, recusandae saepe assumenda mollitia, excepturi provident
+              pariatur, architecto aut earum ullam sequi delectus? Dolorem voluptates aliquam eos.
+            </p>
+          </div>
 
-            <div class="tabs-btns">
-                <button class="tabs-btn live" data-id="step-1">Step 1</button>
-                <button class="tabs-btn" data-id="step-2">Step 2</button>
-                <button class="tabs-btn" data-id="step-3">Step 3</button>
-            </div>
+          <div
+            class="tabs-content__step"
+            id="step-2"
+          >
+            <h3 class="tabs-content__title">Step2</h3>
+            <p class="tabs-content__para">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis explicabo est officiis mollitia
+              natus, suscipit, cupiditate accusamus adipisci labore deleniti illo aperiam a iusto aliquam ipsa sunt
+              deserunt. Non repudiandae odit nulla totam, recusandae saepe assumenda mollitia, excepturi provident
+              pariatur, architecto aut earum ullam sequi delectus? Dolorem voluptates aliquam eos.
+            </p>
+          </div>
 
-            <div class="tabs-content">
-
-                <div class="tabs-content__step live" id="step-1">
-                    <h3 class="tabs-content__title">Step1</h3>
-                    <p class="tabs-content__para">
-                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis explicabo est officiis
-                        mollitia natus, suscipit, cupiditate accusamus adipisci labore deleniti illo aperiam a iusto
-                        aliquam ipsa sunt deserunt. Non repudiandae odit nulla totam, recusandae saepe assumenda
-                        mollitia, excepturi provident pariatur, architecto aut earum ullam sequi delectus? Dolorem
-                        voluptates aliquam eos.
-                    </p>
-                </div>
-
-                <div class="tabs-content__step" id="step-2">
-                    <h3 class="tabs-content__title">Step2</h3>
-                    <p class="tabs-content__para">
-                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis explicabo est officiis
-                        mollitia natus, suscipit, cupiditate accusamus adipisci labore deleniti illo aperiam a iusto
-                        aliquam ipsa sunt deserunt. Non repudiandae odit nulla totam, recusandae saepe assumenda
-                        mollitia, excepturi provident pariatur, architecto aut earum ullam sequi delectus? Dolorem
-                        voluptates aliquam eos.
-                    </p>
-                </div>
-
-                <div class="tabs-content__step" id="step-3">
-                    <h3 class="tabs-content__title">Step3</h3>
-                    <p class="tabs-content__para">
-                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis explicabo est officiis
-                        mollitia natus, suscipit, cupiditate accusamus adipisci labore deleniti illo aperiam a iusto
-                        aliquam ipsa sunt deserunt. Non repudiandae odit nulla totam, recusandae saepe assumenda
-                        mollitia, excepturi provident pariatur, architecto aut earum ullam sequi delectus? Dolorem
-                        voluptates aliquam eos.
-                    </p>
-                </div>
-
-            </div>
+          <div
+            class="tabs-content__step"
+            id="step-3"
+          >
+            <h3 class="tabs-content__title">Step3</h3>
+            <p class="tabs-content__para">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis explicabo est officiis mollitia
+              natus, suscipit, cupiditate accusamus adipisci labore deleniti illo aperiam a iusto aliquam ipsa sunt
+              deserunt. Non repudiandae odit nulla totam, recusandae saepe assumenda mollitia, excepturi provident
+              pariatur, architecto aut earum ullam sequi delectus? Dolorem voluptates aliquam eos.
+            </p>
+          </div>
         </div>
+      </div>
     </div>
 
     <!--$ --------------- Showcase/Hero Section--------------- $-->
     <!--$ --------------- End Of Showcase/Hero Section--------------- $-->
-
-
-
-
-    <script src="Js/main.js"></script>
-
-</body>
-
+  </body>
 </html>
-
-
 
 <!-- ----------------------------------- Comments ----------------------------------- -->
 

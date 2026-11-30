@@ -358,3 +358,13 @@ $break-points: (
 
 //^ *****  Comment  ***** //
 //^ *****  End Of Comment  ***** //
+
+//* ************************************   Menu layout  ************************************ //
+// Shared by the collection layout and by demos that widen its gaps.
+$link-padding: 0.8rem 1.3rem;
+
+$gap-column-small: 2rem;
+$gap-row-small: 2rem;
+
+$gap-column-big: $gap-column-small + 1.3rem;
+$gap-row-big: $gap-row-small + 0.8rem;

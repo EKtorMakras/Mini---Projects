@@ -1,90 +1,120 @@
-<!DOCTYPE html>
-<html lang="en" data-theme="light">
+<!doctype html>
+<html
+  lang="en"
+  data-theme="light"
+>
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
 
-<head>
+    <!-- Font-awesome -->
+    <script
+      src="https://kit.fontawesome.com/a9c97bd30a.js"
+      crossorigin="anonymous"
+    ></script>
 
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Baloo+Tamma+2:wght@400;500;600;700;800&family=Indie+Flower&display=swap"
+      rel="stylesheet"
+    />
 
+    <!-- Js -->
+    <script
+      src="./js/main.js"
+      type="module"
+    ></script>
 
-  <!-- Font-awesome -->
-  <script src="https://kit.fontawesome.com/a9c97bd30a.js" crossorigin="anonymous"></script>
+    <!-- Css -->
+    <link
+      rel="stylesheet"
+      href="./css/style.css"
+    />
 
+    <title>Loan Calculator</title>
+  </head>
 
-  <!-- Google Fonts -->
-  <link
-    href="https://fonts.googleapis.com/css2?family=Baloo+Tamma+2:wght@400;500;600;700;800&family=Indie+Flower&display=swap"
-    rel="stylesheet" />
+  <body>
+    <div class="container">
+      <div class="card calculator">
+        <h4 class="calculator__title">Loan Calculator</h4>
 
+        <div class="input-group">
+          <label
+            for="loanAmount"
+            class="input-label"
+            >Loan Amount $</label
+          >
+          <input
+            type="number"
+            class="input"
+            placeholder="10000"
+            id="loanAmount"
+            min="1"
+          />
+        </div>
 
-  <!-- Js -->
-  <script src="./js/main.js" type="module" defer></script>
+        <div class="input-group">
+          <label
+            for="interestRate"
+            class="input-label"
+            >Interest Rate %</label
+          >
+          <input
+            type="number"
+            class="input"
+            placeholder="2"
+            id="interestRate"
+            min="0"
+            max="100"
+            step=".1"
+          />
+        </div>
 
-  <!-- Css -->
-  <link rel="stylesheet" href="./css/style.css">
+        <div class="input-group">
+          <label
+            for="months"
+            class="input-label"
+            >Months To Pay</label
+          >
+          <input
+            type="number"
+            class="input"
+            placeholder="5"
+            id="months"
+            min="6"
+            max="60"
+          />
+        </div>
 
-
-  <title>Loan Calculator</title>
-
-</head>
-
-
-<body>
-
-<div class="container">
-  <div class="card calculator">
-    <h4 class="calculator__title">Loan Calculator</h4>
-
-    <div class="input-group">
-      <label for="loanAmount" class="input-label">Loan Amount $</label>
-      <input type="number" class="input" placeholder="10000" id="loanAmount" min="1">
+        <div class="calculator__result"></div>
+      </div>
     </div>
-
-    <div class="input-group">
-      <label for="interestRate" class="input-label">Interest Rate %</label>
-      <input type="number" class="input" placeholder="2" id="interestRate" min="0" max="100" step=".1">
-    </div>
-
-    <div class="input-group">
-      <label for="months" class="input-label">Months To Pay</label>
-      <input type="number" class="input" placeholder="5" id="months" min="6" max="60">
-    </div>
-
-    <div class="calculator__result"></div>
-  </div>
-</div>
-
-</body>
-
+  </body>
 </html>
-
-
 
 <!-- ------------------------------------------------- Comments -------------------------------------------------- -->
 
 <!--* ***************************************   Comment  *************************************** -->
 <!--* ***************************************  End Of Comment  *************************************** -->
 
-
 <!-- & ********************************  Comment  ********************************  -->
 <!-- & ********************************  End Of Comment  ********************************  -->
-
 
 <!-- $ *******************  Comment  ******************* $ -->
 <!-- $ *******************  End Of Comment  ******************* $ -->
 
-
 <!-- % ***************  Comment  ***************  -->
 <!-- % ***************  End Of Comment  ***************  -->
-
 
 <!-- @ ************  Comment  ************  -->
 <!-- @ ************  End Of Comment  ************  -->
 
-
 <!-- # ********  Comment  ********  -->
 <!-- # ********  End Of Comment  ********  -->
-
 
 <!-- ^ *****  Comment  *****  -->
 <!-- ^ *****  End Of Comment  *****  -->

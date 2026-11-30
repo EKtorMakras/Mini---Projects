@@ -1,5 +1,26 @@
 # Collection migration inventory
 
+## Starter 2.0.0 (2026-11-30)
+
+Every demo is a light-DOM web component (`src/components/<category>/<tag>/`), registered by
+the project's own `components/base/base-component.js`. Global Sass moved to `src/sass/Abstracts/`
+with a tokens-only `_abstracts.scss`; the starter's compiled CSS is byte-identical to 1.0.0.
+New: `pnpm new <category> <tag>`, `tests/components.test.js`.
+
+| Change                                    | Collections                                                                                                                                                          |
+| ----------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Converted to components                   | Progress Bars, Progress Steps, TypeWriter, Text Effects General, Social Menus, Menu Hover Effects, Icon Menus, Sign-in Forms (Small), Images Effects, Cards Part 1/2 |
+| Already components                        | Buttons Part 1/2, Loaders (left as they were)                                                                                                                        |
+| New                                       | Primary/Widgets (7 widgets from older standalone pages)                                                                                                              |
+| Recreated from 2.0.0                      | Contact Forms, Newsletter Forms, Credit Cards, Testimonial Boxes, Timelines, Tooltips, Background Designs (empty placeholders)                                       |
+| Sass layout aligned, one partial per demo | Tables, Pricing Panels, Animations Small, Text Animations, Generic Small, Search Bars, Border Effects, Cards Sections, Boxes & Shapes                                |
+| Removed                                   | Buttons__Web-Components; the `Mini-Projects--small` and `Mini-Projects--big` starters                                                                                |
+
+Checks: compiled CSS rules match the previous builds (plus the `display: contents` rule;
+image URLs moved to `public/img/` where markup moved into components). Every converted page
+was loaded in a browser: all tags defined and rendered, no console errors, images load,
+interactive demos respond. Pixel-level visual comparison was not done.
+
 Migration: 2026-10-10. All 32 collections below now use starter 1.0.0 tooling
 (Node 24, pnpm 10, Vite 8, ESLint 10).
 

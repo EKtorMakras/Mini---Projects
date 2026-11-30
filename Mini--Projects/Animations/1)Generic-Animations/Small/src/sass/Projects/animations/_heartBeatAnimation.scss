@@ -1,0 +1,69 @@
+@use "../../Abstracts/abstracts" as *;
+
+.heartBeatAnimation {
+  &:hover &__heart {
+    animation: heartBeatAnimation 1.8s linear infinite;
+  }
+
+  &__bg {
+    @include flex;
+    background-color: #444;
+    height: 100%;
+    width: 100%;
+  }
+
+  &__heart {
+    position: relative;
+    width: 10rem;
+    height: 10rem;
+    background-color: #ff3838;
+    transform: rotate(45deg);
+
+    &::before,
+    &::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+    }
+
+    &::before {
+      background-color: #ff3838;
+      transform: translateY(-50%);
+    }
+
+    &::after {
+      background-color: #ff3838;
+      transform: translateX(-50%);
+    }
+  }
+
+  @keyframes heartBeatAnimation {
+    0% {
+      transform: rotate(45deg) scale(1);
+    }
+
+    25% {
+      transform: rotate(45deg) scale(1);
+    }
+
+    30% {
+      transform: rotate(45deg) scale(1.3);
+    }
+
+    50% {
+      transform: rotate(45deg) scale(1.2);
+    }
+
+    70% {
+      transform: rotate(45deg) scale(1.4);
+    }
+
+    100% {
+      transform: rotate(45deg) scale(1);
+    }
+  }
+}

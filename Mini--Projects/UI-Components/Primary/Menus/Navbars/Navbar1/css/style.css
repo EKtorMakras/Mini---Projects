@@ -7,32 +7,27 @@
 *::before {
   padding: 0;
   margin: 0;
-  -webkit-box-sizing: border-box;
-          box-sizing: border-box;
+  box-sizing: border-box;
 }
 
 html {
   font-size: 62.5%;
 }
-
 @media screen and (min-width: 112.5em) {
   html {
     font-size: 75%;
   }
 }
-
 @media screen and (max-width: 75em) {
   html {
     font-size: 56.25%;
   }
 }
-
 @media screen and (max-width: 56.25em) {
   html {
     font-size: 50%;
   }
 }
-
 @media screen and (max-width: 37.5em) {
   html {
     font-size: 43.75%;
@@ -55,15 +50,13 @@ ol {
 
 a {
   text-decoration: none;
-  -webkit-transition: all 0.3s ease-in-out;
   transition: all 0.3s ease-in-out;
 }
 
 img {
   max-width: 100%;
   display: block;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
 }
 
 p {
@@ -124,28 +117,21 @@ h5 {
   border: transparent;
   border-radius: 3px;
   letter-spacing: 1.5px;
-  -webkit-box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
-          box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
-  -webkit-transition: all 0.3s ease-in-out;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
   transition: all 0.3s ease-in-out;
 }
-
 .btn:hover {
   background: #3c3799;
-  -webkit-box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
-          box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
 }
-
 .btn-hipster {
   color: #645cff;
   background: #c1beff;
 }
-
 .btn-hipster:hover {
   color: #c1beff;
   background: #3c3799;
 }
-
 .btn-block {
   width: 100%;
 }
@@ -157,12 +143,10 @@ h5 {
   border-color: transparent;
   border-radius: 3px;
 }
-
 .alert-danger {
   color: #842029;
   background: #f8d7da;
 }
-
 .alert-success {
   color: #0f5132;
   background: #d1e7dd;
@@ -174,12 +158,10 @@ h5 {
   max-width: 600px;
   background: #fff;
   border-radius: 3px;
-  -webkit-box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
-          box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
   padding: 2.5rem 3rem;
   margin: 3.5rem auto;
 }
-
 .form-label {
   display: block;
   font-size: 1.2rem;
@@ -187,7 +169,6 @@ h5 {
   text-transform: capitalize;
   letter-spacing: 1.5px;
 }
-
 .form-input, .form-textarea {
   width: 100%;
   padding: 0.375rem 0.75rem;
@@ -195,35 +176,16 @@ h5 {
   background: #f1f5f8;
   border: 1px solid #e2e8f0;
 }
-
 .form-row {
   margin-bottom: 1.5rem;
 }
-
 .form-textarea {
   height: 12rem;
 }
-
-.form ::-webkit-input-placeholder {
-  font-family: inherit;
-  color: #94a3b8;
-}
-
-.form :-ms-input-placeholder {
-  font-family: inherit;
-  color: #94a3b8;
-}
-
-.form ::-ms-input-placeholder {
-  font-family: inherit;
-  color: #94a3b8;
-}
-
 .form ::placeholder {
   font-family: inherit;
   color: #94a3b8;
 }
-
 .form-alert {
   color: #842029;
   letter-spacing: 1.5px;
@@ -231,19 +193,11 @@ h5 {
 }
 
 /* Loader */
-@-webkit-keyframes spinner {
-  to {
-    -webkit-transform: rotate(360deg);
-            transform: rotate(360deg);
-  }
-}
 @keyframes spinner {
   to {
-    -webkit-transform: rotate(360deg);
-            transform: rotate(360deg);
+    transform: rotate(360deg);
   }
 }
-
 .loading {
   margin: 0 auto;
   width: 6rem;
@@ -251,15 +205,13 @@ h5 {
   border: 5px solid #94a3b8;
   border-radius: 50%;
   border-top-color: #645cff;
-  -webkit-animation: spinner 0.6s linear infinite;
-          animation: spinner 0.6s linear infinite;
+  animation: spinner 0.6s linear infinite;
 }
 
 /* title */
 .title {
   text-align: center;
 }
-
 .title-underline {
   background: #645cff;
   width: 12rem;
@@ -276,121 +228,81 @@ small,
 
 .container {
   max-width: 1120px;
-  display: -webkit-box;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-box-align: center;
-      -ms-flex-align: center;
-          align-items: center;
-  -webkit-box-pack: center;
-      -ms-flex-pack: center;
-          justify-content: center;
+  align-items: center;
+  justify-content: center;
   text-align: center;
 }
 
 .nav {
   background-color: #fff;
-  -webkit-box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
-          box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
   line-height: 1;
   padding: 2.3rem 0;
 }
-
 .nav-header {
-  display: -webkit-box;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-box-align: center;
-      -ms-flex-align: center;
-          align-items: center;
-  -webkit-box-pack: justify;
-      -ms-flex-pack: justify;
-          justify-content: space-between;
+  align-items: center;
+  justify-content: space-between;
   padding: 1rem;
   margin-bottom: 3rem;
 }
-
 @media screen and (min-width: 800px) {
   .nav-header {
     padding: 0;
     margin-bottom: 0;
   }
 }
-
 @media screen and (min-width: 800px) {
   .nav-center {
     max-width: 1120px;
     margin-left: auto;
     margin-right: auto;
-    display: -webkit-box;
-    display: -ms-flexbox;
     display: flex;
-    -webkit-box-align: center;
-        -ms-flex-align: center;
-            align-items: center;
-    -webkit-box-pack: center;
-        -ms-flex-pack: center;
-            justify-content: center;
+    align-items: center;
+    justify-content: center;
     text-align: center;
-    -webkit-box-pack: justify;
-        -ms-flex-pack: justify;
-            justify-content: space-between;
+    justify-content: space-between;
     padding: 1.5rem;
   }
 }
-
 .nav-logo {
   margin-bottom: 0;
   font-weight: 700;
   font-size: 4rem;
 }
-
 .nav-logo span {
   color: #645cff;
 }
-
 .nav-toggle {
   font-size: 3.5rem;
   color: #645cff;
   cursor: pointer;
   background-color: transparent;
   border-color: transparent;
-  -webkit-transition: all 0.3s ease-in-out;
   transition: all 0.3s ease-in-out;
 }
-
 .nav-toggle:hover {
-  -webkit-transform: rotate(90deg);
-          transform: rotate(90deg);
+  transform: rotate(90deg);
 }
-
 @media screen and (min-width: 800px) {
   .nav-toggle {
     display: none;
   }
 }
-
 .nav-links {
   height: 0;
   overflow: hidden;
-  -webkit-transition: all 0.3s ease-in-out;
   transition: all 0.3s ease-in-out;
 }
-
 @media screen and (min-width: 800px) {
   .nav-links {
-    display: -webkit-box;
-    display: -ms-flexbox;
     display: flex;
-    -webkit-box-pack: justify;
-        -ms-flex-pack: justify;
-            justify-content: space-between;
-    -ms-flex-preferred-size: 40%;
-        flex-basis: 40%;
+    justify-content: space-between;
+    flex-basis: 40%;
     height: unset;
   }
 }
-
 .nav-links__link {
   color: #334155;
   font-size: 2rem;
@@ -398,57 +310,44 @@ small,
   letter-spacing: 1.5px;
   display: block;
   padding: 2rem 1.3rem;
-  -webkit-transition: all 0.3s ease-in-out;
   transition: all 0.3s ease-in-out;
 }
-
 .nav-links__link:hover {
   background-color: #a29dff;
   color: #645cff;
   padding-left: 2rem;
 }
-
 @media screen and (min-width: 800px) {
   .nav-links__link {
     padding: 0;
-    margin: 0 .5rem;
+    margin: 0 0.5rem;
   }
   .nav-links__link:hover {
     padding-left: 0;
     background-color: transparent;
   }
 }
-
 .nav .show-links {
   height: 25rem;
 }
-
 .nav-social {
   display: none;
 }
-
 @media screen and (min-width: 800px) {
   .nav-social {
-    display: -webkit-box;
-    display: -ms-flexbox;
     display: flex;
-    -webkit-box-pack: justify;
-        -ms-flex-pack: justify;
-            justify-content: space-between;
-    -ms-flex-preferred-size: 18%;
-        flex-basis: 18%;
+    justify-content: space-between;
+    flex-basis: 18%;
   }
   .nav-social__item {
-    margin: 0 .5rem;
+    margin: 0 0.5rem;
   }
   .nav-social__link {
     font-size: 2.3rem;
     color: #645cff;
-    -webkit-transition: all 0.3s ease-in-out;
     transition: all 0.3s ease-in-out;
   }
   .nav-social__link:hover {
     color: #a29dff;
   }
 }
-/*# sourceMappingURL=style.css.map */

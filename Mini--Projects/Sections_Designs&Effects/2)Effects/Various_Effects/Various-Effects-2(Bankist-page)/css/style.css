@@ -5144,6 +5144,11 @@ h4 {
   font-weight: 300;
 }
 
+.btn:focus-visible, .btn:link:focus-visible, .btn:visited:focus-visible {
+  outline: 3px solid transparent;
+  outline-offset: 4px;
+  box-shadow: 0 0 3px 2px #ffffff, 0 0 4px 4px #5ec576;
+}
 .btn, .btn:link, .btn:visited {
   padding: 1.25rem 4.5rem;
   color: #f9fafb;
@@ -5151,16 +5156,16 @@ h4 {
   font-weight: 500;
   background-color: #5ec576;
 }
-.btn:focus-visible, .btn:link:focus-visible, .btn:visited:focus-visible {
+.btn:hover, .btn:active, .btn:link:hover, .btn:link:active, .btn:visited:hover, .btn:visited:active {
+  background-color: rgb(28.0408272898%, 74.076819769%, 38.7676604889%);
+  color: #f9fafb;
+}
+
+.btn-outlined:focus-visible, .btn-outlined:link:focus-visible, .btn-outlined:visited:focus-visible {
   outline: 3px solid transparent;
   outline-offset: 4px;
   box-shadow: 0 0 3px 2px #ffffff, 0 0 4px 4px #5ec576;
 }
-.btn:hover, .btn:active, .btn:link:hover, .btn:link:active, .btn:visited:hover, .btn:visited:active {
-  background-color: #48bd63;
-  color: #f9fafb;
-}
-
 .btn-outlined, .btn-outlined:link, .btn-outlined:visited {
   padding: 1.25rem 4.5rem;
   color: #f9fafb;
@@ -5169,11 +5174,6 @@ h4 {
   background-color: #fff;
   border: 1px solid #5ec576;
   color: #5ec576;
-}
-.btn-outlined:focus-visible, .btn-outlined:link:focus-visible, .btn-outlined:visited:focus-visible {
-  outline: 3px solid transparent;
-  outline-offset: 4px;
-  box-shadow: 0 0 3px 2px #ffffff, 0 0 4px 4px #5ec576;
 }
 .btn-outlined:hover, .btn-outlined:active, .btn-outlined:link:hover, .btn-outlined:link:active, .btn-outlined:visited:hover, .btn-outlined:visited:active {
   background-color: #5ec576;
@@ -5348,16 +5348,13 @@ h4 {
   gap: 3rem;
 }
 
-.social-icon {
-  color: var(--clr-socials);
-  font-size: 1.8rem;
-  transition: all 0.3s ease-in-out;
-  cursor: pointer;
-}
 .social-icon:focus-visible {
   outline: 3px solid transparent;
   outline-offset: 4px;
   box-shadow: 0 0 3px 2px #ffffff, 0 0 4px 4px #5ec576;
+}
+.social-icon {
+  color: var(--clr-socials);
 }
 .social-icon--facebook:hover {
   color: var(--clr-facebook);
@@ -5375,6 +5372,11 @@ h4 {
   background-image: var(--clr-instagram);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
+}
+.social-icon {
+  font-size: 1.8rem;
+  transition: all 0.3s ease-in-out;
+  cursor: pointer;
 }
 .social-icon:hover {
   transform: scale(1.1);
@@ -5765,4 +5767,4 @@ h4 {
 .section--sign-up .btn {
   font-size: 1.9rem;
   padding: 2rem 5rem;
-}/*# sourceMappingURL=style.css.map */
+}

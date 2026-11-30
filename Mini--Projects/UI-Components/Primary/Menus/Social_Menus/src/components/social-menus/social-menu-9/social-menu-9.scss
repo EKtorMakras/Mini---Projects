@@ -1,0 +1,87 @@
+@use "sass:color";
+@use "@/sass/Abstracts/abstracts" as *;
+
+//$ --------------- socialMenu9 --------------- $//
+
+.socialMenu9 {
+  $clr-bg: #9bafca;
+  $clr-primary: #e9f6ff;
+  $clr-icon: #34375f;
+  $radius: 10px;
+  $transition-duration: 0.5s;
+  --li-size: 7rem;
+
+  .bg {
+    background-color: $clr-bg;
+  }
+
+  ul {
+    gap: 6rem;
+  }
+
+  li {
+    background-color: $clr-primary;
+    transform: perspective(1000px) rotate(-30deg) skew(25deg);
+    box-shadow: -20px 20px 10px rgba(0, 0, 0, 0.5);
+    overflow: visible;
+    transition:
+      transform $transition-duration,
+      box-shadow 0.1s;
+
+    &:hover {
+      transform: perspective(100px) rotate(-30deg) skew(25deg) translate(15px, -15px);
+      box-shadow: -50px 50px 50px rgba(0, 0, 0, 0.5);
+    }
+
+    @each $name, $color in $social-colors {
+      &.#{$name}:hover {
+        a,
+        a::before,
+        a::after {
+          background-color: $color;
+          color: #fff;
+        }
+      }
+    }
+  }
+
+  a {
+    $pseudo-size: calc(var(--li-size) * 0.25);
+
+    @include flex;
+    width: 100%;
+    height: 100%;
+    color: $clr-icon;
+    transition:
+      background-color $transition-duration,
+      color 0.1s;
+
+    &::before,
+    &::after {
+      content: "";
+      position: absolute;
+      transition: $transition-duration;
+      background-color: color.adjust($clr-primary, $lightness: -10%, $space: hsl);
+    }
+
+    &::before {
+      top: calc($pseudo-size * 0.5);
+      left: calc($pseudo-size * -1);
+      height: 100%;
+      width: $pseudo-size;
+      transform: rotate(0deg) skewY(-45deg);
+    }
+    &::after {
+      bottom: calc($pseudo-size * -1);
+      left: calc($pseudo-size * 0.5 * -1);
+      height: $pseudo-size;
+      width: 100%;
+      transform: rotate(0deg) skewX(-45deg);
+    }
+  }
+
+  i {
+  }
+}
+
+//$ --------------- End Of socialMenu9 --------------- $//

@@ -23,8 +23,9 @@ Each keeps its own demo source and runs without installed dependencies.
 The exact scope is recorded in scripts/standalone-projects.json at the repository
 root. Run `node scripts/check-standalones.mjs` there for the 10 descendants plus this
 starter: helper/entry tests, shared lint/format checks and Sass/CSS parity.
-The older `Mini-Projects--big` copies (01-Abstracts/02-Base/03-Components), earlier
-classic-script demos and projects with independent tooling are separate migrations.
+Copies of the removed `Mini-Projects--big` starter and earlier classic-script demos
+now use the static layout in `Mini--Projects/Js_mini-projects/CLAUDE.md` (2026-11-30).
+Projects with independent tooling are separate.
 
 Changes preserve existing page layout, assets and external resources. Shared helper
 fixes and keyboard focus were applied. In Text-reveal-on-scroll, five incomplete

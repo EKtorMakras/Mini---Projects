@@ -1,0 +1,37 @@
+@use "../../Abstracts/abstracts" as *;
+
+.animatedText2 {
+  &__bg {
+    @include flex;
+    background: linear-gradient(to right bottom, rgba(226, 123, 12, 0.861), rgba(215, 74, 111, 0.883));
+    height: 100%;
+  }
+
+  &__text {
+    font-size: 6rem;
+    color: #fff;
+
+    &--dynamic {
+      &::before {
+        content: "transitions";
+        text-transform: capitalize;
+        color: rgb(77, 18, 180);
+        animation: word-switch 5s infinite linear;
+      }
+    }
+
+    @keyframes word-switch {
+      0% {
+        content: "transitions";
+      }
+
+      50% {
+        content: "animations";
+      }
+
+      100% {
+        content: "transforms";
+      }
+    }
+  }
+}

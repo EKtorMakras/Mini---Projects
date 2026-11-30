@@ -1,20 +1,16 @@
-import { dom } from './DOM.js';
-
+import { dom } from "./DOM.js";
 
 //  ================ Init ================ //
-document.addEventListener('DOMContentLoaded', initApp);
+document.addEventListener("DOMContentLoaded", initApp);
 
-
-function initApp() { 
+function initApp() {
   loadEventListeners();
 }
 
-
 //  ================ Listeners ================ //
-function loadEventListeners() { 
-  window.addEventListener('mousemove', onMouseMove)
+function loadEventListeners() {
+  window.addEventListener("mousemove", onMouseMove);
 }
-
 
 //  ================ Display ================ //
 function onMouseMove(evt) {

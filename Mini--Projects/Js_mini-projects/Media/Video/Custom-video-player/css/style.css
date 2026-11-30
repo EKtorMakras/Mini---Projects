@@ -261,13 +261,19 @@ a {
   transition: all 0.3s ease-in-out;
 }
 
-img, picture, svg, video {
+img,
+picture,
+svg,
+video {
   max-width: 100%;
   display: block;
   object-fit: cover;
 }
 
-input, textarea, select, button {
+input,
+textarea,
+select,
+button {
   font: inherit;
   color: inherit;
   border: none;
@@ -5132,22 +5138,27 @@ h4 {
   font-weight: 300;
 }
 
+.btn:focus-visible, .btn:link:focus-visible, .btn:visited:focus-visible {
+  outline: 3px solid transparent;
+  outline-offset: 4px;
+  box-shadow: 0 0 3px 2px #ffffff, 0 0 4px 4px hsl(173, 58%, 39%);
+}
 .btn, .btn:link, .btn:visited {
   padding: 1rem 2rem;
   color: #f9fafb;
   font-size: clamp(1.45rem, 1.2rem + 0.3vw, 1.8rem);
   background-color: hsl(173, 58%, 39%);
 }
-.btn:focus-visible, .btn:link:focus-visible, .btn:visited:focus-visible {
+.btn:hover, .btn:active, .btn:link:hover, .btn:link:active, .btn:visited:hover, .btn:visited:active {
+  background-color: hsl(173, 58%, 33%);
+  color: #f9fafb;
+}
+
+.btn-outlined:focus-visible, .btn-outlined:link:focus-visible, .btn-outlined:visited:focus-visible {
   outline: 3px solid transparent;
   outline-offset: 4px;
   box-shadow: 0 0 3px 2px #ffffff, 0 0 4px 4px hsl(173, 58%, 39%);
 }
-.btn:hover, .btn:active, .btn:link:hover, .btn:link:active, .btn:visited:hover, .btn:visited:active {
-  background-color: #23857a;
-  color: #f9fafb;
-}
-
 .btn-outlined, .btn-outlined:link, .btn-outlined:visited {
   padding: 1rem 2rem;
   color: #f9fafb;
@@ -5155,11 +5166,6 @@ h4 {
   background-color: #fff;
   border: 1px solid hsl(173, 58%, 39%);
   color: hsl(173, 58%, 39%);
-}
-.btn-outlined:focus-visible, .btn-outlined:link:focus-visible, .btn-outlined:visited:focus-visible {
-  outline: 3px solid transparent;
-  outline-offset: 4px;
-  box-shadow: 0 0 3px 2px #ffffff, 0 0 4px 4px hsl(173, 58%, 39%);
 }
 .btn-outlined:hover, .btn-outlined:active, .btn-outlined:link:hover, .btn-outlined:link:active, .btn-outlined:visited:hover, .btn-outlined:visited:active {
   background-color: hsl(173, 58%, 39%);
@@ -5361,4 +5367,4 @@ h1 {
   .controls {
     width: 90%;
   }
-}/*# sourceMappingURL=style.css.map */
+}

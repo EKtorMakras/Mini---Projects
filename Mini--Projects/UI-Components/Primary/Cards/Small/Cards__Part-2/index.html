@@ -20,7 +20,7 @@
 
     <script
       type="module"
-      src="./src/js/main.js"
+      src="./src/app.js"
     ></script>
   </head>
 
@@ -35,113 +35,14 @@
         <!--& ----- Start Of profileCard1 ----- -->
         <div class="project profileCard1">
           <h2 class="project-title">profileCard1</h2>
-
-          <div class="card profileCard1__card">
-            <div class="profileCard1__content">
-              <div class="profileCard1__img-container">
-                <img
-                  src="./img/undraw_male_avatar_323b (1).svg"
-                  alt=""
-                  class="profileCard1__img"
-                  fill="#dd341d"
-                />
-              </div>
-
-              <h3 class="profileCard1__title--secondary">Web Developer</h3>
-
-              <p class="profileCard1__text">
-                Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ipsum perspiciatis, in praesentium aspernatur
-                magni repellendus, consectetur provident sit at et atque quod deserunt fugiat esse sint soluta dolores
-                ipsam quis.
-              </p>
-
-              <div class="profileCard1__icons">
-                <span class="profileCard1__icon">
-                  <i class="fab fa-instagram fa-3x"></i>
-                </span>
-
-                <span class="profileCard1__icon">
-                  <i class="fab fa-linkedin fa-3x"></i>
-                </span>
-
-                <span class="profileCard1__icon">
-                  <i class="fab fa-github fa-3x"></i>
-                </span>
-              </div>
-            </div>
-          </div>
+          <profile-card-1></profile-card-1>
         </div>
         <!--& ----- End Of profileCard1 ----- -->
 
         <!--& ----- Start Of profileCard2 ----- -->
         <div class="project profileCard2">
           <h2 class="project-title">profileCard2</h2>
-
-          <div class="card profileCard2__card">
-            <div class="profileCard2__img-wrapper">
-              <img
-                src="./img/xps-kLfkVa_4aXM-unsplash.jpg"
-                alt=""
-                class="profileCard2__img"
-              />
-
-              <h3 class="profileCard2__title">Web Developer</h3>
-
-              <ul class="profileCard2__social-list">
-                <div class="profileCard2__social-item-wrapper">
-                  <li class="profileCard2__social-item">
-                    <a
-                      href="#"
-                      class="profileCard2__social-link"
-                    >
-                      <span class="profileCard2__social-icon">
-                        <i class="fab fa-linkedin fa-2x"></i>
-                      </span>
-                    </a>
-                  </li>
-                </div>
-
-                <div class="profileCard2__social-item-wrapper">
-                  <li class="profileCard2__social-item">
-                    <a
-                      href="#"
-                      class="profileCard2__social-link"
-                    >
-                      <span class="profileCard2__social-icon">
-                        <i class="fab fa-github fa-2x"></i>
-                      </span>
-                    </a>
-                  </li>
-                </div>
-
-                <div class="profileCard2__social-item-wrapper">
-                  <li class="profileCard2__social-item">
-                    <a
-                      href="#"
-                      class="profileCard2__social-link"
-                    >
-                      <span class="profileCard2__social-icon">
-                        <i class="fab fa-instagram fa-2x"></i>
-                      </span>
-                    </a>
-                  </li>
-                </div>
-
-                <div class="profileCard2__social-item-wrapper">
-                  <li class="profileCard2__social-item">
-                    <a
-                      href="#"
-                      class="profileCard2__social-link"
-                    >
-                      <span class="profileCard2__social-icon">
-                        <i class="fab fa-twitter fa-2x"></i>
-                      </span>
-                    </a>
-                  </li>
-                </div>
-              </ul>
-            </div>
-          </div>
+          <profile-card-2></profile-card-2>
         </div>
         <!--& ----- End Of profileCard2 ----- -->
 
@@ -155,20 +56,7 @@
           <h2 class="project-title">productCard1</h2>
 
           <div class="bg">
-            <div class="card">
-              <div class="productCard1__img-box">
-                <img
-                  src="./img/headphone1.png"
-                  alt=""
-                />
-              </div>
-
-              <div class="productCard1__content-box">
-                <h3 class="productCard1__content-title">Wireless Headphones</h3>
-                <p class="productCard1__content-price">$60.<span>99</span></p>
-                <button class="productCard1__content-cta">Buy Now</button>
-              </div>
-            </div>
+            <product-card-1></product-card-1>
           </div>
         </div>
         <!--& ----- End Of productCard1 ----- -->
@@ -178,35 +66,7 @@
           <h2 class="project-title">productCard2</h2>
 
           <div class="bg">
-            <div class="card">
-              <div class="productCard2__img-box">
-                <img
-                  src="./img/shoes1.png"
-                  alt=""
-                />
-              </div>
-
-              <div class="productCard2__content-box">
-                <h3 class="productCard2__content-title">Nike Shoes</h3>
-
-                <div class="productCard2__content-size">
-                  <h3 class="productCard2__content-title--secondary">Size:</h3>
-                  <span>7</span>
-                  <span>8</span>
-                  <span>9</span>
-                  <span>10</span>
-                </div>
-
-                <div class="productCard2__content-color">
-                  <h3 class="productCard2__content-title--secondary">Color:</h3>
-                  <span data-color="red"></span>
-                  <span data-color="green"></span>
-                  <span data-color="blue"></span>
-                </div>
-
-                <button class="productCard2__cta">Buy Now</button>
-              </div>
-            </div>
+            <product-card-2></product-card-2>
           </div>
         </div>
         <!--& ----- End Of productCard2 ----- -->

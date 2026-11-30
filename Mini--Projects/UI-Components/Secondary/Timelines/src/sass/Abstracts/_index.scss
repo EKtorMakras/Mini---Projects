@@ -1,0 +1,9 @@
+// Global CSS, emitted once from style.scss: custom properties, resets, base,
+// utilities, typography and the shared collection layout.
+@forward "abstracts";
+@forward "custom-properties";
+@forward "resets";
+@forward "base";
+@forward "utils";
+@forward "typography";
+@forward "project-styles";

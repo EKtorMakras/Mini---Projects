@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import { compileString } from "sass";
 import { fileURLToPath } from "node:url";
-import { toProperCase, getAverage, arrGroupBy, getParameterValue, copyToClipboard } from "../src/js/utils.js";
+import { toProperCase, getAverage, arrGroupBy, getParameterValue, copyToClipboard } from "../src/utils.js";
 
 test("string and average helpers handle empty input", () => {
   assert.equal(toProperCase(""), "");
@@ -60,7 +60,7 @@ test("clipboard callers can await success and handle rejection", async () => {
   }
 });
 
-const loadPaths = [fileURLToPath(new URL("../src/sass/01-Abstracts", import.meta.url))];
+const loadPaths = [fileURLToPath(new URL("../src/sass/Abstracts", import.meta.url))];
 
 test("Sass helpers compile empty strings and palette values", () => {
   const { css } = compileString(
@@ -91,14 +91,14 @@ test("Sass helpers compile empty strings and palette values", () => {
 
 test("large collection tiles emit the desktop breakpoint", () => {
   const loadPaths = [fileURLToPath(new URL("../src/sass", import.meta.url))];
-  const { css } = compileString('@use "02-Base/project-styles";', { loadPaths });
+  const { css } = compileString('@use "Abstracts/project-styles";', { loadPaths });
   assert.match(css, /min-width: 81\.25em/);
   assert.match(css, /grid-column: span 2/);
 });
 
 test("control resets retain visible keyboard focus", () => {
   const loadPaths = [fileURLToPath(new URL("../src/sass", import.meta.url))];
-  const { css } = compileString('@use "02-Base/base";', { loadPaths });
+  const { css } = compileString('@use "Abstracts/base";', { loadPaths });
   assert.match(css, /:root :where\([^)]*button[^)]*\):focus-visible\s*\{[^}]*outline: 2px solid currentColor;/);
   assert.match(css, /outline-offset: 3px;/);
 });

@@ -2858,31 +2858,31 @@ input[type=submit] {
 }
 
 .ma-1 {
-  margin: clamp(0.25rem * 1, calc(calc(0.25rem * 1) * 0.85) + (0.15vw * 1), calc(0.25rem * 1) * 1.6);
+  margin: clamp(0.25rem * 1, calc(calc(0.25rem * 1) * 0.85) + 0.15vw * 1, calc(0.25rem * 1) * 1.6);
 }
 
 .mt-1 {
-  margin-top: clamp(0.25rem * 1, calc(calc(0.25rem * 1) * 0.85) + (0.15vw * 1), calc(0.25rem * 1) * 1.6);
+  margin-top: clamp(0.25rem * 1, calc(calc(0.25rem * 1) * 0.85) + 0.15vw * 1, calc(0.25rem * 1) * 1.6);
 }
 
 .mb-1 {
-  margin-bottom: clamp(0.25rem * 1, calc(calc(0.25rem * 1) * 0.85) + (0.15vw * 1), calc(0.25rem * 1) * 1.6);
+  margin-bottom: clamp(0.25rem * 1, calc(calc(0.25rem * 1) * 0.85) + 0.15vw * 1, calc(0.25rem * 1) * 1.6);
 }
 
 .mr-1 {
-  margin-right: clamp(0.25rem * 1, calc(calc(0.25rem * 1) * 0.85) + (0.15vw * 1), calc(0.25rem * 1) * 1.6);
+  margin-right: clamp(0.25rem * 1, calc(calc(0.25rem * 1) * 0.85) + 0.15vw * 1, calc(0.25rem * 1) * 1.6);
 }
 
 .ml-1 {
-  margin-left: clamp(0.25rem * 1, calc(calc(0.25rem * 1) * 0.85) + (0.15vw * 1), calc(0.25rem * 1) * 1.6);
+  margin-left: clamp(0.25rem * 1, calc(calc(0.25rem * 1) * 0.85) + 0.15vw * 1, calc(0.25rem * 1) * 1.6);
 }
 
 .mx-1 {
-  margin-inline: clamp(0.25rem * 1, calc(calc(0.25rem * 1) * 0.85) + (0.15vw * 1), calc(0.25rem * 1) * 1.6);
+  margin-inline: clamp(0.25rem * 1, calc(calc(0.25rem * 1) * 0.85) + 0.15vw * 1, calc(0.25rem * 1) * 1.6);
 }
 
 .my-1 {
-  margin-block: clamp(0.25rem * 1, calc(calc(0.25rem * 1) * 0.85) + (0.15vw * 1), calc(0.25rem * 1) * 1.6);
+  margin-block: clamp(0.25rem * 1, calc(calc(0.25rem * 1) * 0.85) + 0.15vw * 1, calc(0.25rem * 1) * 1.6);
 }
 
 .mx-auto {
@@ -2918,31 +2918,31 @@ input[type=submit] {
 }
 
 .ma-2 {
-  margin: clamp(0.25rem * 2, calc(calc(0.25rem * 2) * 0.85) + (0.15vw * 2), calc(0.25rem * 2) * 1.6);
+  margin: clamp(0.25rem * 2, calc(calc(0.25rem * 2) * 0.85) + 0.15vw * 2, calc(0.25rem * 2) * 1.6);
 }
 
 .mt-2 {
-  margin-top: clamp(0.25rem * 2, calc(calc(0.25rem * 2) * 0.85) + (0.15vw * 2), calc(0.25rem * 2) * 1.6);
+  margin-top: clamp(0.25rem * 2, calc(calc(0.25rem * 2) * 0.85) + 0.15vw * 2, calc(0.25rem * 2) * 1.6);
 }
 
 .mb-2 {
-  margin-bottom: clamp(0.25rem * 2, calc(calc(0.25rem * 2) * 0.85) + (0.15vw * 2), calc(0.25rem * 2) * 1.6);
+  margin-bottom: clamp(0.25rem * 2, calc(calc(0.25rem * 2) * 0.85) + 0.15vw * 2, calc(0.25rem * 2) * 1.6);
 }
 
 .mr-2 {
-  margin-right: clamp(0.25rem * 2, calc(calc(0.25rem * 2) * 0.85) + (0.15vw * 2), calc(0.25rem * 2) * 1.6);
+  margin-right: clamp(0.25rem * 2, calc(calc(0.25rem * 2) * 0.85) + 0.15vw * 2, calc(0.25rem * 2) * 1.6);
 }
 
 .ml-2 {
-  margin-left: clamp(0.25rem * 2, calc(calc(0.25rem * 2) * 0.85) + (0.15vw * 2), calc(0.25rem * 2) * 1.6);
+  margin-left: clamp(0.25rem * 2, calc(calc(0.25rem * 2) * 0.85) + 0.15vw * 2, calc(0.25rem * 2) * 1.6);
 }
 
 .mx-2 {
-  margin-inline: clamp(0.25rem * 2, calc(calc(0.25rem * 2) * 0.85) + (0.15vw * 2), calc(0.25rem * 2) * 1.6);
+  margin-inline: clamp(0.25rem * 2, calc(calc(0.25rem * 2) * 0.85) + 0.15vw * 2, calc(0.25rem * 2) * 1.6);
 }
 
 .my-2 {
-  margin-block: clamp(0.25rem * 2, calc(calc(0.25rem * 2) * 0.85) + (0.15vw * 2), calc(0.25rem * 2) * 1.6);
+  margin-block: clamp(0.25rem * 2, calc(calc(0.25rem * 2) * 0.85) + 0.15vw * 2, calc(0.25rem * 2) * 1.6);
 }
 
 .mx-auto {
@@ -2978,31 +2978,31 @@ input[type=submit] {
 }
 
 .ma-3 {
-  margin: clamp(0.25rem * 3, calc(calc(0.25rem * 3) * 0.85) + (0.15vw * 3), calc(0.25rem * 3) * 1.6);
+  margin: clamp(0.25rem * 3, calc(calc(0.25rem * 3) * 0.85) + 0.15vw * 3, calc(0.25rem * 3) * 1.6);
 }
 
 .mt-3 {
-  margin-top: clamp(0.25rem * 3, calc(calc(0.25rem * 3) * 0.85) + (0.15vw * 3), calc(0.25rem * 3) * 1.6);
+  margin-top: clamp(0.25rem * 3, calc(calc(0.25rem * 3) * 0.85) + 0.15vw * 3, calc(0.25rem * 3) * 1.6);
 }
 
 .mb-3 {
-  margin-bottom: clamp(0.25rem * 3, calc(calc(0.25rem * 3) * 0.85) + (0.15vw * 3), calc(0.25rem * 3) * 1.6);
+  margin-bottom: clamp(0.25rem * 3, calc(calc(0.25rem * 3) * 0.85) + 0.15vw * 3, calc(0.25rem * 3) * 1.6);
 }
 
 .mr-3 {
-  margin-right: clamp(0.25rem * 3, calc(calc(0.25rem * 3) * 0.85) + (0.15vw * 3), calc(0.25rem * 3) * 1.6);
+  margin-right: clamp(0.25rem * 3, calc(calc(0.25rem * 3) * 0.85) + 0.15vw * 3, calc(0.25rem * 3) * 1.6);
 }
 
 .ml-3 {
-  margin-left: clamp(0.25rem * 3, calc(calc(0.25rem * 3) * 0.85) + (0.15vw * 3), calc(0.25rem * 3) * 1.6);
+  margin-left: clamp(0.25rem * 3, calc(calc(0.25rem * 3) * 0.85) + 0.15vw * 3, calc(0.25rem * 3) * 1.6);
 }
 
 .mx-3 {
-  margin-inline: clamp(0.25rem * 3, calc(calc(0.25rem * 3) * 0.85) + (0.15vw * 3), calc(0.25rem * 3) * 1.6);
+  margin-inline: clamp(0.25rem * 3, calc(calc(0.25rem * 3) * 0.85) + 0.15vw * 3, calc(0.25rem * 3) * 1.6);
 }
 
 .my-3 {
-  margin-block: clamp(0.25rem * 3, calc(calc(0.25rem * 3) * 0.85) + (0.15vw * 3), calc(0.25rem * 3) * 1.6);
+  margin-block: clamp(0.25rem * 3, calc(calc(0.25rem * 3) * 0.85) + 0.15vw * 3, calc(0.25rem * 3) * 1.6);
 }
 
 .mx-auto {
@@ -3038,31 +3038,31 @@ input[type=submit] {
 }
 
 .ma-4 {
-  margin: clamp(0.25rem * 4, calc(calc(0.25rem * 4) * 0.85) + (0.15vw * 4), calc(0.25rem * 4) * 1.6);
+  margin: clamp(0.25rem * 4, calc(calc(0.25rem * 4) * 0.85) + 0.15vw * 4, calc(0.25rem * 4) * 1.6);
 }
 
 .mt-4 {
-  margin-top: clamp(0.25rem * 4, calc(calc(0.25rem * 4) * 0.85) + (0.15vw * 4), calc(0.25rem * 4) * 1.6);
+  margin-top: clamp(0.25rem * 4, calc(calc(0.25rem * 4) * 0.85) + 0.15vw * 4, calc(0.25rem * 4) * 1.6);
 }
 
 .mb-4 {
-  margin-bottom: clamp(0.25rem * 4, calc(calc(0.25rem * 4) * 0.85) + (0.15vw * 4), calc(0.25rem * 4) * 1.6);
+  margin-bottom: clamp(0.25rem * 4, calc(calc(0.25rem * 4) * 0.85) + 0.15vw * 4, calc(0.25rem * 4) * 1.6);
 }
 
 .mr-4 {
-  margin-right: clamp(0.25rem * 4, calc(calc(0.25rem * 4) * 0.85) + (0.15vw * 4), calc(0.25rem * 4) * 1.6);
+  margin-right: clamp(0.25rem * 4, calc(calc(0.25rem * 4) * 0.85) + 0.15vw * 4, calc(0.25rem * 4) * 1.6);
 }
 
 .ml-4 {
-  margin-left: clamp(0.25rem * 4, calc(calc(0.25rem * 4) * 0.85) + (0.15vw * 4), calc(0.25rem * 4) * 1.6);
+  margin-left: clamp(0.25rem * 4, calc(calc(0.25rem * 4) * 0.85) + 0.15vw * 4, calc(0.25rem * 4) * 1.6);
 }
 
 .mx-4 {
-  margin-inline: clamp(0.25rem * 4, calc(calc(0.25rem * 4) * 0.85) + (0.15vw * 4), calc(0.25rem * 4) * 1.6);
+  margin-inline: clamp(0.25rem * 4, calc(calc(0.25rem * 4) * 0.85) + 0.15vw * 4, calc(0.25rem * 4) * 1.6);
 }
 
 .my-4 {
-  margin-block: clamp(0.25rem * 4, calc(calc(0.25rem * 4) * 0.85) + (0.15vw * 4), calc(0.25rem * 4) * 1.6);
+  margin-block: clamp(0.25rem * 4, calc(calc(0.25rem * 4) * 0.85) + 0.15vw * 4, calc(0.25rem * 4) * 1.6);
 }
 
 .mx-auto {
@@ -3098,31 +3098,31 @@ input[type=submit] {
 }
 
 .ma-5 {
-  margin: clamp(0.25rem * 5, calc(calc(0.25rem * 5) * 0.85) + (0.15vw * 5), calc(0.25rem * 5) * 1.6);
+  margin: clamp(0.25rem * 5, calc(calc(0.25rem * 5) * 0.85) + 0.15vw * 5, calc(0.25rem * 5) * 1.6);
 }
 
 .mt-5 {
-  margin-top: clamp(0.25rem * 5, calc(calc(0.25rem * 5) * 0.85) + (0.15vw * 5), calc(0.25rem * 5) * 1.6);
+  margin-top: clamp(0.25rem * 5, calc(calc(0.25rem * 5) * 0.85) + 0.15vw * 5, calc(0.25rem * 5) * 1.6);
 }
 
 .mb-5 {
-  margin-bottom: clamp(0.25rem * 5, calc(calc(0.25rem * 5) * 0.85) + (0.15vw * 5), calc(0.25rem * 5) * 1.6);
+  margin-bottom: clamp(0.25rem * 5, calc(calc(0.25rem * 5) * 0.85) + 0.15vw * 5, calc(0.25rem * 5) * 1.6);
 }
 
 .mr-5 {
-  margin-right: clamp(0.25rem * 5, calc(calc(0.25rem * 5) * 0.85) + (0.15vw * 5), calc(0.25rem * 5) * 1.6);
+  margin-right: clamp(0.25rem * 5, calc(calc(0.25rem * 5) * 0.85) + 0.15vw * 5, calc(0.25rem * 5) * 1.6);
 }
 
 .ml-5 {
-  margin-left: clamp(0.25rem * 5, calc(calc(0.25rem * 5) * 0.85) + (0.15vw * 5), calc(0.25rem * 5) * 1.6);
+  margin-left: clamp(0.25rem * 5, calc(calc(0.25rem * 5) * 0.85) + 0.15vw * 5, calc(0.25rem * 5) * 1.6);
 }
 
 .mx-5 {
-  margin-inline: clamp(0.25rem * 5, calc(calc(0.25rem * 5) * 0.85) + (0.15vw * 5), calc(0.25rem * 5) * 1.6);
+  margin-inline: clamp(0.25rem * 5, calc(calc(0.25rem * 5) * 0.85) + 0.15vw * 5, calc(0.25rem * 5) * 1.6);
 }
 
 .my-5 {
-  margin-block: clamp(0.25rem * 5, calc(calc(0.25rem * 5) * 0.85) + (0.15vw * 5), calc(0.25rem * 5) * 1.6);
+  margin-block: clamp(0.25rem * 5, calc(calc(0.25rem * 5) * 0.85) + 0.15vw * 5, calc(0.25rem * 5) * 1.6);
 }
 
 .mx-auto {
@@ -3158,31 +3158,31 @@ input[type=submit] {
 }
 
 .ma-6 {
-  margin: clamp(0.25rem * 6, calc(calc(0.25rem * 6) * 0.85) + (0.15vw * 6), calc(0.25rem * 6) * 1.6);
+  margin: clamp(0.25rem * 6, calc(calc(0.25rem * 6) * 0.85) + 0.15vw * 6, calc(0.25rem * 6) * 1.6);
 }
 
 .mt-6 {
-  margin-top: clamp(0.25rem * 6, calc(calc(0.25rem * 6) * 0.85) + (0.15vw * 6), calc(0.25rem * 6) * 1.6);
+  margin-top: clamp(0.25rem * 6, calc(calc(0.25rem * 6) * 0.85) + 0.15vw * 6, calc(0.25rem * 6) * 1.6);
 }
 
 .mb-6 {
-  margin-bottom: clamp(0.25rem * 6, calc(calc(0.25rem * 6) * 0.85) + (0.15vw * 6), calc(0.25rem * 6) * 1.6);
+  margin-bottom: clamp(0.25rem * 6, calc(calc(0.25rem * 6) * 0.85) + 0.15vw * 6, calc(0.25rem * 6) * 1.6);
 }
 
 .mr-6 {
-  margin-right: clamp(0.25rem * 6, calc(calc(0.25rem * 6) * 0.85) + (0.15vw * 6), calc(0.25rem * 6) * 1.6);
+  margin-right: clamp(0.25rem * 6, calc(calc(0.25rem * 6) * 0.85) + 0.15vw * 6, calc(0.25rem * 6) * 1.6);
 }
 
 .ml-6 {
-  margin-left: clamp(0.25rem * 6, calc(calc(0.25rem * 6) * 0.85) + (0.15vw * 6), calc(0.25rem * 6) * 1.6);
+  margin-left: clamp(0.25rem * 6, calc(calc(0.25rem * 6) * 0.85) + 0.15vw * 6, calc(0.25rem * 6) * 1.6);
 }
 
 .mx-6 {
-  margin-inline: clamp(0.25rem * 6, calc(calc(0.25rem * 6) * 0.85) + (0.15vw * 6), calc(0.25rem * 6) * 1.6);
+  margin-inline: clamp(0.25rem * 6, calc(calc(0.25rem * 6) * 0.85) + 0.15vw * 6, calc(0.25rem * 6) * 1.6);
 }
 
 .my-6 {
-  margin-block: clamp(0.25rem * 6, calc(calc(0.25rem * 6) * 0.85) + (0.15vw * 6), calc(0.25rem * 6) * 1.6);
+  margin-block: clamp(0.25rem * 6, calc(calc(0.25rem * 6) * 0.85) + 0.15vw * 6, calc(0.25rem * 6) * 1.6);
 }
 
 .mx-auto {
@@ -3218,31 +3218,31 @@ input[type=submit] {
 }
 
 .ma-7 {
-  margin: clamp(0.25rem * 7, calc(calc(0.25rem * 7) * 0.85) + (0.15vw * 7), calc(0.25rem * 7) * 1.6);
+  margin: clamp(0.25rem * 7, calc(calc(0.25rem * 7) * 0.85) + 0.15vw * 7, calc(0.25rem * 7) * 1.6);
 }
 
 .mt-7 {
-  margin-top: clamp(0.25rem * 7, calc(calc(0.25rem * 7) * 0.85) + (0.15vw * 7), calc(0.25rem * 7) * 1.6);
+  margin-top: clamp(0.25rem * 7, calc(calc(0.25rem * 7) * 0.85) + 0.15vw * 7, calc(0.25rem * 7) * 1.6);
 }
 
 .mb-7 {
-  margin-bottom: clamp(0.25rem * 7, calc(calc(0.25rem * 7) * 0.85) + (0.15vw * 7), calc(0.25rem * 7) * 1.6);
+  margin-bottom: clamp(0.25rem * 7, calc(calc(0.25rem * 7) * 0.85) + 0.15vw * 7, calc(0.25rem * 7) * 1.6);
 }
 
 .mr-7 {
-  margin-right: clamp(0.25rem * 7, calc(calc(0.25rem * 7) * 0.85) + (0.15vw * 7), calc(0.25rem * 7) * 1.6);
+  margin-right: clamp(0.25rem * 7, calc(calc(0.25rem * 7) * 0.85) + 0.15vw * 7, calc(0.25rem * 7) * 1.6);
 }
 
 .ml-7 {
-  margin-left: clamp(0.25rem * 7, calc(calc(0.25rem * 7) * 0.85) + (0.15vw * 7), calc(0.25rem * 7) * 1.6);
+  margin-left: clamp(0.25rem * 7, calc(calc(0.25rem * 7) * 0.85) + 0.15vw * 7, calc(0.25rem * 7) * 1.6);
 }
 
 .mx-7 {
-  margin-inline: clamp(0.25rem * 7, calc(calc(0.25rem * 7) * 0.85) + (0.15vw * 7), calc(0.25rem * 7) * 1.6);
+  margin-inline: clamp(0.25rem * 7, calc(calc(0.25rem * 7) * 0.85) + 0.15vw * 7, calc(0.25rem * 7) * 1.6);
 }
 
 .my-7 {
-  margin-block: clamp(0.25rem * 7, calc(calc(0.25rem * 7) * 0.85) + (0.15vw * 7), calc(0.25rem * 7) * 1.6);
+  margin-block: clamp(0.25rem * 7, calc(calc(0.25rem * 7) * 0.85) + 0.15vw * 7, calc(0.25rem * 7) * 1.6);
 }
 
 .mx-auto {
@@ -3278,31 +3278,31 @@ input[type=submit] {
 }
 
 .ma-8 {
-  margin: clamp(0.25rem * 8, calc(calc(0.25rem * 8) * 0.85) + (0.15vw * 8), calc(0.25rem * 8) * 1.6);
+  margin: clamp(0.25rem * 8, calc(calc(0.25rem * 8) * 0.85) + 0.15vw * 8, calc(0.25rem * 8) * 1.6);
 }
 
 .mt-8 {
-  margin-top: clamp(0.25rem * 8, calc(calc(0.25rem * 8) * 0.85) + (0.15vw * 8), calc(0.25rem * 8) * 1.6);
+  margin-top: clamp(0.25rem * 8, calc(calc(0.25rem * 8) * 0.85) + 0.15vw * 8, calc(0.25rem * 8) * 1.6);
 }
 
 .mb-8 {
-  margin-bottom: clamp(0.25rem * 8, calc(calc(0.25rem * 8) * 0.85) + (0.15vw * 8), calc(0.25rem * 8) * 1.6);
+  margin-bottom: clamp(0.25rem * 8, calc(calc(0.25rem * 8) * 0.85) + 0.15vw * 8, calc(0.25rem * 8) * 1.6);
 }
 
 .mr-8 {
-  margin-right: clamp(0.25rem * 8, calc(calc(0.25rem * 8) * 0.85) + (0.15vw * 8), calc(0.25rem * 8) * 1.6);
+  margin-right: clamp(0.25rem * 8, calc(calc(0.25rem * 8) * 0.85) + 0.15vw * 8, calc(0.25rem * 8) * 1.6);
 }
 
 .ml-8 {
-  margin-left: clamp(0.25rem * 8, calc(calc(0.25rem * 8) * 0.85) + (0.15vw * 8), calc(0.25rem * 8) * 1.6);
+  margin-left: clamp(0.25rem * 8, calc(calc(0.25rem * 8) * 0.85) + 0.15vw * 8, calc(0.25rem * 8) * 1.6);
 }
 
 .mx-8 {
-  margin-inline: clamp(0.25rem * 8, calc(calc(0.25rem * 8) * 0.85) + (0.15vw * 8), calc(0.25rem * 8) * 1.6);
+  margin-inline: clamp(0.25rem * 8, calc(calc(0.25rem * 8) * 0.85) + 0.15vw * 8, calc(0.25rem * 8) * 1.6);
 }
 
 .my-8 {
-  margin-block: clamp(0.25rem * 8, calc(calc(0.25rem * 8) * 0.85) + (0.15vw * 8), calc(0.25rem * 8) * 1.6);
+  margin-block: clamp(0.25rem * 8, calc(calc(0.25rem * 8) * 0.85) + 0.15vw * 8, calc(0.25rem * 8) * 1.6);
 }
 
 .mx-auto {
@@ -3338,31 +3338,31 @@ input[type=submit] {
 }
 
 .ma-9 {
-  margin: clamp(0.25rem * 9, calc(calc(0.25rem * 9) * 0.85) + (0.15vw * 9), calc(0.25rem * 9) * 1.6);
+  margin: clamp(0.25rem * 9, calc(calc(0.25rem * 9) * 0.85) + 0.15vw * 9, calc(0.25rem * 9) * 1.6);
 }
 
 .mt-9 {
-  margin-top: clamp(0.25rem * 9, calc(calc(0.25rem * 9) * 0.85) + (0.15vw * 9), calc(0.25rem * 9) * 1.6);
+  margin-top: clamp(0.25rem * 9, calc(calc(0.25rem * 9) * 0.85) + 0.15vw * 9, calc(0.25rem * 9) * 1.6);
 }
 
 .mb-9 {
-  margin-bottom: clamp(0.25rem * 9, calc(calc(0.25rem * 9) * 0.85) + (0.15vw * 9), calc(0.25rem * 9) * 1.6);
+  margin-bottom: clamp(0.25rem * 9, calc(calc(0.25rem * 9) * 0.85) + 0.15vw * 9, calc(0.25rem * 9) * 1.6);
 }
 
 .mr-9 {
-  margin-right: clamp(0.25rem * 9, calc(calc(0.25rem * 9) * 0.85) + (0.15vw * 9), calc(0.25rem * 9) * 1.6);
+  margin-right: clamp(0.25rem * 9, calc(calc(0.25rem * 9) * 0.85) + 0.15vw * 9, calc(0.25rem * 9) * 1.6);
 }
 
 .ml-9 {
-  margin-left: clamp(0.25rem * 9, calc(calc(0.25rem * 9) * 0.85) + (0.15vw * 9), calc(0.25rem * 9) * 1.6);
+  margin-left: clamp(0.25rem * 9, calc(calc(0.25rem * 9) * 0.85) + 0.15vw * 9, calc(0.25rem * 9) * 1.6);
 }
 
 .mx-9 {
-  margin-inline: clamp(0.25rem * 9, calc(calc(0.25rem * 9) * 0.85) + (0.15vw * 9), calc(0.25rem * 9) * 1.6);
+  margin-inline: clamp(0.25rem * 9, calc(calc(0.25rem * 9) * 0.85) + 0.15vw * 9, calc(0.25rem * 9) * 1.6);
 }
 
 .my-9 {
-  margin-block: clamp(0.25rem * 9, calc(calc(0.25rem * 9) * 0.85) + (0.15vw * 9), calc(0.25rem * 9) * 1.6);
+  margin-block: clamp(0.25rem * 9, calc(calc(0.25rem * 9) * 0.85) + 0.15vw * 9, calc(0.25rem * 9) * 1.6);
 }
 
 .mx-auto {
@@ -3398,31 +3398,31 @@ input[type=submit] {
 }
 
 .ma-10 {
-  margin: clamp(0.25rem * 10, calc(calc(0.25rem * 10) * 0.85) + (0.15vw * 10), calc(0.25rem * 10) * 1.6);
+  margin: clamp(0.25rem * 10, calc(calc(0.25rem * 10) * 0.85) + 0.15vw * 10, calc(0.25rem * 10) * 1.6);
 }
 
 .mt-10 {
-  margin-top: clamp(0.25rem * 10, calc(calc(0.25rem * 10) * 0.85) + (0.15vw * 10), calc(0.25rem * 10) * 1.6);
+  margin-top: clamp(0.25rem * 10, calc(calc(0.25rem * 10) * 0.85) + 0.15vw * 10, calc(0.25rem * 10) * 1.6);
 }
 
 .mb-10 {
-  margin-bottom: clamp(0.25rem * 10, calc(calc(0.25rem * 10) * 0.85) + (0.15vw * 10), calc(0.25rem * 10) * 1.6);
+  margin-bottom: clamp(0.25rem * 10, calc(calc(0.25rem * 10) * 0.85) + 0.15vw * 10, calc(0.25rem * 10) * 1.6);
 }
 
 .mr-10 {
-  margin-right: clamp(0.25rem * 10, calc(calc(0.25rem * 10) * 0.85) + (0.15vw * 10), calc(0.25rem * 10) * 1.6);
+  margin-right: clamp(0.25rem * 10, calc(calc(0.25rem * 10) * 0.85) + 0.15vw * 10, calc(0.25rem * 10) * 1.6);
 }
 
 .ml-10 {
-  margin-left: clamp(0.25rem * 10, calc(calc(0.25rem * 10) * 0.85) + (0.15vw * 10), calc(0.25rem * 10) * 1.6);
+  margin-left: clamp(0.25rem * 10, calc(calc(0.25rem * 10) * 0.85) + 0.15vw * 10, calc(0.25rem * 10) * 1.6);
 }
 
 .mx-10 {
-  margin-inline: clamp(0.25rem * 10, calc(calc(0.25rem * 10) * 0.85) + (0.15vw * 10), calc(0.25rem * 10) * 1.6);
+  margin-inline: clamp(0.25rem * 10, calc(calc(0.25rem * 10) * 0.85) + 0.15vw * 10, calc(0.25rem * 10) * 1.6);
 }
 
 .my-10 {
-  margin-block: clamp(0.25rem * 10, calc(calc(0.25rem * 10) * 0.85) + (0.15vw * 10), calc(0.25rem * 10) * 1.6);
+  margin-block: clamp(0.25rem * 10, calc(calc(0.25rem * 10) * 0.85) + 0.15vw * 10, calc(0.25rem * 10) * 1.6);
 }
 
 .mx-auto {
@@ -3458,31 +3458,31 @@ input[type=submit] {
 }
 
 .ma-11 {
-  margin: clamp(0.25rem * 11, calc(calc(0.25rem * 11) * 0.85) + (0.15vw * 11), calc(0.25rem * 11) * 1.6);
+  margin: clamp(0.25rem * 11, calc(calc(0.25rem * 11) * 0.85) + 0.15vw * 11, calc(0.25rem * 11) * 1.6);
 }
 
 .mt-11 {
-  margin-top: clamp(0.25rem * 11, calc(calc(0.25rem * 11) * 0.85) + (0.15vw * 11), calc(0.25rem * 11) * 1.6);
+  margin-top: clamp(0.25rem * 11, calc(calc(0.25rem * 11) * 0.85) + 0.15vw * 11, calc(0.25rem * 11) * 1.6);
 }
 
 .mb-11 {
-  margin-bottom: clamp(0.25rem * 11, calc(calc(0.25rem * 11) * 0.85) + (0.15vw * 11), calc(0.25rem * 11) * 1.6);
+  margin-bottom: clamp(0.25rem * 11, calc(calc(0.25rem * 11) * 0.85) + 0.15vw * 11, calc(0.25rem * 11) * 1.6);
 }
 
 .mr-11 {
-  margin-right: clamp(0.25rem * 11, calc(calc(0.25rem * 11) * 0.85) + (0.15vw * 11), calc(0.25rem * 11) * 1.6);
+  margin-right: clamp(0.25rem * 11, calc(calc(0.25rem * 11) * 0.85) + 0.15vw * 11, calc(0.25rem * 11) * 1.6);
 }
 
 .ml-11 {
-  margin-left: clamp(0.25rem * 11, calc(calc(0.25rem * 11) * 0.85) + (0.15vw * 11), calc(0.25rem * 11) * 1.6);
+  margin-left: clamp(0.25rem * 11, calc(calc(0.25rem * 11) * 0.85) + 0.15vw * 11, calc(0.25rem * 11) * 1.6);
 }
 
 .mx-11 {
-  margin-inline: clamp(0.25rem * 11, calc(calc(0.25rem * 11) * 0.85) + (0.15vw * 11), calc(0.25rem * 11) * 1.6);
+  margin-inline: clamp(0.25rem * 11, calc(calc(0.25rem * 11) * 0.85) + 0.15vw * 11, calc(0.25rem * 11) * 1.6);
 }
 
 .my-11 {
-  margin-block: clamp(0.25rem * 11, calc(calc(0.25rem * 11) * 0.85) + (0.15vw * 11), calc(0.25rem * 11) * 1.6);
+  margin-block: clamp(0.25rem * 11, calc(calc(0.25rem * 11) * 0.85) + 0.15vw * 11, calc(0.25rem * 11) * 1.6);
 }
 
 .mx-auto {
@@ -3518,31 +3518,31 @@ input[type=submit] {
 }
 
 .ma-12 {
-  margin: clamp(0.25rem * 12, calc(calc(0.25rem * 12) * 0.85) + (0.15vw * 12), calc(0.25rem * 12) * 1.6);
+  margin: clamp(0.25rem * 12, calc(calc(0.25rem * 12) * 0.85) + 0.15vw * 12, calc(0.25rem * 12) * 1.6);
 }
 
 .mt-12 {
-  margin-top: clamp(0.25rem * 12, calc(calc(0.25rem * 12) * 0.85) + (0.15vw * 12), calc(0.25rem * 12) * 1.6);
+  margin-top: clamp(0.25rem * 12, calc(calc(0.25rem * 12) * 0.85) + 0.15vw * 12, calc(0.25rem * 12) * 1.6);
 }
 
 .mb-12 {
-  margin-bottom: clamp(0.25rem * 12, calc(calc(0.25rem * 12) * 0.85) + (0.15vw * 12), calc(0.25rem * 12) * 1.6);
+  margin-bottom: clamp(0.25rem * 12, calc(calc(0.25rem * 12) * 0.85) + 0.15vw * 12, calc(0.25rem * 12) * 1.6);
 }
 
 .mr-12 {
-  margin-right: clamp(0.25rem * 12, calc(calc(0.25rem * 12) * 0.85) + (0.15vw * 12), calc(0.25rem * 12) * 1.6);
+  margin-right: clamp(0.25rem * 12, calc(calc(0.25rem * 12) * 0.85) + 0.15vw * 12, calc(0.25rem * 12) * 1.6);
 }
 
 .ml-12 {
-  margin-left: clamp(0.25rem * 12, calc(calc(0.25rem * 12) * 0.85) + (0.15vw * 12), calc(0.25rem * 12) * 1.6);
+  margin-left: clamp(0.25rem * 12, calc(calc(0.25rem * 12) * 0.85) + 0.15vw * 12, calc(0.25rem * 12) * 1.6);
 }
 
 .mx-12 {
-  margin-inline: clamp(0.25rem * 12, calc(calc(0.25rem * 12) * 0.85) + (0.15vw * 12), calc(0.25rem * 12) * 1.6);
+  margin-inline: clamp(0.25rem * 12, calc(calc(0.25rem * 12) * 0.85) + 0.15vw * 12, calc(0.25rem * 12) * 1.6);
 }
 
 .my-12 {
-  margin-block: clamp(0.25rem * 12, calc(calc(0.25rem * 12) * 0.85) + (0.15vw * 12), calc(0.25rem * 12) * 1.6);
+  margin-block: clamp(0.25rem * 12, calc(calc(0.25rem * 12) * 0.85) + 0.15vw * 12, calc(0.25rem * 12) * 1.6);
 }
 
 .mx-auto {
@@ -3578,31 +3578,31 @@ input[type=submit] {
 }
 
 .ma-13 {
-  margin: clamp(0.25rem * 13, calc(calc(0.25rem * 13) * 0.85) + (0.15vw * 13), calc(0.25rem * 13) * 1.6);
+  margin: clamp(0.25rem * 13, calc(calc(0.25rem * 13) * 0.85) + 0.15vw * 13, calc(0.25rem * 13) * 1.6);
 }
 
 .mt-13 {
-  margin-top: clamp(0.25rem * 13, calc(calc(0.25rem * 13) * 0.85) + (0.15vw * 13), calc(0.25rem * 13) * 1.6);
+  margin-top: clamp(0.25rem * 13, calc(calc(0.25rem * 13) * 0.85) + 0.15vw * 13, calc(0.25rem * 13) * 1.6);
 }
 
 .mb-13 {
-  margin-bottom: clamp(0.25rem * 13, calc(calc(0.25rem * 13) * 0.85) + (0.15vw * 13), calc(0.25rem * 13) * 1.6);
+  margin-bottom: clamp(0.25rem * 13, calc(calc(0.25rem * 13) * 0.85) + 0.15vw * 13, calc(0.25rem * 13) * 1.6);
 }
 
 .mr-13 {
-  margin-right: clamp(0.25rem * 13, calc(calc(0.25rem * 13) * 0.85) + (0.15vw * 13), calc(0.25rem * 13) * 1.6);
+  margin-right: clamp(0.25rem * 13, calc(calc(0.25rem * 13) * 0.85) + 0.15vw * 13, calc(0.25rem * 13) * 1.6);
 }
 
 .ml-13 {
-  margin-left: clamp(0.25rem * 13, calc(calc(0.25rem * 13) * 0.85) + (0.15vw * 13), calc(0.25rem * 13) * 1.6);
+  margin-left: clamp(0.25rem * 13, calc(calc(0.25rem * 13) * 0.85) + 0.15vw * 13, calc(0.25rem * 13) * 1.6);
 }
 
 .mx-13 {
-  margin-inline: clamp(0.25rem * 13, calc(calc(0.25rem * 13) * 0.85) + (0.15vw * 13), calc(0.25rem * 13) * 1.6);
+  margin-inline: clamp(0.25rem * 13, calc(calc(0.25rem * 13) * 0.85) + 0.15vw * 13, calc(0.25rem * 13) * 1.6);
 }
 
 .my-13 {
-  margin-block: clamp(0.25rem * 13, calc(calc(0.25rem * 13) * 0.85) + (0.15vw * 13), calc(0.25rem * 13) * 1.6);
+  margin-block: clamp(0.25rem * 13, calc(calc(0.25rem * 13) * 0.85) + 0.15vw * 13, calc(0.25rem * 13) * 1.6);
 }
 
 .mx-auto {
@@ -3638,31 +3638,31 @@ input[type=submit] {
 }
 
 .ma-14 {
-  margin: clamp(0.25rem * 14, calc(calc(0.25rem * 14) * 0.85) + (0.15vw * 14), calc(0.25rem * 14) * 1.6);
+  margin: clamp(0.25rem * 14, calc(calc(0.25rem * 14) * 0.85) + 0.15vw * 14, calc(0.25rem * 14) * 1.6);
 }
 
 .mt-14 {
-  margin-top: clamp(0.25rem * 14, calc(calc(0.25rem * 14) * 0.85) + (0.15vw * 14), calc(0.25rem * 14) * 1.6);
+  margin-top: clamp(0.25rem * 14, calc(calc(0.25rem * 14) * 0.85) + 0.15vw * 14, calc(0.25rem * 14) * 1.6);
 }
 
 .mb-14 {
-  margin-bottom: clamp(0.25rem * 14, calc(calc(0.25rem * 14) * 0.85) + (0.15vw * 14), calc(0.25rem * 14) * 1.6);
+  margin-bottom: clamp(0.25rem * 14, calc(calc(0.25rem * 14) * 0.85) + 0.15vw * 14, calc(0.25rem * 14) * 1.6);
 }
 
 .mr-14 {
-  margin-right: clamp(0.25rem * 14, calc(calc(0.25rem * 14) * 0.85) + (0.15vw * 14), calc(0.25rem * 14) * 1.6);
+  margin-right: clamp(0.25rem * 14, calc(calc(0.25rem * 14) * 0.85) + 0.15vw * 14, calc(0.25rem * 14) * 1.6);
 }
 
 .ml-14 {
-  margin-left: clamp(0.25rem * 14, calc(calc(0.25rem * 14) * 0.85) + (0.15vw * 14), calc(0.25rem * 14) * 1.6);
+  margin-left: clamp(0.25rem * 14, calc(calc(0.25rem * 14) * 0.85) + 0.15vw * 14, calc(0.25rem * 14) * 1.6);
 }
 
 .mx-14 {
-  margin-inline: clamp(0.25rem * 14, calc(calc(0.25rem * 14) * 0.85) + (0.15vw * 14), calc(0.25rem * 14) * 1.6);
+  margin-inline: clamp(0.25rem * 14, calc(calc(0.25rem * 14) * 0.85) + 0.15vw * 14, calc(0.25rem * 14) * 1.6);
 }
 
 .my-14 {
-  margin-block: clamp(0.25rem * 14, calc(calc(0.25rem * 14) * 0.85) + (0.15vw * 14), calc(0.25rem * 14) * 1.6);
+  margin-block: clamp(0.25rem * 14, calc(calc(0.25rem * 14) * 0.85) + 0.15vw * 14, calc(0.25rem * 14) * 1.6);
 }
 
 .mx-auto {
@@ -3698,31 +3698,31 @@ input[type=submit] {
 }
 
 .ma-15 {
-  margin: clamp(0.25rem * 15, calc(calc(0.25rem * 15) * 0.85) + (0.15vw * 15), calc(0.25rem * 15) * 1.6);
+  margin: clamp(0.25rem * 15, calc(calc(0.25rem * 15) * 0.85) + 0.15vw * 15, calc(0.25rem * 15) * 1.6);
 }
 
 .mt-15 {
-  margin-top: clamp(0.25rem * 15, calc(calc(0.25rem * 15) * 0.85) + (0.15vw * 15), calc(0.25rem * 15) * 1.6);
+  margin-top: clamp(0.25rem * 15, calc(calc(0.25rem * 15) * 0.85) + 0.15vw * 15, calc(0.25rem * 15) * 1.6);
 }
 
 .mb-15 {
-  margin-bottom: clamp(0.25rem * 15, calc(calc(0.25rem * 15) * 0.85) + (0.15vw * 15), calc(0.25rem * 15) * 1.6);
+  margin-bottom: clamp(0.25rem * 15, calc(calc(0.25rem * 15) * 0.85) + 0.15vw * 15, calc(0.25rem * 15) * 1.6);
 }
 
 .mr-15 {
-  margin-right: clamp(0.25rem * 15, calc(calc(0.25rem * 15) * 0.85) + (0.15vw * 15), calc(0.25rem * 15) * 1.6);
+  margin-right: clamp(0.25rem * 15, calc(calc(0.25rem * 15) * 0.85) + 0.15vw * 15, calc(0.25rem * 15) * 1.6);
 }
 
 .ml-15 {
-  margin-left: clamp(0.25rem * 15, calc(calc(0.25rem * 15) * 0.85) + (0.15vw * 15), calc(0.25rem * 15) * 1.6);
+  margin-left: clamp(0.25rem * 15, calc(calc(0.25rem * 15) * 0.85) + 0.15vw * 15, calc(0.25rem * 15) * 1.6);
 }
 
 .mx-15 {
-  margin-inline: clamp(0.25rem * 15, calc(calc(0.25rem * 15) * 0.85) + (0.15vw * 15), calc(0.25rem * 15) * 1.6);
+  margin-inline: clamp(0.25rem * 15, calc(calc(0.25rem * 15) * 0.85) + 0.15vw * 15, calc(0.25rem * 15) * 1.6);
 }
 
 .my-15 {
-  margin-block: clamp(0.25rem * 15, calc(calc(0.25rem * 15) * 0.85) + (0.15vw * 15), calc(0.25rem * 15) * 1.6);
+  margin-block: clamp(0.25rem * 15, calc(calc(0.25rem * 15) * 0.85) + 0.15vw * 15, calc(0.25rem * 15) * 1.6);
 }
 
 .mx-auto {
@@ -3758,31 +3758,31 @@ input[type=submit] {
 }
 
 .ma-16 {
-  margin: clamp(0.25rem * 16, calc(calc(0.25rem * 16) * 0.85) + (0.15vw * 16), calc(0.25rem * 16) * 1.6);
+  margin: clamp(0.25rem * 16, calc(calc(0.25rem * 16) * 0.85) + 0.15vw * 16, calc(0.25rem * 16) * 1.6);
 }
 
 .mt-16 {
-  margin-top: clamp(0.25rem * 16, calc(calc(0.25rem * 16) * 0.85) + (0.15vw * 16), calc(0.25rem * 16) * 1.6);
+  margin-top: clamp(0.25rem * 16, calc(calc(0.25rem * 16) * 0.85) + 0.15vw * 16, calc(0.25rem * 16) * 1.6);
 }
 
 .mb-16 {
-  margin-bottom: clamp(0.25rem * 16, calc(calc(0.25rem * 16) * 0.85) + (0.15vw * 16), calc(0.25rem * 16) * 1.6);
+  margin-bottom: clamp(0.25rem * 16, calc(calc(0.25rem * 16) * 0.85) + 0.15vw * 16, calc(0.25rem * 16) * 1.6);
 }
 
 .mr-16 {
-  margin-right: clamp(0.25rem * 16, calc(calc(0.25rem * 16) * 0.85) + (0.15vw * 16), calc(0.25rem * 16) * 1.6);
+  margin-right: clamp(0.25rem * 16, calc(calc(0.25rem * 16) * 0.85) + 0.15vw * 16, calc(0.25rem * 16) * 1.6);
 }
 
 .ml-16 {
-  margin-left: clamp(0.25rem * 16, calc(calc(0.25rem * 16) * 0.85) + (0.15vw * 16), calc(0.25rem * 16) * 1.6);
+  margin-left: clamp(0.25rem * 16, calc(calc(0.25rem * 16) * 0.85) + 0.15vw * 16, calc(0.25rem * 16) * 1.6);
 }
 
 .mx-16 {
-  margin-inline: clamp(0.25rem * 16, calc(calc(0.25rem * 16) * 0.85) + (0.15vw * 16), calc(0.25rem * 16) * 1.6);
+  margin-inline: clamp(0.25rem * 16, calc(calc(0.25rem * 16) * 0.85) + 0.15vw * 16, calc(0.25rem * 16) * 1.6);
 }
 
 .my-16 {
-  margin-block: clamp(0.25rem * 16, calc(calc(0.25rem * 16) * 0.85) + (0.15vw * 16), calc(0.25rem * 16) * 1.6);
+  margin-block: clamp(0.25rem * 16, calc(calc(0.25rem * 16) * 0.85) + 0.15vw * 16, calc(0.25rem * 16) * 1.6);
 }
 
 .mx-auto {
@@ -3818,31 +3818,31 @@ input[type=submit] {
 }
 
 .ma-17 {
-  margin: clamp(0.25rem * 17, calc(calc(0.25rem * 17) * 0.85) + (0.15vw * 17), calc(0.25rem * 17) * 1.6);
+  margin: clamp(0.25rem * 17, calc(calc(0.25rem * 17) * 0.85) + 0.15vw * 17, calc(0.25rem * 17) * 1.6);
 }
 
 .mt-17 {
-  margin-top: clamp(0.25rem * 17, calc(calc(0.25rem * 17) * 0.85) + (0.15vw * 17), calc(0.25rem * 17) * 1.6);
+  margin-top: clamp(0.25rem * 17, calc(calc(0.25rem * 17) * 0.85) + 0.15vw * 17, calc(0.25rem * 17) * 1.6);
 }
 
 .mb-17 {
-  margin-bottom: clamp(0.25rem * 17, calc(calc(0.25rem * 17) * 0.85) + (0.15vw * 17), calc(0.25rem * 17) * 1.6);
+  margin-bottom: clamp(0.25rem * 17, calc(calc(0.25rem * 17) * 0.85) + 0.15vw * 17, calc(0.25rem * 17) * 1.6);
 }
 
 .mr-17 {
-  margin-right: clamp(0.25rem * 17, calc(calc(0.25rem * 17) * 0.85) + (0.15vw * 17), calc(0.25rem * 17) * 1.6);
+  margin-right: clamp(0.25rem * 17, calc(calc(0.25rem * 17) * 0.85) + 0.15vw * 17, calc(0.25rem * 17) * 1.6);
 }
 
 .ml-17 {
-  margin-left: clamp(0.25rem * 17, calc(calc(0.25rem * 17) * 0.85) + (0.15vw * 17), calc(0.25rem * 17) * 1.6);
+  margin-left: clamp(0.25rem * 17, calc(calc(0.25rem * 17) * 0.85) + 0.15vw * 17, calc(0.25rem * 17) * 1.6);
 }
 
 .mx-17 {
-  margin-inline: clamp(0.25rem * 17, calc(calc(0.25rem * 17) * 0.85) + (0.15vw * 17), calc(0.25rem * 17) * 1.6);
+  margin-inline: clamp(0.25rem * 17, calc(calc(0.25rem * 17) * 0.85) + 0.15vw * 17, calc(0.25rem * 17) * 1.6);
 }
 
 .my-17 {
-  margin-block: clamp(0.25rem * 17, calc(calc(0.25rem * 17) * 0.85) + (0.15vw * 17), calc(0.25rem * 17) * 1.6);
+  margin-block: clamp(0.25rem * 17, calc(calc(0.25rem * 17) * 0.85) + 0.15vw * 17, calc(0.25rem * 17) * 1.6);
 }
 
 .mx-auto {
@@ -3878,31 +3878,31 @@ input[type=submit] {
 }
 
 .ma-18 {
-  margin: clamp(0.25rem * 18, calc(calc(0.25rem * 18) * 0.85) + (0.15vw * 18), calc(0.25rem * 18) * 1.6);
+  margin: clamp(0.25rem * 18, calc(calc(0.25rem * 18) * 0.85) + 0.15vw * 18, calc(0.25rem * 18) * 1.6);
 }
 
 .mt-18 {
-  margin-top: clamp(0.25rem * 18, calc(calc(0.25rem * 18) * 0.85) + (0.15vw * 18), calc(0.25rem * 18) * 1.6);
+  margin-top: clamp(0.25rem * 18, calc(calc(0.25rem * 18) * 0.85) + 0.15vw * 18, calc(0.25rem * 18) * 1.6);
 }
 
 .mb-18 {
-  margin-bottom: clamp(0.25rem * 18, calc(calc(0.25rem * 18) * 0.85) + (0.15vw * 18), calc(0.25rem * 18) * 1.6);
+  margin-bottom: clamp(0.25rem * 18, calc(calc(0.25rem * 18) * 0.85) + 0.15vw * 18, calc(0.25rem * 18) * 1.6);
 }
 
 .mr-18 {
-  margin-right: clamp(0.25rem * 18, calc(calc(0.25rem * 18) * 0.85) + (0.15vw * 18), calc(0.25rem * 18) * 1.6);
+  margin-right: clamp(0.25rem * 18, calc(calc(0.25rem * 18) * 0.85) + 0.15vw * 18, calc(0.25rem * 18) * 1.6);
 }
 
 .ml-18 {
-  margin-left: clamp(0.25rem * 18, calc(calc(0.25rem * 18) * 0.85) + (0.15vw * 18), calc(0.25rem * 18) * 1.6);
+  margin-left: clamp(0.25rem * 18, calc(calc(0.25rem * 18) * 0.85) + 0.15vw * 18, calc(0.25rem * 18) * 1.6);
 }
 
 .mx-18 {
-  margin-inline: clamp(0.25rem * 18, calc(calc(0.25rem * 18) * 0.85) + (0.15vw * 18), calc(0.25rem * 18) * 1.6);
+  margin-inline: clamp(0.25rem * 18, calc(calc(0.25rem * 18) * 0.85) + 0.15vw * 18, calc(0.25rem * 18) * 1.6);
 }
 
 .my-18 {
-  margin-block: clamp(0.25rem * 18, calc(calc(0.25rem * 18) * 0.85) + (0.15vw * 18), calc(0.25rem * 18) * 1.6);
+  margin-block: clamp(0.25rem * 18, calc(calc(0.25rem * 18) * 0.85) + 0.15vw * 18, calc(0.25rem * 18) * 1.6);
 }
 
 .mx-auto {
@@ -3938,31 +3938,31 @@ input[type=submit] {
 }
 
 .ma-19 {
-  margin: clamp(0.25rem * 19, calc(calc(0.25rem * 19) * 0.85) + (0.15vw * 19), calc(0.25rem * 19) * 1.6);
+  margin: clamp(0.25rem * 19, calc(calc(0.25rem * 19) * 0.85) + 0.15vw * 19, calc(0.25rem * 19) * 1.6);
 }
 
 .mt-19 {
-  margin-top: clamp(0.25rem * 19, calc(calc(0.25rem * 19) * 0.85) + (0.15vw * 19), calc(0.25rem * 19) * 1.6);
+  margin-top: clamp(0.25rem * 19, calc(calc(0.25rem * 19) * 0.85) + 0.15vw * 19, calc(0.25rem * 19) * 1.6);
 }
 
 .mb-19 {
-  margin-bottom: clamp(0.25rem * 19, calc(calc(0.25rem * 19) * 0.85) + (0.15vw * 19), calc(0.25rem * 19) * 1.6);
+  margin-bottom: clamp(0.25rem * 19, calc(calc(0.25rem * 19) * 0.85) + 0.15vw * 19, calc(0.25rem * 19) * 1.6);
 }
 
 .mr-19 {
-  margin-right: clamp(0.25rem * 19, calc(calc(0.25rem * 19) * 0.85) + (0.15vw * 19), calc(0.25rem * 19) * 1.6);
+  margin-right: clamp(0.25rem * 19, calc(calc(0.25rem * 19) * 0.85) + 0.15vw * 19, calc(0.25rem * 19) * 1.6);
 }
 
 .ml-19 {
-  margin-left: clamp(0.25rem * 19, calc(calc(0.25rem * 19) * 0.85) + (0.15vw * 19), calc(0.25rem * 19) * 1.6);
+  margin-left: clamp(0.25rem * 19, calc(calc(0.25rem * 19) * 0.85) + 0.15vw * 19, calc(0.25rem * 19) * 1.6);
 }
 
 .mx-19 {
-  margin-inline: clamp(0.25rem * 19, calc(calc(0.25rem * 19) * 0.85) + (0.15vw * 19), calc(0.25rem * 19) * 1.6);
+  margin-inline: clamp(0.25rem * 19, calc(calc(0.25rem * 19) * 0.85) + 0.15vw * 19, calc(0.25rem * 19) * 1.6);
 }
 
 .my-19 {
-  margin-block: clamp(0.25rem * 19, calc(calc(0.25rem * 19) * 0.85) + (0.15vw * 19), calc(0.25rem * 19) * 1.6);
+  margin-block: clamp(0.25rem * 19, calc(calc(0.25rem * 19) * 0.85) + 0.15vw * 19, calc(0.25rem * 19) * 1.6);
 }
 
 .mx-auto {
@@ -3998,31 +3998,31 @@ input[type=submit] {
 }
 
 .ma-20 {
-  margin: clamp(0.25rem * 20, calc(calc(0.25rem * 20) * 0.85) + (0.15vw * 20), calc(0.25rem * 20) * 1.6);
+  margin: clamp(0.25rem * 20, calc(calc(0.25rem * 20) * 0.85) + 0.15vw * 20, calc(0.25rem * 20) * 1.6);
 }
 
 .mt-20 {
-  margin-top: clamp(0.25rem * 20, calc(calc(0.25rem * 20) * 0.85) + (0.15vw * 20), calc(0.25rem * 20) * 1.6);
+  margin-top: clamp(0.25rem * 20, calc(calc(0.25rem * 20) * 0.85) + 0.15vw * 20, calc(0.25rem * 20) * 1.6);
 }
 
 .mb-20 {
-  margin-bottom: clamp(0.25rem * 20, calc(calc(0.25rem * 20) * 0.85) + (0.15vw * 20), calc(0.25rem * 20) * 1.6);
+  margin-bottom: clamp(0.25rem * 20, calc(calc(0.25rem * 20) * 0.85) + 0.15vw * 20, calc(0.25rem * 20) * 1.6);
 }
 
 .mr-20 {
-  margin-right: clamp(0.25rem * 20, calc(calc(0.25rem * 20) * 0.85) + (0.15vw * 20), calc(0.25rem * 20) * 1.6);
+  margin-right: clamp(0.25rem * 20, calc(calc(0.25rem * 20) * 0.85) + 0.15vw * 20, calc(0.25rem * 20) * 1.6);
 }
 
 .ml-20 {
-  margin-left: clamp(0.25rem * 20, calc(calc(0.25rem * 20) * 0.85) + (0.15vw * 20), calc(0.25rem * 20) * 1.6);
+  margin-left: clamp(0.25rem * 20, calc(calc(0.25rem * 20) * 0.85) + 0.15vw * 20, calc(0.25rem * 20) * 1.6);
 }
 
 .mx-20 {
-  margin-inline: clamp(0.25rem * 20, calc(calc(0.25rem * 20) * 0.85) + (0.15vw * 20), calc(0.25rem * 20) * 1.6);
+  margin-inline: clamp(0.25rem * 20, calc(calc(0.25rem * 20) * 0.85) + 0.15vw * 20, calc(0.25rem * 20) * 1.6);
 }
 
 .my-20 {
-  margin-block: clamp(0.25rem * 20, calc(calc(0.25rem * 20) * 0.85) + (0.15vw * 20), calc(0.25rem * 20) * 1.6);
+  margin-block: clamp(0.25rem * 20, calc(calc(0.25rem * 20) * 0.85) + 0.15vw * 20, calc(0.25rem * 20) * 1.6);
 }
 
 .mx-auto {
@@ -4058,31 +4058,31 @@ input[type=submit] {
 }
 
 .ma-21 {
-  margin: clamp(0.25rem * 21, calc(calc(0.25rem * 21) * 0.85) + (0.15vw * 21), calc(0.25rem * 21) * 1.6);
+  margin: clamp(0.25rem * 21, calc(calc(0.25rem * 21) * 0.85) + 0.15vw * 21, calc(0.25rem * 21) * 1.6);
 }
 
 .mt-21 {
-  margin-top: clamp(0.25rem * 21, calc(calc(0.25rem * 21) * 0.85) + (0.15vw * 21), calc(0.25rem * 21) * 1.6);
+  margin-top: clamp(0.25rem * 21, calc(calc(0.25rem * 21) * 0.85) + 0.15vw * 21, calc(0.25rem * 21) * 1.6);
 }
 
 .mb-21 {
-  margin-bottom: clamp(0.25rem * 21, calc(calc(0.25rem * 21) * 0.85) + (0.15vw * 21), calc(0.25rem * 21) * 1.6);
+  margin-bottom: clamp(0.25rem * 21, calc(calc(0.25rem * 21) * 0.85) + 0.15vw * 21, calc(0.25rem * 21) * 1.6);
 }
 
 .mr-21 {
-  margin-right: clamp(0.25rem * 21, calc(calc(0.25rem * 21) * 0.85) + (0.15vw * 21), calc(0.25rem * 21) * 1.6);
+  margin-right: clamp(0.25rem * 21, calc(calc(0.25rem * 21) * 0.85) + 0.15vw * 21, calc(0.25rem * 21) * 1.6);
 }
 
 .ml-21 {
-  margin-left: clamp(0.25rem * 21, calc(calc(0.25rem * 21) * 0.85) + (0.15vw * 21), calc(0.25rem * 21) * 1.6);
+  margin-left: clamp(0.25rem * 21, calc(calc(0.25rem * 21) * 0.85) + 0.15vw * 21, calc(0.25rem * 21) * 1.6);
 }
 
 .mx-21 {
-  margin-inline: clamp(0.25rem * 21, calc(calc(0.25rem * 21) * 0.85) + (0.15vw * 21), calc(0.25rem * 21) * 1.6);
+  margin-inline: clamp(0.25rem * 21, calc(calc(0.25rem * 21) * 0.85) + 0.15vw * 21, calc(0.25rem * 21) * 1.6);
 }
 
 .my-21 {
-  margin-block: clamp(0.25rem * 21, calc(calc(0.25rem * 21) * 0.85) + (0.15vw * 21), calc(0.25rem * 21) * 1.6);
+  margin-block: clamp(0.25rem * 21, calc(calc(0.25rem * 21) * 0.85) + 0.15vw * 21, calc(0.25rem * 21) * 1.6);
 }
 
 .mx-auto {
@@ -4118,31 +4118,31 @@ input[type=submit] {
 }
 
 .ma-22 {
-  margin: clamp(0.25rem * 22, calc(calc(0.25rem * 22) * 0.85) + (0.15vw * 22), calc(0.25rem * 22) * 1.6);
+  margin: clamp(0.25rem * 22, calc(calc(0.25rem * 22) * 0.85) + 0.15vw * 22, calc(0.25rem * 22) * 1.6);
 }
 
 .mt-22 {
-  margin-top: clamp(0.25rem * 22, calc(calc(0.25rem * 22) * 0.85) + (0.15vw * 22), calc(0.25rem * 22) * 1.6);
+  margin-top: clamp(0.25rem * 22, calc(calc(0.25rem * 22) * 0.85) + 0.15vw * 22, calc(0.25rem * 22) * 1.6);
 }
 
 .mb-22 {
-  margin-bottom: clamp(0.25rem * 22, calc(calc(0.25rem * 22) * 0.85) + (0.15vw * 22), calc(0.25rem * 22) * 1.6);
+  margin-bottom: clamp(0.25rem * 22, calc(calc(0.25rem * 22) * 0.85) + 0.15vw * 22, calc(0.25rem * 22) * 1.6);
 }
 
 .mr-22 {
-  margin-right: clamp(0.25rem * 22, calc(calc(0.25rem * 22) * 0.85) + (0.15vw * 22), calc(0.25rem * 22) * 1.6);
+  margin-right: clamp(0.25rem * 22, calc(calc(0.25rem * 22) * 0.85) + 0.15vw * 22, calc(0.25rem * 22) * 1.6);
 }
 
 .ml-22 {
-  margin-left: clamp(0.25rem * 22, calc(calc(0.25rem * 22) * 0.85) + (0.15vw * 22), calc(0.25rem * 22) * 1.6);
+  margin-left: clamp(0.25rem * 22, calc(calc(0.25rem * 22) * 0.85) + 0.15vw * 22, calc(0.25rem * 22) * 1.6);
 }
 
 .mx-22 {
-  margin-inline: clamp(0.25rem * 22, calc(calc(0.25rem * 22) * 0.85) + (0.15vw * 22), calc(0.25rem * 22) * 1.6);
+  margin-inline: clamp(0.25rem * 22, calc(calc(0.25rem * 22) * 0.85) + 0.15vw * 22, calc(0.25rem * 22) * 1.6);
 }
 
 .my-22 {
-  margin-block: clamp(0.25rem * 22, calc(calc(0.25rem * 22) * 0.85) + (0.15vw * 22), calc(0.25rem * 22) * 1.6);
+  margin-block: clamp(0.25rem * 22, calc(calc(0.25rem * 22) * 0.85) + 0.15vw * 22, calc(0.25rem * 22) * 1.6);
 }
 
 .mx-auto {
@@ -4178,31 +4178,31 @@ input[type=submit] {
 }
 
 .ma-23 {
-  margin: clamp(0.25rem * 23, calc(calc(0.25rem * 23) * 0.85) + (0.15vw * 23), calc(0.25rem * 23) * 1.6);
+  margin: clamp(0.25rem * 23, calc(calc(0.25rem * 23) * 0.85) + 0.15vw * 23, calc(0.25rem * 23) * 1.6);
 }
 
 .mt-23 {
-  margin-top: clamp(0.25rem * 23, calc(calc(0.25rem * 23) * 0.85) + (0.15vw * 23), calc(0.25rem * 23) * 1.6);
+  margin-top: clamp(0.25rem * 23, calc(calc(0.25rem * 23) * 0.85) + 0.15vw * 23, calc(0.25rem * 23) * 1.6);
 }
 
 .mb-23 {
-  margin-bottom: clamp(0.25rem * 23, calc(calc(0.25rem * 23) * 0.85) + (0.15vw * 23), calc(0.25rem * 23) * 1.6);
+  margin-bottom: clamp(0.25rem * 23, calc(calc(0.25rem * 23) * 0.85) + 0.15vw * 23, calc(0.25rem * 23) * 1.6);
 }
 
 .mr-23 {
-  margin-right: clamp(0.25rem * 23, calc(calc(0.25rem * 23) * 0.85) + (0.15vw * 23), calc(0.25rem * 23) * 1.6);
+  margin-right: clamp(0.25rem * 23, calc(calc(0.25rem * 23) * 0.85) + 0.15vw * 23, calc(0.25rem * 23) * 1.6);
 }
 
 .ml-23 {
-  margin-left: clamp(0.25rem * 23, calc(calc(0.25rem * 23) * 0.85) + (0.15vw * 23), calc(0.25rem * 23) * 1.6);
+  margin-left: clamp(0.25rem * 23, calc(calc(0.25rem * 23) * 0.85) + 0.15vw * 23, calc(0.25rem * 23) * 1.6);
 }
 
 .mx-23 {
-  margin-inline: clamp(0.25rem * 23, calc(calc(0.25rem * 23) * 0.85) + (0.15vw * 23), calc(0.25rem * 23) * 1.6);
+  margin-inline: clamp(0.25rem * 23, calc(calc(0.25rem * 23) * 0.85) + 0.15vw * 23, calc(0.25rem * 23) * 1.6);
 }
 
 .my-23 {
-  margin-block: clamp(0.25rem * 23, calc(calc(0.25rem * 23) * 0.85) + (0.15vw * 23), calc(0.25rem * 23) * 1.6);
+  margin-block: clamp(0.25rem * 23, calc(calc(0.25rem * 23) * 0.85) + 0.15vw * 23, calc(0.25rem * 23) * 1.6);
 }
 
 .mx-auto {
@@ -4238,31 +4238,31 @@ input[type=submit] {
 }
 
 .ma-24 {
-  margin: clamp(0.25rem * 24, calc(calc(0.25rem * 24) * 0.85) + (0.15vw * 24), calc(0.25rem * 24) * 1.6);
+  margin: clamp(0.25rem * 24, calc(calc(0.25rem * 24) * 0.85) + 0.15vw * 24, calc(0.25rem * 24) * 1.6);
 }
 
 .mt-24 {
-  margin-top: clamp(0.25rem * 24, calc(calc(0.25rem * 24) * 0.85) + (0.15vw * 24), calc(0.25rem * 24) * 1.6);
+  margin-top: clamp(0.25rem * 24, calc(calc(0.25rem * 24) * 0.85) + 0.15vw * 24, calc(0.25rem * 24) * 1.6);
 }
 
 .mb-24 {
-  margin-bottom: clamp(0.25rem * 24, calc(calc(0.25rem * 24) * 0.85) + (0.15vw * 24), calc(0.25rem * 24) * 1.6);
+  margin-bottom: clamp(0.25rem * 24, calc(calc(0.25rem * 24) * 0.85) + 0.15vw * 24, calc(0.25rem * 24) * 1.6);
 }
 
 .mr-24 {
-  margin-right: clamp(0.25rem * 24, calc(calc(0.25rem * 24) * 0.85) + (0.15vw * 24), calc(0.25rem * 24) * 1.6);
+  margin-right: clamp(0.25rem * 24, calc(calc(0.25rem * 24) * 0.85) + 0.15vw * 24, calc(0.25rem * 24) * 1.6);
 }
 
 .ml-24 {
-  margin-left: clamp(0.25rem * 24, calc(calc(0.25rem * 24) * 0.85) + (0.15vw * 24), calc(0.25rem * 24) * 1.6);
+  margin-left: clamp(0.25rem * 24, calc(calc(0.25rem * 24) * 0.85) + 0.15vw * 24, calc(0.25rem * 24) * 1.6);
 }
 
 .mx-24 {
-  margin-inline: clamp(0.25rem * 24, calc(calc(0.25rem * 24) * 0.85) + (0.15vw * 24), calc(0.25rem * 24) * 1.6);
+  margin-inline: clamp(0.25rem * 24, calc(calc(0.25rem * 24) * 0.85) + 0.15vw * 24, calc(0.25rem * 24) * 1.6);
 }
 
 .my-24 {
-  margin-block: clamp(0.25rem * 24, calc(calc(0.25rem * 24) * 0.85) + (0.15vw * 24), calc(0.25rem * 24) * 1.6);
+  margin-block: clamp(0.25rem * 24, calc(calc(0.25rem * 24) * 0.85) + 0.15vw * 24, calc(0.25rem * 24) * 1.6);
 }
 
 .mx-auto {
@@ -4298,31 +4298,31 @@ input[type=submit] {
 }
 
 .ma-25 {
-  margin: clamp(0.25rem * 25, calc(calc(0.25rem * 25) * 0.85) + (0.15vw * 25), calc(0.25rem * 25) * 1.6);
+  margin: clamp(0.25rem * 25, calc(calc(0.25rem * 25) * 0.85) + 0.15vw * 25, calc(0.25rem * 25) * 1.6);
 }
 
 .mt-25 {
-  margin-top: clamp(0.25rem * 25, calc(calc(0.25rem * 25) * 0.85) + (0.15vw * 25), calc(0.25rem * 25) * 1.6);
+  margin-top: clamp(0.25rem * 25, calc(calc(0.25rem * 25) * 0.85) + 0.15vw * 25, calc(0.25rem * 25) * 1.6);
 }
 
 .mb-25 {
-  margin-bottom: clamp(0.25rem * 25, calc(calc(0.25rem * 25) * 0.85) + (0.15vw * 25), calc(0.25rem * 25) * 1.6);
+  margin-bottom: clamp(0.25rem * 25, calc(calc(0.25rem * 25) * 0.85) + 0.15vw * 25, calc(0.25rem * 25) * 1.6);
 }
 
 .mr-25 {
-  margin-right: clamp(0.25rem * 25, calc(calc(0.25rem * 25) * 0.85) + (0.15vw * 25), calc(0.25rem * 25) * 1.6);
+  margin-right: clamp(0.25rem * 25, calc(calc(0.25rem * 25) * 0.85) + 0.15vw * 25, calc(0.25rem * 25) * 1.6);
 }
 
 .ml-25 {
-  margin-left: clamp(0.25rem * 25, calc(calc(0.25rem * 25) * 0.85) + (0.15vw * 25), calc(0.25rem * 25) * 1.6);
+  margin-left: clamp(0.25rem * 25, calc(calc(0.25rem * 25) * 0.85) + 0.15vw * 25, calc(0.25rem * 25) * 1.6);
 }
 
 .mx-25 {
-  margin-inline: clamp(0.25rem * 25, calc(calc(0.25rem * 25) * 0.85) + (0.15vw * 25), calc(0.25rem * 25) * 1.6);
+  margin-inline: clamp(0.25rem * 25, calc(calc(0.25rem * 25) * 0.85) + 0.15vw * 25, calc(0.25rem * 25) * 1.6);
 }
 
 .my-25 {
-  margin-block: clamp(0.25rem * 25, calc(calc(0.25rem * 25) * 0.85) + (0.15vw * 25), calc(0.25rem * 25) * 1.6);
+  margin-block: clamp(0.25rem * 25, calc(calc(0.25rem * 25) * 0.85) + 0.15vw * 25, calc(0.25rem * 25) * 1.6);
 }
 
 .mx-auto {
@@ -4358,31 +4358,31 @@ input[type=submit] {
 }
 
 .ma-26 {
-  margin: clamp(0.25rem * 26, calc(calc(0.25rem * 26) * 0.85) + (0.15vw * 26), calc(0.25rem * 26) * 1.6);
+  margin: clamp(0.25rem * 26, calc(calc(0.25rem * 26) * 0.85) + 0.15vw * 26, calc(0.25rem * 26) * 1.6);
 }
 
 .mt-26 {
-  margin-top: clamp(0.25rem * 26, calc(calc(0.25rem * 26) * 0.85) + (0.15vw * 26), calc(0.25rem * 26) * 1.6);
+  margin-top: clamp(0.25rem * 26, calc(calc(0.25rem * 26) * 0.85) + 0.15vw * 26, calc(0.25rem * 26) * 1.6);
 }
 
 .mb-26 {
-  margin-bottom: clamp(0.25rem * 26, calc(calc(0.25rem * 26) * 0.85) + (0.15vw * 26), calc(0.25rem * 26) * 1.6);
+  margin-bottom: clamp(0.25rem * 26, calc(calc(0.25rem * 26) * 0.85) + 0.15vw * 26, calc(0.25rem * 26) * 1.6);
 }
 
 .mr-26 {
-  margin-right: clamp(0.25rem * 26, calc(calc(0.25rem * 26) * 0.85) + (0.15vw * 26), calc(0.25rem * 26) * 1.6);
+  margin-right: clamp(0.25rem * 26, calc(calc(0.25rem * 26) * 0.85) + 0.15vw * 26, calc(0.25rem * 26) * 1.6);
 }
 
 .ml-26 {
-  margin-left: clamp(0.25rem * 26, calc(calc(0.25rem * 26) * 0.85) + (0.15vw * 26), calc(0.25rem * 26) * 1.6);
+  margin-left: clamp(0.25rem * 26, calc(calc(0.25rem * 26) * 0.85) + 0.15vw * 26, calc(0.25rem * 26) * 1.6);
 }
 
 .mx-26 {
-  margin-inline: clamp(0.25rem * 26, calc(calc(0.25rem * 26) * 0.85) + (0.15vw * 26), calc(0.25rem * 26) * 1.6);
+  margin-inline: clamp(0.25rem * 26, calc(calc(0.25rem * 26) * 0.85) + 0.15vw * 26, calc(0.25rem * 26) * 1.6);
 }
 
 .my-26 {
-  margin-block: clamp(0.25rem * 26, calc(calc(0.25rem * 26) * 0.85) + (0.15vw * 26), calc(0.25rem * 26) * 1.6);
+  margin-block: clamp(0.25rem * 26, calc(calc(0.25rem * 26) * 0.85) + 0.15vw * 26, calc(0.25rem * 26) * 1.6);
 }
 
 .mx-auto {
@@ -4418,31 +4418,31 @@ input[type=submit] {
 }
 
 .ma-27 {
-  margin: clamp(0.25rem * 27, calc(calc(0.25rem * 27) * 0.85) + (0.15vw * 27), calc(0.25rem * 27) * 1.6);
+  margin: clamp(0.25rem * 27, calc(calc(0.25rem * 27) * 0.85) + 0.15vw * 27, calc(0.25rem * 27) * 1.6);
 }
 
 .mt-27 {
-  margin-top: clamp(0.25rem * 27, calc(calc(0.25rem * 27) * 0.85) + (0.15vw * 27), calc(0.25rem * 27) * 1.6);
+  margin-top: clamp(0.25rem * 27, calc(calc(0.25rem * 27) * 0.85) + 0.15vw * 27, calc(0.25rem * 27) * 1.6);
 }
 
 .mb-27 {
-  margin-bottom: clamp(0.25rem * 27, calc(calc(0.25rem * 27) * 0.85) + (0.15vw * 27), calc(0.25rem * 27) * 1.6);
+  margin-bottom: clamp(0.25rem * 27, calc(calc(0.25rem * 27) * 0.85) + 0.15vw * 27, calc(0.25rem * 27) * 1.6);
 }
 
 .mr-27 {
-  margin-right: clamp(0.25rem * 27, calc(calc(0.25rem * 27) * 0.85) + (0.15vw * 27), calc(0.25rem * 27) * 1.6);
+  margin-right: clamp(0.25rem * 27, calc(calc(0.25rem * 27) * 0.85) + 0.15vw * 27, calc(0.25rem * 27) * 1.6);
 }
 
 .ml-27 {
-  margin-left: clamp(0.25rem * 27, calc(calc(0.25rem * 27) * 0.85) + (0.15vw * 27), calc(0.25rem * 27) * 1.6);
+  margin-left: clamp(0.25rem * 27, calc(calc(0.25rem * 27) * 0.85) + 0.15vw * 27, calc(0.25rem * 27) * 1.6);
 }
 
 .mx-27 {
-  margin-inline: clamp(0.25rem * 27, calc(calc(0.25rem * 27) * 0.85) + (0.15vw * 27), calc(0.25rem * 27) * 1.6);
+  margin-inline: clamp(0.25rem * 27, calc(calc(0.25rem * 27) * 0.85) + 0.15vw * 27, calc(0.25rem * 27) * 1.6);
 }
 
 .my-27 {
-  margin-block: clamp(0.25rem * 27, calc(calc(0.25rem * 27) * 0.85) + (0.15vw * 27), calc(0.25rem * 27) * 1.6);
+  margin-block: clamp(0.25rem * 27, calc(calc(0.25rem * 27) * 0.85) + 0.15vw * 27, calc(0.25rem * 27) * 1.6);
 }
 
 .mx-auto {
@@ -4478,31 +4478,31 @@ input[type=submit] {
 }
 
 .ma-28 {
-  margin: clamp(0.25rem * 28, calc(calc(0.25rem * 28) * 0.85) + (0.15vw * 28), calc(0.25rem * 28) * 1.6);
+  margin: clamp(0.25rem * 28, calc(calc(0.25rem * 28) * 0.85) + 0.15vw * 28, calc(0.25rem * 28) * 1.6);
 }
 
 .mt-28 {
-  margin-top: clamp(0.25rem * 28, calc(calc(0.25rem * 28) * 0.85) + (0.15vw * 28), calc(0.25rem * 28) * 1.6);
+  margin-top: clamp(0.25rem * 28, calc(calc(0.25rem * 28) * 0.85) + 0.15vw * 28, calc(0.25rem * 28) * 1.6);
 }
 
 .mb-28 {
-  margin-bottom: clamp(0.25rem * 28, calc(calc(0.25rem * 28) * 0.85) + (0.15vw * 28), calc(0.25rem * 28) * 1.6);
+  margin-bottom: clamp(0.25rem * 28, calc(calc(0.25rem * 28) * 0.85) + 0.15vw * 28, calc(0.25rem * 28) * 1.6);
 }
 
 .mr-28 {
-  margin-right: clamp(0.25rem * 28, calc(calc(0.25rem * 28) * 0.85) + (0.15vw * 28), calc(0.25rem * 28) * 1.6);
+  margin-right: clamp(0.25rem * 28, calc(calc(0.25rem * 28) * 0.85) + 0.15vw * 28, calc(0.25rem * 28) * 1.6);
 }
 
 .ml-28 {
-  margin-left: clamp(0.25rem * 28, calc(calc(0.25rem * 28) * 0.85) + (0.15vw * 28), calc(0.25rem * 28) * 1.6);
+  margin-left: clamp(0.25rem * 28, calc(calc(0.25rem * 28) * 0.85) + 0.15vw * 28, calc(0.25rem * 28) * 1.6);
 }
 
 .mx-28 {
-  margin-inline: clamp(0.25rem * 28, calc(calc(0.25rem * 28) * 0.85) + (0.15vw * 28), calc(0.25rem * 28) * 1.6);
+  margin-inline: clamp(0.25rem * 28, calc(calc(0.25rem * 28) * 0.85) + 0.15vw * 28, calc(0.25rem * 28) * 1.6);
 }
 
 .my-28 {
-  margin-block: clamp(0.25rem * 28, calc(calc(0.25rem * 28) * 0.85) + (0.15vw * 28), calc(0.25rem * 28) * 1.6);
+  margin-block: clamp(0.25rem * 28, calc(calc(0.25rem * 28) * 0.85) + 0.15vw * 28, calc(0.25rem * 28) * 1.6);
 }
 
 .mx-auto {
@@ -4538,31 +4538,31 @@ input[type=submit] {
 }
 
 .ma-29 {
-  margin: clamp(0.25rem * 29, calc(calc(0.25rem * 29) * 0.85) + (0.15vw * 29), calc(0.25rem * 29) * 1.6);
+  margin: clamp(0.25rem * 29, calc(calc(0.25rem * 29) * 0.85) + 0.15vw * 29, calc(0.25rem * 29) * 1.6);
 }
 
 .mt-29 {
-  margin-top: clamp(0.25rem * 29, calc(calc(0.25rem * 29) * 0.85) + (0.15vw * 29), calc(0.25rem * 29) * 1.6);
+  margin-top: clamp(0.25rem * 29, calc(calc(0.25rem * 29) * 0.85) + 0.15vw * 29, calc(0.25rem * 29) * 1.6);
 }
 
 .mb-29 {
-  margin-bottom: clamp(0.25rem * 29, calc(calc(0.25rem * 29) * 0.85) + (0.15vw * 29), calc(0.25rem * 29) * 1.6);
+  margin-bottom: clamp(0.25rem * 29, calc(calc(0.25rem * 29) * 0.85) + 0.15vw * 29, calc(0.25rem * 29) * 1.6);
 }
 
 .mr-29 {
-  margin-right: clamp(0.25rem * 29, calc(calc(0.25rem * 29) * 0.85) + (0.15vw * 29), calc(0.25rem * 29) * 1.6);
+  margin-right: clamp(0.25rem * 29, calc(calc(0.25rem * 29) * 0.85) + 0.15vw * 29, calc(0.25rem * 29) * 1.6);
 }
 
 .ml-29 {
-  margin-left: clamp(0.25rem * 29, calc(calc(0.25rem * 29) * 0.85) + (0.15vw * 29), calc(0.25rem * 29) * 1.6);
+  margin-left: clamp(0.25rem * 29, calc(calc(0.25rem * 29) * 0.85) + 0.15vw * 29, calc(0.25rem * 29) * 1.6);
 }
 
 .mx-29 {
-  margin-inline: clamp(0.25rem * 29, calc(calc(0.25rem * 29) * 0.85) + (0.15vw * 29), calc(0.25rem * 29) * 1.6);
+  margin-inline: clamp(0.25rem * 29, calc(calc(0.25rem * 29) * 0.85) + 0.15vw * 29, calc(0.25rem * 29) * 1.6);
 }
 
 .my-29 {
-  margin-block: clamp(0.25rem * 29, calc(calc(0.25rem * 29) * 0.85) + (0.15vw * 29), calc(0.25rem * 29) * 1.6);
+  margin-block: clamp(0.25rem * 29, calc(calc(0.25rem * 29) * 0.85) + 0.15vw * 29, calc(0.25rem * 29) * 1.6);
 }
 
 .mx-auto {
@@ -4598,31 +4598,31 @@ input[type=submit] {
 }
 
 .ma-30 {
-  margin: clamp(0.25rem * 30, calc(calc(0.25rem * 30) * 0.85) + (0.15vw * 30), calc(0.25rem * 30) * 1.6);
+  margin: clamp(0.25rem * 30, calc(calc(0.25rem * 30) * 0.85) + 0.15vw * 30, calc(0.25rem * 30) * 1.6);
 }
 
 .mt-30 {
-  margin-top: clamp(0.25rem * 30, calc(calc(0.25rem * 30) * 0.85) + (0.15vw * 30), calc(0.25rem * 30) * 1.6);
+  margin-top: clamp(0.25rem * 30, calc(calc(0.25rem * 30) * 0.85) + 0.15vw * 30, calc(0.25rem * 30) * 1.6);
 }
 
 .mb-30 {
-  margin-bottom: clamp(0.25rem * 30, calc(calc(0.25rem * 30) * 0.85) + (0.15vw * 30), calc(0.25rem * 30) * 1.6);
+  margin-bottom: clamp(0.25rem * 30, calc(calc(0.25rem * 30) * 0.85) + 0.15vw * 30, calc(0.25rem * 30) * 1.6);
 }
 
 .mr-30 {
-  margin-right: clamp(0.25rem * 30, calc(calc(0.25rem * 30) * 0.85) + (0.15vw * 30), calc(0.25rem * 30) * 1.6);
+  margin-right: clamp(0.25rem * 30, calc(calc(0.25rem * 30) * 0.85) + 0.15vw * 30, calc(0.25rem * 30) * 1.6);
 }
 
 .ml-30 {
-  margin-left: clamp(0.25rem * 30, calc(calc(0.25rem * 30) * 0.85) + (0.15vw * 30), calc(0.25rem * 30) * 1.6);
+  margin-left: clamp(0.25rem * 30, calc(calc(0.25rem * 30) * 0.85) + 0.15vw * 30, calc(0.25rem * 30) * 1.6);
 }
 
 .mx-30 {
-  margin-inline: clamp(0.25rem * 30, calc(calc(0.25rem * 30) * 0.85) + (0.15vw * 30), calc(0.25rem * 30) * 1.6);
+  margin-inline: clamp(0.25rem * 30, calc(calc(0.25rem * 30) * 0.85) + 0.15vw * 30, calc(0.25rem * 30) * 1.6);
 }
 
 .my-30 {
-  margin-block: clamp(0.25rem * 30, calc(calc(0.25rem * 30) * 0.85) + (0.15vw * 30), calc(0.25rem * 30) * 1.6);
+  margin-block: clamp(0.25rem * 30, calc(calc(0.25rem * 30) * 0.85) + 0.15vw * 30, calc(0.25rem * 30) * 1.6);
 }
 
 .mx-auto {
@@ -4658,31 +4658,31 @@ input[type=submit] {
 }
 
 .ma-31 {
-  margin: clamp(0.25rem * 31, calc(calc(0.25rem * 31) * 0.85) + (0.15vw * 31), calc(0.25rem * 31) * 1.6);
+  margin: clamp(0.25rem * 31, calc(calc(0.25rem * 31) * 0.85) + 0.15vw * 31, calc(0.25rem * 31) * 1.6);
 }
 
 .mt-31 {
-  margin-top: clamp(0.25rem * 31, calc(calc(0.25rem * 31) * 0.85) + (0.15vw * 31), calc(0.25rem * 31) * 1.6);
+  margin-top: clamp(0.25rem * 31, calc(calc(0.25rem * 31) * 0.85) + 0.15vw * 31, calc(0.25rem * 31) * 1.6);
 }
 
 .mb-31 {
-  margin-bottom: clamp(0.25rem * 31, calc(calc(0.25rem * 31) * 0.85) + (0.15vw * 31), calc(0.25rem * 31) * 1.6);
+  margin-bottom: clamp(0.25rem * 31, calc(calc(0.25rem * 31) * 0.85) + 0.15vw * 31, calc(0.25rem * 31) * 1.6);
 }
 
 .mr-31 {
-  margin-right: clamp(0.25rem * 31, calc(calc(0.25rem * 31) * 0.85) + (0.15vw * 31), calc(0.25rem * 31) * 1.6);
+  margin-right: clamp(0.25rem * 31, calc(calc(0.25rem * 31) * 0.85) + 0.15vw * 31, calc(0.25rem * 31) * 1.6);
 }
 
 .ml-31 {
-  margin-left: clamp(0.25rem * 31, calc(calc(0.25rem * 31) * 0.85) + (0.15vw * 31), calc(0.25rem * 31) * 1.6);
+  margin-left: clamp(0.25rem * 31, calc(calc(0.25rem * 31) * 0.85) + 0.15vw * 31, calc(0.25rem * 31) * 1.6);
 }
 
 .mx-31 {
-  margin-inline: clamp(0.25rem * 31, calc(calc(0.25rem * 31) * 0.85) + (0.15vw * 31), calc(0.25rem * 31) * 1.6);
+  margin-inline: clamp(0.25rem * 31, calc(calc(0.25rem * 31) * 0.85) + 0.15vw * 31, calc(0.25rem * 31) * 1.6);
 }
 
 .my-31 {
-  margin-block: clamp(0.25rem * 31, calc(calc(0.25rem * 31) * 0.85) + (0.15vw * 31), calc(0.25rem * 31) * 1.6);
+  margin-block: clamp(0.25rem * 31, calc(calc(0.25rem * 31) * 0.85) + 0.15vw * 31, calc(0.25rem * 31) * 1.6);
 }
 
 .mx-auto {
@@ -4718,31 +4718,31 @@ input[type=submit] {
 }
 
 .ma-32 {
-  margin: clamp(0.25rem * 32, calc(calc(0.25rem * 32) * 0.85) + (0.15vw * 32), calc(0.25rem * 32) * 1.6);
+  margin: clamp(0.25rem * 32, calc(calc(0.25rem * 32) * 0.85) + 0.15vw * 32, calc(0.25rem * 32) * 1.6);
 }
 
 .mt-32 {
-  margin-top: clamp(0.25rem * 32, calc(calc(0.25rem * 32) * 0.85) + (0.15vw * 32), calc(0.25rem * 32) * 1.6);
+  margin-top: clamp(0.25rem * 32, calc(calc(0.25rem * 32) * 0.85) + 0.15vw * 32, calc(0.25rem * 32) * 1.6);
 }
 
 .mb-32 {
-  margin-bottom: clamp(0.25rem * 32, calc(calc(0.25rem * 32) * 0.85) + (0.15vw * 32), calc(0.25rem * 32) * 1.6);
+  margin-bottom: clamp(0.25rem * 32, calc(calc(0.25rem * 32) * 0.85) + 0.15vw * 32, calc(0.25rem * 32) * 1.6);
 }
 
 .mr-32 {
-  margin-right: clamp(0.25rem * 32, calc(calc(0.25rem * 32) * 0.85) + (0.15vw * 32), calc(0.25rem * 32) * 1.6);
+  margin-right: clamp(0.25rem * 32, calc(calc(0.25rem * 32) * 0.85) + 0.15vw * 32, calc(0.25rem * 32) * 1.6);
 }
 
 .ml-32 {
-  margin-left: clamp(0.25rem * 32, calc(calc(0.25rem * 32) * 0.85) + (0.15vw * 32), calc(0.25rem * 32) * 1.6);
+  margin-left: clamp(0.25rem * 32, calc(calc(0.25rem * 32) * 0.85) + 0.15vw * 32, calc(0.25rem * 32) * 1.6);
 }
 
 .mx-32 {
-  margin-inline: clamp(0.25rem * 32, calc(calc(0.25rem * 32) * 0.85) + (0.15vw * 32), calc(0.25rem * 32) * 1.6);
+  margin-inline: clamp(0.25rem * 32, calc(calc(0.25rem * 32) * 0.85) + 0.15vw * 32, calc(0.25rem * 32) * 1.6);
 }
 
 .my-32 {
-  margin-block: clamp(0.25rem * 32, calc(calc(0.25rem * 32) * 0.85) + (0.15vw * 32), calc(0.25rem * 32) * 1.6);
+  margin-block: clamp(0.25rem * 32, calc(calc(0.25rem * 32) * 0.85) + 0.15vw * 32, calc(0.25rem * 32) * 1.6);
 }
 
 .mx-auto {
@@ -4778,31 +4778,31 @@ input[type=submit] {
 }
 
 .ma-33 {
-  margin: clamp(0.25rem * 33, calc(calc(0.25rem * 33) * 0.85) + (0.15vw * 33), calc(0.25rem * 33) * 1.6);
+  margin: clamp(0.25rem * 33, calc(calc(0.25rem * 33) * 0.85) + 0.15vw * 33, calc(0.25rem * 33) * 1.6);
 }
 
 .mt-33 {
-  margin-top: clamp(0.25rem * 33, calc(calc(0.25rem * 33) * 0.85) + (0.15vw * 33), calc(0.25rem * 33) * 1.6);
+  margin-top: clamp(0.25rem * 33, calc(calc(0.25rem * 33) * 0.85) + 0.15vw * 33, calc(0.25rem * 33) * 1.6);
 }
 
 .mb-33 {
-  margin-bottom: clamp(0.25rem * 33, calc(calc(0.25rem * 33) * 0.85) + (0.15vw * 33), calc(0.25rem * 33) * 1.6);
+  margin-bottom: clamp(0.25rem * 33, calc(calc(0.25rem * 33) * 0.85) + 0.15vw * 33, calc(0.25rem * 33) * 1.6);
 }
 
 .mr-33 {
-  margin-right: clamp(0.25rem * 33, calc(calc(0.25rem * 33) * 0.85) + (0.15vw * 33), calc(0.25rem * 33) * 1.6);
+  margin-right: clamp(0.25rem * 33, calc(calc(0.25rem * 33) * 0.85) + 0.15vw * 33, calc(0.25rem * 33) * 1.6);
 }
 
 .ml-33 {
-  margin-left: clamp(0.25rem * 33, calc(calc(0.25rem * 33) * 0.85) + (0.15vw * 33), calc(0.25rem * 33) * 1.6);
+  margin-left: clamp(0.25rem * 33, calc(calc(0.25rem * 33) * 0.85) + 0.15vw * 33, calc(0.25rem * 33) * 1.6);
 }
 
 .mx-33 {
-  margin-inline: clamp(0.25rem * 33, calc(calc(0.25rem * 33) * 0.85) + (0.15vw * 33), calc(0.25rem * 33) * 1.6);
+  margin-inline: clamp(0.25rem * 33, calc(calc(0.25rem * 33) * 0.85) + 0.15vw * 33, calc(0.25rem * 33) * 1.6);
 }
 
 .my-33 {
-  margin-block: clamp(0.25rem * 33, calc(calc(0.25rem * 33) * 0.85) + (0.15vw * 33), calc(0.25rem * 33) * 1.6);
+  margin-block: clamp(0.25rem * 33, calc(calc(0.25rem * 33) * 0.85) + 0.15vw * 33, calc(0.25rem * 33) * 1.6);
 }
 
 .mx-auto {
@@ -4838,31 +4838,31 @@ input[type=submit] {
 }
 
 .ma-34 {
-  margin: clamp(0.25rem * 34, calc(calc(0.25rem * 34) * 0.85) + (0.15vw * 34), calc(0.25rem * 34) * 1.6);
+  margin: clamp(0.25rem * 34, calc(calc(0.25rem * 34) * 0.85) + 0.15vw * 34, calc(0.25rem * 34) * 1.6);
 }
 
 .mt-34 {
-  margin-top: clamp(0.25rem * 34, calc(calc(0.25rem * 34) * 0.85) + (0.15vw * 34), calc(0.25rem * 34) * 1.6);
+  margin-top: clamp(0.25rem * 34, calc(calc(0.25rem * 34) * 0.85) + 0.15vw * 34, calc(0.25rem * 34) * 1.6);
 }
 
 .mb-34 {
-  margin-bottom: clamp(0.25rem * 34, calc(calc(0.25rem * 34) * 0.85) + (0.15vw * 34), calc(0.25rem * 34) * 1.6);
+  margin-bottom: clamp(0.25rem * 34, calc(calc(0.25rem * 34) * 0.85) + 0.15vw * 34, calc(0.25rem * 34) * 1.6);
 }
 
 .mr-34 {
-  margin-right: clamp(0.25rem * 34, calc(calc(0.25rem * 34) * 0.85) + (0.15vw * 34), calc(0.25rem * 34) * 1.6);
+  margin-right: clamp(0.25rem * 34, calc(calc(0.25rem * 34) * 0.85) + 0.15vw * 34, calc(0.25rem * 34) * 1.6);
 }
 
 .ml-34 {
-  margin-left: clamp(0.25rem * 34, calc(calc(0.25rem * 34) * 0.85) + (0.15vw * 34), calc(0.25rem * 34) * 1.6);
+  margin-left: clamp(0.25rem * 34, calc(calc(0.25rem * 34) * 0.85) + 0.15vw * 34, calc(0.25rem * 34) * 1.6);
 }
 
 .mx-34 {
-  margin-inline: clamp(0.25rem * 34, calc(calc(0.25rem * 34) * 0.85) + (0.15vw * 34), calc(0.25rem * 34) * 1.6);
+  margin-inline: clamp(0.25rem * 34, calc(calc(0.25rem * 34) * 0.85) + 0.15vw * 34, calc(0.25rem * 34) * 1.6);
 }
 
 .my-34 {
-  margin-block: clamp(0.25rem * 34, calc(calc(0.25rem * 34) * 0.85) + (0.15vw * 34), calc(0.25rem * 34) * 1.6);
+  margin-block: clamp(0.25rem * 34, calc(calc(0.25rem * 34) * 0.85) + 0.15vw * 34, calc(0.25rem * 34) * 1.6);
 }
 
 .mx-auto {
@@ -4898,31 +4898,31 @@ input[type=submit] {
 }
 
 .ma-35 {
-  margin: clamp(0.25rem * 35, calc(calc(0.25rem * 35) * 0.85) + (0.15vw * 35), calc(0.25rem * 35) * 1.6);
+  margin: clamp(0.25rem * 35, calc(calc(0.25rem * 35) * 0.85) + 0.15vw * 35, calc(0.25rem * 35) * 1.6);
 }
 
 .mt-35 {
-  margin-top: clamp(0.25rem * 35, calc(calc(0.25rem * 35) * 0.85) + (0.15vw * 35), calc(0.25rem * 35) * 1.6);
+  margin-top: clamp(0.25rem * 35, calc(calc(0.25rem * 35) * 0.85) + 0.15vw * 35, calc(0.25rem * 35) * 1.6);
 }
 
 .mb-35 {
-  margin-bottom: clamp(0.25rem * 35, calc(calc(0.25rem * 35) * 0.85) + (0.15vw * 35), calc(0.25rem * 35) * 1.6);
+  margin-bottom: clamp(0.25rem * 35, calc(calc(0.25rem * 35) * 0.85) + 0.15vw * 35, calc(0.25rem * 35) * 1.6);
 }
 
 .mr-35 {
-  margin-right: clamp(0.25rem * 35, calc(calc(0.25rem * 35) * 0.85) + (0.15vw * 35), calc(0.25rem * 35) * 1.6);
+  margin-right: clamp(0.25rem * 35, calc(calc(0.25rem * 35) * 0.85) + 0.15vw * 35, calc(0.25rem * 35) * 1.6);
 }
 
 .ml-35 {
-  margin-left: clamp(0.25rem * 35, calc(calc(0.25rem * 35) * 0.85) + (0.15vw * 35), calc(0.25rem * 35) * 1.6);
+  margin-left: clamp(0.25rem * 35, calc(calc(0.25rem * 35) * 0.85) + 0.15vw * 35, calc(0.25rem * 35) * 1.6);
 }
 
 .mx-35 {
-  margin-inline: clamp(0.25rem * 35, calc(calc(0.25rem * 35) * 0.85) + (0.15vw * 35), calc(0.25rem * 35) * 1.6);
+  margin-inline: clamp(0.25rem * 35, calc(calc(0.25rem * 35) * 0.85) + 0.15vw * 35, calc(0.25rem * 35) * 1.6);
 }
 
 .my-35 {
-  margin-block: clamp(0.25rem * 35, calc(calc(0.25rem * 35) * 0.85) + (0.15vw * 35), calc(0.25rem * 35) * 1.6);
+  margin-block: clamp(0.25rem * 35, calc(calc(0.25rem * 35) * 0.85) + 0.15vw * 35, calc(0.25rem * 35) * 1.6);
 }
 
 .mx-auto {
@@ -5089,22 +5089,27 @@ h4 {
   font-weight: 300;
 }
 
+.btn:focus-visible, .btn:link:focus-visible, .btn:visited:focus-visible {
+  outline: 3px solid transparent;
+  outline-offset: 4px;
+  box-shadow: 0 0 3px 2px #ffffff, 0 0 4px 4px hsl(173, 58%, 39%);
+}
 .btn, .btn:link, .btn:visited {
   padding: 1rem 2rem;
   color: #f9fafb;
   font-size: clamp(1.45rem, 1.2rem + 0.3vw, 1.8rem);
   background-color: hsl(173, 58%, 39%);
 }
-.btn:focus-visible, .btn:link:focus-visible, .btn:visited:focus-visible {
+.btn:hover, .btn:active, .btn:link:hover, .btn:link:active, .btn:visited:hover, .btn:visited:active {
+  background-color: hsl(173, 58%, 33%);
+  color: #f9fafb;
+}
+
+.btn-outlined:focus-visible, .btn-outlined:link:focus-visible, .btn-outlined:visited:focus-visible {
   outline: 3px solid transparent;
   outline-offset: 4px;
   box-shadow: 0 0 3px 2px #ffffff, 0 0 4px 4px hsl(173, 58%, 39%);
 }
-.btn:hover, .btn:active, .btn:link:hover, .btn:link:active, .btn:visited:hover, .btn:visited:active {
-  background-color: #23857a;
-  color: #f9fafb;
-}
-
 .btn-outlined, .btn-outlined:link, .btn-outlined:visited {
   padding: 1rem 2rem;
   color: #f9fafb;
@@ -5112,11 +5117,6 @@ h4 {
   background-color: #fff;
   border: 1px solid hsl(173, 58%, 39%);
   color: hsl(173, 58%, 39%);
-}
-.btn-outlined:focus-visible, .btn-outlined:link:focus-visible, .btn-outlined:visited:focus-visible {
-  outline: 3px solid transparent;
-  outline-offset: 4px;
-  box-shadow: 0 0 3px 2px #ffffff, 0 0 4px 4px hsl(173, 58%, 39%);
 }
 .btn-outlined:hover, .btn-outlined:active, .btn-outlined:link:hover, .btn-outlined:link:active, .btn-outlined:visited:hover, .btn-outlined:visited:active {
   background-color: hsl(173, 58%, 39%);
@@ -5185,7 +5185,7 @@ body {
 .bg-image {
   width: 100%;
   height: 100vh;
-  background: url("../images/nature.jpg") no-repeat 50% 40%/cover;
+  background: url("../assets/nature.jpg") no-repeat 50% 40%/cover;
   background-attachment: fixed;
 }
 
@@ -5194,4 +5194,4 @@ body {
 }
 .content p {
   margin-bottom: 2rem;
-}/*# sourceMappingURL=style.css.map */
+}

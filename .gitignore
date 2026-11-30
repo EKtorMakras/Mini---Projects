@@ -45,6 +45,7 @@ pnpm-debug.log*
 !Mini--Projects/UI-Components/Primary/Menus/Icon-Menus/.vscode/
 !Mini--Projects/UI-Components/Primary/Menus/Menu-Hover-Effects/Menu-Hover-Effects--Text/.vscode/
 !Mini--Projects/UI-Components/Primary/Menus/Social_Menus/.vscode/
+!Mini--Projects/UI-Components/Primary/Widgets/.vscode/
 !Mini--Projects/UI-Components/Secondary/Border__Effects/.vscode/
 !Mini--Projects/UI-Components/Secondary/Boxes__&__Shapes/.vscode/
 !Mini--Projects/UI-Components/Secondary/Credit-Cards/.vscode/
@@ -59,3 +60,7 @@ pnpm-debug.log*
 !Mini--Projects/UI-Components/Secondary/Text__Effects/TypeWriter/.vscode/
 !Mini--Projects/UI-Components/Secondary/Timelines/.vscode/
 !Mini--Projects/UI-Components/Secondary/Tooltips/.vscode/
+
+# Local tool output
+**/.playwright-mcp/
+1)Libraries&Frameworks/0)Custom/API-Layer.zip

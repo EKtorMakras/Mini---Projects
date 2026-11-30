@@ -1,38 +1,54 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>Cocktails</title>
+    <!-- font-awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.14.0/css/all.min.css"
+    />
+    <!-- css -->
+    <link
+      rel="stylesheet"
+      href="./css/style.css"
+    />
+  </head>
 
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Cocktails</title>
-  <!-- font-awesome -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.14.0/css/all.min.css" />
-  <!-- css -->
-  <link rel="stylesheet" href="./styles.css" />
-</head>
+  <body>
+    <form class="search-form">
+      <h2>cocktails API</h2>
+      <input
+        type="text"
+        placeholder="search your favorite cocktail"
+        name="drink"
+        id="search-input"
+      />
+    </form>
 
-<body>
+    <section class="section cocktails">
+      <!-- Loader-->
+      <article class="loading hide-loading">
+        <img
+          src="./assets/loading.gif"
+          alt=""
+        />
+      </article>
 
-  <form class="search-form">
-    <h2>cocktails API</h2>
-    <input type="text" placeholder="search your favorite cocktail" name="drink" id="search-input">
-  </form>
+      <!-- No Results -->
+      <h2 class="title"></h2>
 
-  <section class="section cocktails">
+      <!-- Cocktails -->
+      <div class="section-center"></div>
+    </section>
 
-    <!-- Loader-->
-    <article class="loading hide-loading">
-      <img src="./loading.gif" alt="">
-    </article>
-
-    <!-- No Results -->
-    <h2 class="title"></h2>
-
-    <!-- Cocktails -->
-    <div class="section-center"></div>
-  </section>
-
-  <script type="module" src="./app.js"></script>
-</body>
-
+    <script
+      type="module"
+      src="./js/app.js"
+    ></script>
+  </body>
 </html>

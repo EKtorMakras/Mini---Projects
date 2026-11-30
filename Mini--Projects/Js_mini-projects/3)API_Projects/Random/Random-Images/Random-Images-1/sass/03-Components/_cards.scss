@@ -1,7 +1,0 @@
-@use '../01-Abstracts'as *;
-
-
-.card {
-  @include card($bgColor: getColor(slate-100), $radius: var(--radius-4));
-  @include flex(column,space-around,center,2rem);
-}

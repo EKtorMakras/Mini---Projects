@@ -1,0 +1,80 @@
+@use "@/sass/Abstracts/abstracts" as *;
+
+.themeToggle1 {
+  $clr-light-bg: #ffffd2;
+  $clr-light-text: #333;
+  $clr-dark-bg: #313131;
+  $clr-dark-text: #c9c9c9;
+  $track-width: 8rem;
+  $track-height: 4rem;
+  $circle: 3.2rem;
+  $gap: 0.4rem;
+
+  .bg {
+    background-color: $clr-light-bg;
+    transition: background-color 0.4s ease-out;
+  }
+
+  &[data-theme="dark"] .bg {
+    background-color: $clr-dark-bg;
+  }
+
+  &__card {
+    display: grid;
+    justify-items: center;
+    gap: 2rem;
+  }
+
+  &__label {
+    margin: 0;
+    color: $clr-light-text;
+    font-size: 2.4rem;
+    transition: color 0.4s ease-out;
+  }
+
+  &[data-theme="dark"] &__label {
+    color: $clr-dark-text;
+  }
+
+  &__switch {
+    position: relative;
+    width: $track-width;
+    height: $track-height;
+    border: 0;
+    border-radius: $track-height;
+    background-color: rgb(179, 179, 179);
+    cursor: pointer;
+    transition: background-color 0.5s ease-in-out;
+
+    &[aria-checked="true"] {
+      background-color: #9c8457;
+    }
+
+    &:focus-visible {
+      outline: 2px solid #9c8457;
+      outline-offset: 3px;
+    }
+  }
+
+  &__circle {
+    position: absolute;
+    top: $gap;
+    left: $gap;
+    width: $circle;
+    height: $circle;
+    border-radius: 50%;
+    background-color: #fff;
+    transition: transform 0.6s ease-in-out;
+  }
+
+  &__switch[aria-checked="true"] &__circle {
+    transform: translateX($track-width - $circle - 2 * $gap);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    &__circle,
+    &__switch {
+      transition: none;
+    }
+  }
+}

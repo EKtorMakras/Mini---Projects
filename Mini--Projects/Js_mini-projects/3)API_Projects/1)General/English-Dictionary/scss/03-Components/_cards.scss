@@ -1,0 +1,6 @@
+@use "../01-Abstracts" as *;
+
+.card {
+  @include card($bgColor: rgba(color("white"), 0.55));
+  @include flex(column, start, center, 2rem);
+}

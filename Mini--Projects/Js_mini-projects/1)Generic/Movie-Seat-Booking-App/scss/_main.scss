@@ -1,0 +1,150 @@
+@use "sass:color";
+@use "01-Abstracts/" as *;
+
+body {
+  background-color: getColor(slate-900);
+  color: getColor(slate-200);
+}
+
+$seatColor: #444451;
+
+.booking {
+  &__container {
+    padding: 3rem;
+    box-shadow:
+      0px 4px 8px -1px rgba(255, 255, 255, 0.07),
+      0px 0px 1px 0px rgba(255, 255, 255, 0.14),
+      0px 2px 4px 1px rgba(255, 255, 255, 0.05);
+    width: 55rem;
+  }
+
+  &__seats {
+    @include flex(column, start, center);
+
+    .row {
+      display: flex;
+    }
+
+    &-wrapper {
+      perspective: 1000px;
+    }
+  }
+
+  &__seat {
+    width: 2rem;
+    height: 1.7rem;
+    margin: 0.8rem;
+    background-color: $seatColor;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    transition:
+      transform 0.5s ease,
+      background-color 0.3s ease-in-out;
+
+    &:not(:is(.occupied, .booking-seat--showcase)):hover {
+      cursor: pointer;
+      background-color: color.adjust($seatColor, $lightness: -5%);
+      transform: scale(1.1);
+    }
+
+    &.occupied {
+      background: getColor(slate-300);
+    }
+
+    &.selected {
+      background-color: getColor(cyan-500);
+
+      &:not(.booking-seat--showcase):hover {
+        background-color: getColor(cyan-600);
+      }
+    }
+
+    &:nth-of-type(2) {
+      margin-right: 2.5rem;
+    }
+    &:nth-last-of-type(2) {
+      margin-left: 2.5rem;
+    }
+  }
+
+  &__showcase {
+    @include flex;
+    margin-block: 2rem;
+    background-color: rgba(color("slate-800"), 0.3);
+    color: getColor(slate-400);
+    border-radius: var(--radius-3);
+    padding: 1rem 2rem;
+
+    & > * {
+      @include flex;
+      flex: 1;
+    }
+  }
+
+  &__text {
+    margin-top: 2.5rem;
+    margin-bottom: 1rem;
+    color: inherit;
+    text-align: center;
+
+    span {
+      color: getColor(cyan-500);
+    }
+  }
+}
+
+.movie-select {
+  &__group {
+    justify-content: start;
+    gap: 2rem;
+  }
+
+  &__label {
+    color: inherit;
+  }
+
+  &__input {
+    background-color: #fff;
+    border: 0;
+    border-radius: 5px;
+    font-size: 1.4rem;
+    padding: 5px 15px;
+    appearance: none;
+    color: getColor(slate-700);
+  }
+}
+
+.screen {
+  background-color: getColor(slate-50);
+  height: 12rem;
+  width: 100%;
+  margin-block: 2.5rem;
+  border-radius: var(--radius-3);
+  transform: rotateX(-30deg);
+  box-shadow:
+    0 3px 10px rgba(255, 255, 255, 0.7),
+    0 -3px 7px rgba(255, 255, 255, 0.7);
+}
+
+// -------------------------------------------- Comments --------------------------------------------------- //
+
+//* ***************************************   Comment  *************************************** //
+//* ***************************************  End Of Comment  *************************************** //
+
+//& ********************************  Comment  ******************************** //
+//& ********************************  End Of Comment  ******************************** //
+
+//$ *******************  Comment  ******************* $//
+//$ *******************  End Of Comment  ******************* $//
+
+//% ***************  Comment  *************** //
+//% ***************  End Of Comment  *************** //
+
+//@ ************  Comment  ************ //
+//@ ************  End Of Comment  ************ //
+
+//# ********  Comment  ******** //
+//# ********  End Of Comment  ******** //
+
+//^ *****  Comment  ***** //
+//^ *****  End Of Comment  ***** //

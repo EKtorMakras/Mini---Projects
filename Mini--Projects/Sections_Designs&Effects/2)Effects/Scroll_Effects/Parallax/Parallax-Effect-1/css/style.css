@@ -6,32 +6,27 @@
 *::before {
   padding: 0;
   margin: 0;
-  -webkit-box-sizing: border-box;
-          box-sizing: border-box;
+  box-sizing: border-box;
 }
 
 html {
   font-size: 62.5%;
 }
-
 @media screen and (min-width: 112.5em) {
   html {
     font-size: 75%;
   }
 }
-
 @media screen and (max-width: 75em) {
   html {
     font-size: 56.25%;
   }
 }
-
 @media screen and (max-width: 56.25em) {
   html {
     font-size: 50%;
   }
 }
-
 @media screen and (max-width: 37.5em) {
   html {
     font-size: 43.75%;
@@ -49,7 +44,6 @@ ol {
 
 a {
   text-decoration: none;
-  -webkit-transition: all 0.3s ease;
   transition: all 0.3s ease;
 }
 
@@ -126,23 +120,19 @@ section {
 }
 
 .section-1 {
-  background-image: url(../img/andy-holmes-D6TqIa-tWRY-unsplash.jpg);
+  background-image: url(../assets/andy-holmes-D6TqIa-tWRY-unsplash.jpg);
 }
-
 .section-2 {
-  background-image: url(../img/david-clode-djswadct1ps-unsplash.jpg);
+  background-image: url(../assets/david-clode-djswadct1ps-unsplash.jpg);
 }
-
 .section-3 {
-  background-image: url(../img/gwen-weustink-I3C1sSXj1i8-unsplash.jpg);
+  background-image: url(../assets/gwen-weustink-I3C1sSXj1i8-unsplash.jpg);
 }
-
 .section-4 {
-  background-image: url(../img/hans-jurgen-mager-Fbdr6gXJBVY-unsplash.jpg);
+  background-image: url(../assets/hans-jurgen-mager-Fbdr6gXJBVY-unsplash.jpg);
 }
-
 .section-5 {
-  background-image: url(../img/sid-balachandran-_9a-3NO5KJE-unsplash.jpg);
+  background-image: url(../assets/sid-balachandran-_9a-3NO5KJE-unsplash.jpg);
 }
 
 .content {
@@ -150,14 +140,12 @@ section {
   background-image: linear-gradient(135deg, #fff720 10%, #3cd500 100%);
   width: 100vw;
 }
-
 .content__title {
   text-transform: capitalize;
   font-size: 3rem;
   padding-bottom: 1.2rem;
   text-align: center;
 }
-
 .content__text {
   font-size: 1.5rem;
   color: #333;
@@ -165,4 +153,3 @@ section {
   margin-left: auto;
   margin-right: auto;
 }
-/*# sourceMappingURL=style.css.map */

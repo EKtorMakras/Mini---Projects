@@ -1,86 +1,93 @@
-<!DOCTYPE html>
-<html lang="en" data-theme="light">
+<!doctype html>
+<html
+  lang="en"
+  data-theme="light"
+>
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
 
-<head>
+    <!-- Font-awesome -->
+    <script
+      src="https://kit.fontawesome.com/a9c97bd30a.js"
+      crossorigin="anonymous"
+    ></script>
 
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Baloo+Tamma+2:wght@400;500;600;700;800&family=Indie+Flower&display=swap"
+      rel="stylesheet"
+    />
 
+    <!-- Js -->
+    <script
+      src="./js/main.js"
+      type="module"
+    ></script>
 
-  <!-- Font-awesome -->
-  <script src="https://kit.fontawesome.com/a9c97bd30a.js" crossorigin="anonymous"></script>
+    <!-- Css -->
+    <link
+      rel="stylesheet"
+      href="./css/style.css"
+    />
 
+    <title>English Dictionary</title>
+  </head>
 
-  <!-- Google Fonts -->
-  <link
-    href="https://fonts.googleapis.com/css2?family=Baloo+Tamma+2:wght@400;500;600;700;800&family=Indie+Flower&display=swap"
-    rel="stylesheet" />
+  <body>
+    <div class="container">
+      <div class="card dictionary">
+        <h4 class="dictionary__title">English Dictionary</h4>
+        <input
+          type="text"
+          class="dictionary__input"
+          placeholder="search a word..."
+        />
+        <p class="dictionary__info">Type a word and press enter</p>
 
+        <div class="error dictionary__meaning-error d-none"></div>
 
-  <!-- Js -->
-  <script src="./js/main.js" type="module" defer></script>
-
-  <!-- Css -->
-  <link rel="stylesheet" href="./css/style.css">
-
-
-  <title>English Dictionary</title>
-
-</head>
-
-
-<body>
-
-<div class="container">
-  <div class="card dictionary">
-    <h4 class="dictionary__title">English Dictionary</h4>
-    <input type="text" class="dictionary__input" placeholder="search a word...">
-    <p class="dictionary__info">
-      Type a word and press enter
-    </p>
-
-    <div class="error dictionary__meaning-error d-none"></div>
-    
-    <div class="dictionary__meaning-container d-none">
-      <img src="./images/oval.svg" class="dictionary__meaning-loader d-none" alt="">
-      <p class="dictionary__meaning-text dictionary__meaning-title">Word Title: <span></span></p>
-      <p class="dictionary__meaning-text dictionary__meaning-desc">Meaning: <span></span></p>
-      <audio src="" controls class="dictionary__meaning-audio"></audio>
+        <div class="dictionary__meaning-container d-none">
+          <img
+            src="./assets/oval.svg"
+            class="dictionary__meaning-loader d-none"
+            alt=""
+          />
+          <p class="dictionary__meaning-text dictionary__meaning-title">Word Title: <span></span></p>
+          <p class="dictionary__meaning-text dictionary__meaning-desc">Meaning: <span></span></p>
+          <audio
+            src=""
+            controls
+            class="dictionary__meaning-audio"
+          ></audio>
+        </div>
+      </div>
     </div>
-  </div>
-</div>
-
-</body>
-
+  </body>
 </html>
-
-
 
 <!-- ------------------------------------------------- Comments -------------------------------------------------- -->
 
 <!--* ***************************************   Comment  *************************************** -->
 <!--* ***************************************  End Of Comment  *************************************** -->
 
-
 <!-- & ********************************  Comment  ********************************  -->
 <!-- & ********************************  End Of Comment  ********************************  -->
-
 
 <!-- $ *******************  Comment  ******************* $ -->
 <!-- $ *******************  End Of Comment  ******************* $ -->
 
-
 <!-- % ***************  Comment  ***************  -->
 <!-- % ***************  End Of Comment  ***************  -->
-
 
 <!-- @ ************  Comment  ************  -->
 <!-- @ ************  End Of Comment  ************  -->
 
-
 <!-- # ********  Comment  ********  -->
 <!-- # ********  End Of Comment  ********  -->
-
 
 <!-- ^ *****  Comment  *****  -->
 <!-- ^ *****  End Of Comment  *****  -->

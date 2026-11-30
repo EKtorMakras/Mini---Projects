@@ -1,16 +1,15 @@
 # Component collection starter
 
 Vanilla JavaScript, SCSS and Vite for showcasing multiple small demos on one page
-(buttons, loaders, cards, animations, etc.). Starter version: **1.0.0**.
+(buttons, loaders, cards, animations, etc.). Starter version: **2.0.0**.
+Every demo is a light-DOM web component with its own HTML, SCSS and JS.
 
 ## Choose the right starter
 
 | Starter                     | Purpose                                                                                                                                   |
 | --------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
 | `Mini-Projects--small-vite` | Component collections in a shared `.projects-container` grid, with Vite compiling SCSS and bundling assets. Use this for new collections. |
-| `Mini-Projects--small`      | Earlier version of the collection starter, with generated CSS and no build tool.                                                          |
 | `Simple`                    | An individual demo or full page, without the shared collection grid.                                                                      |
-| `Mini-Projects--big`        | Larger layouts with their own component and grid structure.                                                                               |
 
 Vite is the build tool: it compiles Sass, serves development modules with hot reload,
 and builds static files. No separate Sass watcher or editor compilation extension is required.
@@ -50,19 +49,43 @@ base (`./`) supports serving these collections from a subdirectory.
 
 ## Add a demo
 
-1. Add a `.project` block inside `.projects-container` in `index.html`.
-2. Add its styles to `src/sass/03-Projects/_projects.scss`, or create a partial
-   and forward it from `src/sass/03-Projects/_index.scss`.
-3. If it needs JavaScript, create a module in `src/js/projects/` and import it
-   from `src/js/projects/index.js`.
+1. Run `pnpm new <category> <tag>` (for example `pnpm new toggle toggle-btn-1`). It creates
+   `src/components/<category>/<tag>/<tag>.{html,scss,js}`; the SCSS starts from the
+   category's `_boilerplate.scss` when there is one.
+2. Put the tag inside a `.project` block in `index.html`:
+   `<div class="project toggleBtn1"><h2 class="project-title">toggleBtn1</h2><div class="bg"><toggle-btn-1></toggle-btn-1></div></div>`.
+3. Write the demo markup in the `.html` file and its styles in the `.scss` file. If it needs
+   JavaScript, add a `setup()` method to the class and query inside the element (`this.querySelector`).
 4. Run `pnpm check` and inspect the page at desktop and mobile widths.
 
-`src/js/main.js` loads the styles and demo modules. Shared JS helpers live in
-`src/js/utils.js`; Sass tokens, functions and mixins live in `01-Abstracts`;
-the collection layout lives in `02-Base/_project-styles.scss`.
+```
+src/
+├── app.js                  normalize + global Sass + every component
+├── components/
+│   ├── index.js            import.meta.glob("./*/*/*.js", { eager: true })
+│   ├── base/               BaseComponent, defineComponent, display: contents
+│   └── <category>/
+│       ├── _boilerplate.scss
+│       └── <tag>/<tag>.{html,scss,js}
+├── sass/
+│   ├── style.scss          @forward "Abstracts" (global CSS, emitted once)
+│   └── Abstracts/          _abstracts.scss = tokens only; the rest emit the global CSS
+├── utils.js                optional helpers; copy what a demo needs into its category
+└── css/normalize.css
+```
+
+| Rule                                                                            | Why                                                                                   |
+| ------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
+| Component SCSS uses `@use "@/sass/Abstracts/abstracts" as *;` only              | `Abstracts/` itself emits the global CSS; using it would repeat it in every component |
+| JavaScript lives in `setup()` and queries inside the element                    | Demos never control each other                                                        |
+| Light DOM, `display: contents` on the element                                   | The demo keeps the global tokens and stays a flex child of `.bg`                      |
+| Helpers shared by one category live in that category (`toggle/toggle-utils.js`) | Each demo folder stays readable on its own                                            |
+| Children of the tag move into `[data-label]`                                    | One demo can be reused with different text                                            |
+
+`tests/components.test.js` checks that every folder defines the tag named after it, that every
+tag is on the page and that no component stylesheet loads the global `Abstracts` folder.
 Vite aliases `@` and `~` point to `src/` and the project root respectively.
-Put bundled images in `src/assets/`, and files that need to be copied unchanged
-in `public/`. JavaScript for demos should live in modules, rather than inline scripts.
+Put bundled images in `src/assets/`, and files that need to be copied unchanged in `public/`.
 
 ## Tooling conventions
 
@@ -104,13 +127,13 @@ dependency checks. Install each project's dependencies first.
 
 ## Helper behavior
 
-Run `pnpm test` for the JavaScript and Sass regression checks. `getAverage()`
+Run `pnpm test` for the component, JavaScript and Sass regression checks. `getAverage()`
 returns `NaN` for an empty sample. `addGlobalEventListener()` handles nested targets,
 passes the matching element as the second callback argument, and returns a cleanup
 function. `copyToClipboard()` returns a promise that callers should await or catch.
 `createElement()` supports space-separated classes and boolean HTML attributes;
 ARIA/data values of `false` remain explicit values.
 
-`colorTest()` uses the palette in `01-Abstracts/_colors.scss`: it returns a CSS
+`colorTest()` uses the palette in `Abstracts/_colors.scss`: it returns a CSS
 variable by default or the literal color with its third argument set to `true`.
 Unknown palette keys raise a Sass error.

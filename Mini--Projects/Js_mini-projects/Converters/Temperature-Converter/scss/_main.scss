@@ -1,0 +1,57 @@
+@use "01-Abstracts/" as *;
+
+body {
+  background-image: linear-gradient(to right bottom, getColor(indigo-400), getColor(orange-200));
+}
+
+.converter {
+  background-color: rgba(color("white"), 0.3);
+  align-items: start;
+  padding-bottom: 5rem;
+
+  &__title {
+    margin-bottom: 1.5rem;
+  }
+
+  .input {
+    @include focus-state(getColor(indigo-500));
+
+    &-group {
+      flex-direction: row;
+      align-items: center;
+      justify-content: space-between;
+      gap: 3rem;
+      width: 100%;
+    }
+
+    &-label {
+      background-image: linear-gradient(to right, getColor(indigo-600) 30%, getColor(orange-500));
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+  }
+}
+
+// -------------------------------------------- Comments --------------------------------------------------- //
+
+//* ***************************************   Comment  *************************************** //
+//* ***************************************  End Of Comment  *************************************** //
+
+//& ********************************  Comment  ******************************** //
+//& ********************************  End Of Comment  ******************************** //
+
+//$ *******************  Comment  ******************* $//
+//$ *******************  End Of Comment  ******************* $//
+
+//% ***************  Comment  *************** //
+//% ***************  End Of Comment  *************** //
+
+//@ ************  Comment  ************ //
+//@ ************  End Of Comment  ************ //
+
+//# ********  Comment  ******** //
+//# ********  End Of Comment  ******** //
+
+//^ *****  Comment  ***** //
+//^ *****  End Of Comment  ***** //

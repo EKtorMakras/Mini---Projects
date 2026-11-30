@@ -1,0 +1,98 @@
+@use "sass:color";
+@use "01-Abstracts/" as *;
+
+body {
+  background-color: getColor(slate-50);
+  @include flex(column, start, center);
+}
+
+strong {
+  font-weight: fw(bold);
+}
+
+h1 {
+  margin-bottom: 4rem;
+  font-size: fs(head-2);
+}
+
+.wrapper {
+  @include flex($align: start);
+  margin-top: 4rem;
+  padding: 20px;
+  margin: 0 auto;
+  width: 100%;
+  max-width: 120rem;
+}
+
+aside {
+  @include flex(column, start, center, 2rem);
+  padding: 1rem 2rem;
+  width: 25rem;
+  border-right: 1px solid #111;
+}
+
+button {
+  width: 100%;
+  background-color: #fff;
+  border: 1px solid getColor(slate-200);
+  border-radius: var(--radius-2);
+  padding: 1rem 8px;
+  transition: $transition;
+
+  &:hover {
+    background-color: color.adjust(#fff, $lightness: -5%);
+  }
+}
+
+main {
+  padding: 1rem 2rem;
+  width: 100%;
+}
+
+h2 {
+  @include flex($justify: space-between);
+  font-size: fs(lg-2);
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #111;
+  font-weight: 300;
+  margin: 0 0 2rem;
+}
+
+h3 {
+  @include flex($justify: space-between);
+  background-color: #fff;
+  font-size: fs(lg-2);
+  padding: 1rem;
+  border-bottom: 1px solid #111;
+  font-weight: 300;
+  margin: 2rem 0 0;
+}
+
+.person {
+  @include flex($justify: space-between);
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+// -------------------------------------------- Comments --------------------------------------------------- //
+
+//* ***************************************   Comment  *************************************** //
+//* ***************************************  End Of Comment  *************************************** //
+
+//& ********************************  Comment  ******************************** //
+//& ********************************  End Of Comment  ******************************** //
+
+//$ *******************  Comment  ******************* $//
+//$ *******************  End Of Comment  ******************* $//
+
+//% ***************  Comment  *************** //
+//% ***************  End Of Comment  *************** //
+
+//@ ************  Comment  ************ //
+//@ ************  End Of Comment  ************ //
+
+//# ********  Comment  ******** //
+//# ********  End Of Comment  ******** //
+
+//^ *****  Comment  ***** //
+//^ *****  End Of Comment  ***** //

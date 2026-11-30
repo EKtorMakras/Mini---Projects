@@ -1,0 +1,28 @@
+@use "../../Abstracts/abstracts" as *;
+
+.rainAnimation {
+  &:hover &__rain {
+    animation: rainAnimation 0.2s linear infinite;
+  }
+
+  &__bg {
+    background: url(~/images/rainAnimation/bg.jpg) no-repeat;
+    background-size: cover;
+  }
+
+  &__rain {
+    height: 100%;
+    width: 100%;
+    background: url(~/images/rainAnimation/rain.png);
+  }
+
+  @keyframes rainAnimation {
+    0% {
+      background-position: 0% 0%;
+    }
+
+    100% {
+      background-position: 20% -80%;
+    }
+  }
+}

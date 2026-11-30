@@ -14,12 +14,19 @@ Collection demos share `.projects-container` and `.project` wrappers. Keep the
 collection layout separate from each demo's styles and logic. A standalone/full-page
 project has a different starter; do not introduce collection wrappers into it.
 
-For new Vite collections, keep the HTML entry at the project root, load styles and
-demo modules from `src/js/main.js`, and organize demo modules in `src/js/projects/`.
-Keep Sass foundations in `src/sass/01-Abstracts/`, collection layout in `02-Base/`
-and demo styles in `03-Projects/`. Existing migrated projects may retain their older
-partial/module names to preserve imports and selectors. Preserve filename casing
-and use explicit relative imports with extensions.
+Each project is self-contained: never import code, styles or a base class from another
+project. Copy what it needs instead.
+
+Vite collections (starter 2.0.0) keep the HTML entry at the project root and load
+`src/app.js`. Every demo is a light-DOM custom element in
+`src/components/<category>/<tag>/` with its own `.html`, `.scss` and `.js`, registered
+through the project's own `components/base/base-component.js`. Demo JavaScript lives in
+the class's `setup()` and queries inside the element. Global Sass lives in
+`src/sass/Abstracts/`; component SCSS uses only its tokens-only `_abstracts.scss`.
+Collections that are not components keep demo styles in `src/sass/Projects/`, one
+category folder with one `_<demo>.scss` per demo and an `_index.scss` forwarding them.
+Existing projects may retain older module names to preserve imports and selectors.
+Preserve filename casing and use explicit relative imports with extensions.
 
 Put bundled assets in `src/assets/`. Use `new URL("./asset.png", import.meta.url)`
 for dynamic JS assets so Vite can rewrite URLs. `public/` is for files copied without

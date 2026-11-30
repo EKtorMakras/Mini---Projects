@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      http-equiv="X-UA-Compatible"
+      content="IE=edge"
+    />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>Web Component User Card</title>
+
+    <style>
+      progress-bar {
+        --fill-color: rgb(223, 100, 100);
+      }
+    </style>
+  </head>
+
+  <body>
+    <user-card
+      name="Ektor"
+      avatar="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWQ9YPUkx-qnWKoT06Y3CI1efFlMm8hm1mG2zY4_oylQ&s"
+    >
+      <div slot="email">example@gmail.com</div>
+      <div slot="phone">444-4444-4444</div>
+    </user-card>
+
+    <blog-post></blog-post>
+
+    <progress-bar percent="65"></progress-bar>
+
+    <script
+      type="module"
+      src="./js/main.js"
+    ></script>
+    <script>
+      const progressBar = document.querySelector("progress-bar");
+
+      progressBar.percent = 80;
+      console.log(progressBar.percent);
+    </script>
+  </body>
+</html>

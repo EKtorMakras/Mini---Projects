@@ -1,41 +1,44 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <link
+      rel="stylesheet"
+      href="./css/style.css"
+    />
+    <title>Responsive Sidebar Menu</title>
+    <script
+      src="./js/main.js"
+      type="module"
+    ></script>
+  </head>
 
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="stylesheet" href="style.css" />
-  <script src="app.js" defer></script>
-  <title>Responsive Sidebar Menu</title>
-</head>
+  <body>
+    <!-- Nav -->
+    <nav class="main-nav">
+      <div class="toggle-btn">
+        <div></div>
+      </div>
+    </nav>
 
-<body>
+    <!-- Menu -->
+    <header class="main-header">
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Pricing</a></li>
+        <li><a href="#">Clients</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </header>
 
-  <!-- Nav -->
-  <nav class="main-nav">
-    <div class="toggle-btn">
-      <div></div>
-    </div>
-  </nav>
+    <div class="overlay"></div>
 
-
-  <!-- Menu -->
-  <header class="main-header">
-    <ul>
-      <li><a href="#">Home</a></li>
-      <li><a href="#">About</a></li>
-      <li><a href="#">Services</a></li>
-      <li><a href="#">Pricing</a></li>
-      <li><a href="#">Clients</a></li>
-      <li><a href="#">Contact</a></li>
-    </ul>
-  </header>
-
-  <div class="overlay"></div>
-
-  <!-- ------------------------ -->
-
-
-</body>
-
+    <!-- ------------------------ -->
+  </body>
 </html>

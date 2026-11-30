@@ -1,0 +1,83 @@
+@use "../../Abstracts/abstracts" as *;
+
+.newtonsCradle {
+  min-height: 60rem;
+
+  &:hover &__cradle span {
+    &:nth-child(1) {
+      animation: newtonsCradle-let-arm 2s ease-in infinite;
+    }
+
+    &:last-child {
+      animation: newtonsCradle-right-arm 2s ease-in infinite;
+      animation-delay: 1s;
+    }
+  }
+
+  &__bg {
+    background-color: #1d253d;
+  }
+
+  &__cradle {
+    display: flex;
+    gap: 5.2rem;
+    border-top: 10px solid #fff;
+
+    span {
+      display: block;
+      width: 3px;
+      height: 220px;
+      background-color: #fff;
+      position: relative;
+      transform-origin: top;
+
+      &::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        background-color: #fff;
+        transform: translateX(-50%);
+      }
+    }
+  }
+
+  @keyframes newtonsCradle-let-arm {
+    0% {
+      transform: rotate(0);
+    }
+
+    25% {
+      transform: rotate(60deg);
+    }
+
+    50% {
+      transform: rotate(0deg);
+    }
+
+    100% {
+      transform: rotate(0deg);
+    }
+  }
+
+  @keyframes newtonsCradle-right-arm {
+    0% {
+      transform: rotate(0);
+    }
+
+    25% {
+      transform: rotate(-60deg);
+    }
+
+    50% {
+      transform: rotate(0deg);
+    }
+
+    100% {
+      transform: rotate(0deg);
+    }
+  }
+}

@@ -1,0 +1,62 @@
+@use "@/sass/Abstracts/abstracts" as *;
+
+.modal1 {
+  $clr-text: #333;
+
+  .bg {
+    background: linear-gradient(to top left, #28b487, #7dd56f);
+  }
+
+  &__open {
+    padding: 1.4rem 3rem;
+    border: none;
+    border-radius: 10rem;
+    background-color: #fff;
+    color: #444;
+    font: inherit;
+    font-size: 1.6rem;
+    font-weight: 600;
+    cursor: pointer;
+
+    &:focus-visible {
+      outline: 2px solid #fff;
+      outline-offset: 3px;
+    }
+  }
+
+  &__dialog {
+    width: min(70rem, 90vw);
+    padding: 5rem;
+    border: 0;
+    border-radius: 5px;
+    box-shadow: 0 3rem 5rem rgba(0, 0, 0, 0.3);
+    color: $clr-text;
+    line-height: 1.5;
+
+    &::backdrop {
+      background-color: rgba(0, 0, 0, 0.6);
+      backdrop-filter: blur(3px);
+    }
+  }
+
+  &__close {
+    position: absolute;
+    top: 1rem;
+    right: 2rem;
+    border: none;
+    background: none;
+    color: $clr-text;
+    font-size: 4rem;
+    line-height: 1;
+    cursor: pointer;
+  }
+
+  &__heading {
+    margin-bottom: 2rem;
+    font-size: 2.5rem;
+  }
+
+  &__body {
+    font-size: 1.6rem;
+  }
+}

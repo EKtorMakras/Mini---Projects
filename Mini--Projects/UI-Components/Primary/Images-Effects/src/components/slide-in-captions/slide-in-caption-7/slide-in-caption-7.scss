@@ -1,0 +1,86 @@
+@use "sass:color";
+@use "@/sass/Abstracts/abstracts" as *;
+
+//$ --------------- slideInCaption7 --------------- $//
+
+.slideInCaption7 {
+  &__img-wrapper {
+    position: relative;
+    // overflow: visible !important;
+
+    &::before {
+      content: "";
+      @include pseudo;
+      background-color: rgba(89, 87, 140, 0.8);
+      transform: translate(200%, -150%) rotate(180deg) scale(1.5);
+      transition: all 0.5s ease-in-out;
+      z-index: 2;
+    }
+
+    &:hover::before {
+      transform: translate(0) rotate(0) scale(2, 2);
+      transition-delay: 0;
+    }
+  }
+
+  &__img-wrapper:hover &__text--title {
+    transform: translate(0);
+    transition-delay: 0.5s;
+  }
+
+  &__img-wrapper:hover &__text--para {
+    transform: translate(0) rotate(0);
+    transition-delay: 0.4s;
+  }
+
+  &__img-wrapper:hover &__text--link {
+    transform: translate(0);
+    transition-delay: 0.3s;
+  }
+
+  &__img {
+    transition: all 1s ease;
+    filter: sepia(10%);
+  }
+
+  &__text {
+    @include pseudo;
+    @include center-flex;
+    flex-direction: column;
+    gap: 1.3rem;
+    transition: all 0.3s ease;
+    z-index: 3;
+
+    &--title {
+      text-transform: capitalize;
+      font-size: 2.5rem;
+      color: var(--clr-grey-dark-3);
+      transform: translateY(-500%);
+      transition: all 0.2s ease-in-out;
+      width: 60%;
+    }
+
+    &--para {
+      color: var(--clr-grey-light-8);
+      font-size: 1.8rem;
+      padding: 1rem 2.5rem;
+      letter-spacing: 0.5px;
+      transform: translateX(400%) rotate(90deg);
+      transition: all 0.3s ease;
+    }
+
+    &--link {
+      background-color: rgba(24, 24, 75, 0.802);
+      padding: 1rem 2.3rem;
+      color: var(--clr-grey-light-8);
+      transform: translateY(400%);
+      transition: all 0.3s ease-in-out;
+
+      &:hover {
+        background-color: color.adjust(rgba(24, 24, 75, 0.802), $lightness: -10%, $space: hsl);
+      }
+    }
+  }
+}
+
+//$ --------------- End Of slideInCaption7 --------------- $//

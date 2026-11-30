@@ -1,0 +1,89 @@
+@use "sass:color";
+@use "@/sass/Abstracts/abstracts" as *;
+
+//$ --------------- overlayCard1 --------------- $//
+
+.overlayCard1 {
+  padding-bottom: 5rem;
+
+  &__card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+    background-color: #76da91de;
+    padding: 3rem 3.2rem;
+    // padding-bottom: 0;
+    box-shadow: 5px 1rem 1rem rgba(0, 0, 0, 0.3);
+    height: 100%;
+    min-height: 40rem;
+
+    & > [class*="part"] {
+    }
+  }
+
+  &__card:hover &__part2 {
+    height: calc(3.3rem + 6%);
+  }
+
+  &__card:hover &__part2--title {
+    font-size: 3.7rem;
+  }
+
+  &__part1 {
+    padding-top: 2.5rem;
+
+    &--title {
+      text-align: center;
+      text-transform: capitalize;
+      margin-bottom: 2rem;
+      font-size: 3.3rem;
+    }
+
+    &--text {
+      margin-bottom: 0;
+      font-size: 1.7rem;
+      color: #333333e8;
+      padding: 0 1rem;
+      padding-bottom: 4rem;
+    }
+  }
+
+  &__part2 {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    bottom: 0;
+    left: 0;
+    z-index: 2;
+    background: linear-gradient(to right bottom, #ccff00, #09afff);
+    @include center-flex;
+    transition: all 0.7s ease;
+
+    &::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 50%;
+      height: 100%;
+      background: rgba(255, 255, 255, 0.1);
+    }
+
+    &--title {
+      position: relative;
+      z-index: 10;
+      font-size: 9rem;
+      background: linear-gradient(to right top, rgb(142, 223, 12), rgb(9, 179, 150));
+      color: transparent;
+      -webkit-background-clip: text;
+      background-clip: text;
+      transition: all 0.7s ease;
+      text-shadow: 0 3px 5px rgba(0, 0, 0, 0.2);
+    }
+  }
+}
+
+//$ --------------- End Of overlayCard1 --------------- $/

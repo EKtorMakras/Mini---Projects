@@ -1,0 +1,89 @@
+@use "@/sass/Abstracts/abstracts" as *;
+
+.faqAccordion1 {
+  $clr-primary: yellowgreen;
+  $clr-primary-dark: #7aa22b;
+  $clr-text: #555;
+
+  .bg {
+    background-color: #ebebeb;
+  }
+
+  &__list {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1.6rem;
+  }
+
+  &__question {
+    background: #fff;
+    padding: 0.5rem 2rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  }
+
+  &__btn {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem 0;
+    border: 0;
+    background: transparent;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+
+    &:focus-visible {
+      outline: 2px solid $clr-primary-dark;
+      outline-offset: 3px;
+    }
+  }
+
+  &__title {
+    color: $clr-primary-dark;
+    font-weight: bolder;
+    text-transform: capitalize;
+  }
+
+  // A plus that turns into a minus.
+  &__icon {
+    $size: 1.6rem;
+
+    position: relative;
+    flex-shrink: 0;
+    width: $size;
+    height: $size;
+    border-radius: 50%;
+    background-color: $clr-primary;
+
+    &::before,
+    &::after {
+      content: "";
+      position: absolute;
+      inset: 50% 25% auto;
+      height: 2px;
+      margin-top: -1px;
+      background-color: #fff;
+      transition: transform 0.3s ease-in-out;
+    }
+
+    &::after {
+      transform: rotate(90deg);
+    }
+  }
+
+  &__btn[aria-expanded="true"] &__icon::after {
+    transform: rotate(0deg);
+  }
+
+  &__text {
+    margin: 0;
+    padding: 1.5rem 0 1rem;
+    border-top: 1px solid rgba(128, 128, 128, 0.8);
+    color: $clr-text;
+    font-size: 1.3rem;
+  }
+}

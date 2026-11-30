@@ -1,0 +1,85 @@
+@use "sass:color";
+@use "@/sass/Abstracts/abstracts" as *;
+
+//$ --------------- transparentForm2 --------------- $//
+
+.transparentForm2 {
+  $clr-primary: #e52844;
+
+  &__form-container {
+    background-image: url(/img/transparentForm2/trees.jpg);
+    @include bg-image;
+    height: 100%;
+    padding: 6rem 3rem;
+  }
+
+  &__form {
+    width: 85%;
+    max-width: 50rem;
+    display: flex;
+    flex-direction: column;
+    gap: 5rem;
+    background-color: rgba(244, 244, 245, 0.08);
+    box-shadow: 0 0 2rem 0 rgba(0, 0, 0, 0.6);
+    padding: 4rem 4rem 6rem;
+
+    &-title {
+      font-size: 4.3rem;
+      color: var(--clr-grey-dark-5);
+      margin-bottom: 1.3rem;
+    }
+
+    &-input-group {
+      display: flex;
+      position: relative;
+    }
+
+    &-icon {
+      position: absolute;
+      left: 1.5rem;
+      top: 50%;
+      transform: translateY(-50%);
+      color: color.adjust($clr-primary, $lightness: -10%, $space: hsl);
+    }
+
+    &-input {
+      width: 100%;
+      padding: 1.2rem 1.5rem 1.2rem 5rem;
+      background-color: #fafafa;
+      color: var(--clr-grey-dark-5);
+      border: 1px solid transparent;
+
+      &::placeholder {
+        text-transform: uppercase;
+        font-size: 1.4rem;
+      }
+
+      &:focus {
+        border: 1px solid var(--clr-grey-light-3);
+        box-shadow: shadow(rg-2);
+      }
+    }
+
+    &-btn {
+      width: 100%;
+      padding: 1.8rem 0;
+      color: #fff;
+      font-size: 2rem;
+      background-color: $clr-primary;
+      margin-top: 1.3rem;
+      text-transform: uppercase;
+      border: 1.5px solid transparent;
+
+      &:hover {
+        background-color: color.adjust($clr-primary, $lightness: -10%, $space: hsl);
+      }
+
+      &:focus {
+        border: 1.5px solid var(--clr-grey-dark-5);
+        box-shadow: shadow(lg-3);
+      }
+    }
+  }
+}
+
+//$ --------------- End Of transparentForm2 --------------- $//

@@ -1,3 +1,2 @@
-export const baseUrl = ''
-export const endPoints = {
-}
+export const baseUrl = "";
+export const endPoints = {};

@@ -1,82 +1,115 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <script
+      src="https://kit.fontawesome.com/fbadad80a0.js"
+      crossorigin="anonymous"
+    ></script>
+    <link
+      rel="stylesheet"
+      href="./css/style.css"
+    />
+    <title>Image-Carousel-1</title>
+    <script
+      src="./js/main.js"
+      type="module"
+    ></script>
+  </head>
 
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <script src="https://kit.fontawesome.com/fbadad80a0.js" crossorigin="anonymous"></script>
-  <link rel="stylesheet" href="style.css" />
-  <title>Image-Carousel-1</title>
-</head>
+  <body>
+    <section id="gallery-carousel">
+      <!-- Button Left -->
+      <button class="btn btn-left hidden">
+        <i class="fas fa-caret-left"></i>
+      </button>
 
-<body>
+      <!-- Image Container -->
+      <div class="img-container">
+        <ul class="list">
+          <li class="item current-img">
+            <img
+              src="./assets/gallery-1.jpg"
+              alt="nature"
+            />
+          </li>
 
-  <section id="gallery-carousel">
+          <li class="item">
+            <img
+              src="./assets/gallery-2.jpg"
+              alt="nature"
+            />
+          </li>
 
-    <!-- Button Left -->
-    <button class="btn btn-left hidden">
-      <i class="fas fa-caret-left"></i>
-    </button>
+          <li class="item">
+            <img
+              src="./assets/gallery-3.jpg"
+              alt="nature"
+            />
+          </li>
 
-    <!-- Image Container -->
-    <div class="img-container">
+          <li class="item">
+            <img
+              src="./assets/gallery-4.jpg"
+              alt="nature"
+            />
+          </li>
 
-      <ul class="list">
+          <li class="item">
+            <img
+              src="./assets/gallery-5.jpg"
+              alt="nature"
+            />
+          </li>
 
-        <li class="item current-img">
-          <img src="img/gallery-1.jpg" alt="nature" />
-        </li>
+          <li class="item">
+            <img
+              src="./assets/gallery-6.jpg"
+              alt="nature"
+            />
+          </li>
 
-        <li class="item">
-          <img src="img/gallery-2.jpg" alt="nature" />
-        </li>
+          <li class="item">
+            <img
+              src="./assets/gallery-7.jpg"
+              alt="nature"
+            />
+          </li>
 
-        <li class="item">
-          <img src="img/gallery-3.jpg" alt="nature" />
-        </li>
+          <li class="item">
+            <img
+              src="./assets/gallery-8.jpg"
+              alt="nature"
+            />
+          </li>
 
-        <li class="item">
-          <img src="img/gallery-4.jpg" alt="nature" />
-        </li>
+          <li class="item">
+            <img
+              src="./assets/gallery-9.jpg"
+              alt="nature"
+            />
+          </li>
 
-        <li class="item">
-          <img src="img/gallery-5.jpg" alt="nature" />
-        </li>
+          <li class="item">
+            <img
+              src="./assets/gallery-10.jpg"
+              alt="nature"
+            />
+          </li>
+        </ul>
+      </div>
 
-        <li class="item">
-          <img src="img/gallery-6.jpg" alt="nature" />
-        </li>
+      <!-- Button Right -->
+      <button class="btn btn-right">
+        <i class="fas fa-caret-right"></i>
+      </button>
+    </section>
 
-        <li class="item">
-          <img src="img/gallery-7.jpg" alt="nature" />
-        </li>
-
-        <li class="item">
-          <img src="img/gallery-8.jpg" alt="nature" />
-        </li>
-
-        <li class="item">
-          <img src="img/gallery-9.jpg" alt="nature" />
-        </li>
-
-        <li class="item">
-          <img src="img/gallery-10.jpg" alt="nature" />
-        </li>
-
-      </ul>
-
-    </div>
-
-
-    <!-- Button Right -->
-    <button class="btn btn-right">
-      <i class="fas fa-caret-right"></i>
-    </button>
-  </section>
-
-  <!-- ------------------------ -->
-  <!-- JS File -->
-  <script src="app.js"></script>
-</body>
-
+    <!-- ------------------------ -->
+    <!-- JS File -->
+  </body>
 </html>

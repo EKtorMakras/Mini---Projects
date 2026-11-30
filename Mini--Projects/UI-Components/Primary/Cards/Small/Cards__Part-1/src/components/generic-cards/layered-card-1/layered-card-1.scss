@@ -1,0 +1,63 @@
+@use "@/sass/Abstracts/abstracts" as *;
+
+//$ --------------- Layered Card 1 --------------- $//
+
+.layeredCard1 {
+  background-color: rgb(207, 207, 207);
+  padding-bottom: 6rem;
+  padding-inline: 7rem;
+
+  &__card {
+    background-image: linear-gradient(to right bottom, rgb(66, 247, 93), rgb(22, 206, 135));
+    border: 10px solid #fff;
+    margin-top: 3rem;
+    box-shadow: rgba(0, 0, 0, 0.2);
+    position: relative;
+    transform-style: preserve-3d;
+    display: flex;
+    min-height: 35rem;
+
+    &::before,
+    &::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border-radius: 4px;
+      background-color: #fff;
+      transition: $transition;
+      transform: translateZ(-1px);
+    }
+
+    &:hover::before {
+      transform: translateZ(-1px) rotate(30deg);
+      box-shadow: 0 2px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    &:hover::after {
+      transform: translateZ(-1px) rotate(15deg);
+      box-shadow: 0 2px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    &-details {
+      width: 100%;
+      text-align: center;
+      color: rgb(12, 179, 65);
+      background-color: rgb(165, 189, 225);
+      padding: 2rem 1.2rem;
+      font-size: 2.3rem;
+      align-self: flex-end;
+      transform: scaleY(0);
+      transform-origin: bottom;
+      transition: $transition;
+    }
+
+    &:hover &-details {
+      transform: scaleY(1);
+    }
+  }
+}
+
+//$ --------------- End Of Flipping Card 1 --------------- $//

@@ -1,0 +1,110 @@
+@use "sass:color";
+@use "@/sass/Abstracts/abstracts" as *;
+
+//$ --------------- socialMenu6 --------------- $//
+
+.socialMenu6 {
+  $clr-bg: #dff8ff;
+  $clr-primary: #ccc;
+  $radius: 5px;
+  $transition-duration: 0.5s;
+  --li-size: 7rem;
+
+  .bg {
+    background-color: $clr-bg;
+  }
+
+  li {
+    background-color: transparent;
+    border-radius: $radius;
+    transition: $transition-duration;
+    overflow: visible;
+
+    &::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -10px;
+      width: var(--li-size);
+      height: 18px;
+      background-color: #0000007c;
+      border-radius: 50%;
+      opacity: 0;
+      transition: $transition-duration;
+      filter: blur(2px);
+      transform: scale(0.8);
+    }
+
+    &:hover::before {
+      opacity: 1;
+      transform: scale(1);
+    }
+    &:hover a {
+      transform: translateY(-10px);
+    }
+
+    a {
+      width: 100%;
+      height: 100%;
+      color: #333;
+      border-radius: $radius;
+    }
+
+    span {
+      width: 100%;
+      height: 100%;
+
+      &::before,
+      &::after {
+        @include flex;
+        font-family: "Font Awesome 5 Brands";
+        line-height: var(--li-size);
+        font-size: 2.8rem;
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        transition: transform $transition-duration;
+        text-rendering: auto;
+        -webkit-font-smoothing: antialiased;
+        border-radius: $radius;
+      }
+
+      &::before {
+        background-color: #fff;
+        transform-origin: top;
+      }
+      &::after {
+        background-color: $clr-primary;
+        transform-origin: bottom;
+        transform: rotateX(90deg) translateY(50%);
+      }
+
+      @each $name, $unicode in $fa-icons {
+        &.#{$name}::before,
+        &.#{$name}::after {
+          content: "#{$unicode}";
+        }
+      }
+
+      @each $name, $color in $social-colors {
+        &.#{$name} {
+          &::after {
+            background-color: $color;
+            color: #fff;
+          }
+        }
+      }
+    }
+
+    &:hover span::before {
+      transform: rotateX(90deg) translateY(-50%);
+    }
+    &:hover span::after {
+      transform: rotateX(0deg) translateY(0);
+    }
+  }
+}
+
+//$ --------------- End Of socialMenu6 --------------- $//

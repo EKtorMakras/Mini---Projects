@@ -1,0 +1,49 @@
+@use "@/sass/Abstracts/abstracts" as *;
+
+//$ --------------- menu7 --------------- $//
+
+.menu7 {
+  $clr-primary: #222;
+
+  &__list {
+    background-color: var(--clr-grey-light-8);
+  }
+
+  &__link {
+    color: $clr-primary;
+    font-weight: fw(bold);
+    @include pseudo;
+    @include pseudo(after);
+    z-index: 1;
+
+    &::before {
+      background-color: #fff;
+      opacity: 0;
+      transform: scaleY(2);
+      border-top: 2px solid #0d0d0d;
+      border-bottom: 2px solid #0d0d0d;
+      z-index: -1;
+    }
+
+    &::after {
+      background-color: $clr-primary;
+      z-index: -1;
+      transform: scale(0);
+    }
+
+    &:hover::before {
+      transform: scaleY(1.2);
+      opacity: 1;
+    }
+
+    &:hover::after {
+      transform: scale(1);
+    }
+
+    &:hover {
+      color: var(--clr-grey-light-9);
+    }
+  }
+}
+
+//$ --------------- End Of menu7 --------------- $//

@@ -200,7 +200,7 @@ body {
   background-color: orangered;
 }
 .counter__btn--subtract:hover {
-  background-color: #cc3700;
+  background-color: rgb(80%, 21.6470588235%, 0%);
 }
 .counter__btn--reset {
   background-color: #fff;
@@ -213,8 +213,8 @@ body {
   background-color: var(--clr-green-dark);
 }
 .counter__btn--add:hover {
-  background-color: #0b3b25;
+  background-color: rgb(4.3198529412%, 23.3272058824%, 14.3995098039%);
 }
 .counter__icon {
   font-size: 1.2rem;
-}/*# sourceMappingURL=style.css.map */
+}

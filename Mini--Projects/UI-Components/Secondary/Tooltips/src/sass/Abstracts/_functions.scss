@@ -1,0 +1,98 @@
+@use "colors" as palette;
+@use "sass:math";
+@use "sass:meta";
+@use "sass:map";
+@use "sass:list";
+@use "sass:string";
+
+//& ******* Custom props ******* //
+// Return custom prop with prefix
+@function getColor($name, $prefix: clr) {
+  @return var(--#{$prefix}-#{$name});
+}
+
+//& ******* Px Conversions ******* //
+// Convert px to em
+@function em($pixels, $context: 16) {
+  @return (math.div($pixels, $context)) * 1em;
+}
+
+// Convert px to rem
+@function rem($pixels, $context: 16) {
+  @return (math.div($pixels, $context)) * 1rem;
+}
+
+//& ******* Other ******* //
+// Separates string to arguments by delimiter
+@function str-explode($string, $delimiter: "") {
+  @if meta.type-of($string) != "string" {
+    @error 'The argument $string: `#{$string}` is of incorrect type: `#{meta.type-of($string)}`. Type of `String` is required!';
+  } @else if meta.type-of($delimiter) != "string" {
+    @error 'The argument $string: `#{$string}` is of incorrect type: `#{meta.type-of($string)}`. Type of `String` is required!';
+  }
+
+  @if string.length($string) == 0 {
+    @return ();
+  }
+
+  $result: ();
+  $running: true;
+
+  @if string.length($delimiter) ==0 {
+    @for $i from 1 through string.length($string) {
+      $result: list.append($result, string.slice($string, $i, $i));
+    }
+
+    @return $result;
+  }
+
+  @while $running {
+    $index: string.index($string, $delimiter);
+
+    @if $index !=null {
+      $item: string.slice($string, 1, ($index - 1));
+      $result: list.append($result, $item);
+      $string: string.slice($string, ($index + string.length($delimiter)));
+    } @else {
+      $running: false;
+    }
+  }
+
+  @return list.append($result, $string);
+}
+
+// Get values of nested map
+@function deep-map-get($map, $keys...) {
+  @if meta.type-of($map) != "map" {
+    @error "The argument $map: '#{$map}' is of incorrect type: #{meta.type-of($map)}.Type of 'map' is required.";
+  }
+
+  @each $key in $keys {
+    $map: map.get($map, $key);
+  }
+
+  @return $map;
+}
+
+// Compatibility helper: nested palette entries default to their base variant.
+@function colorTest($color-name, $color-variant: null, $true-val: false) {
+  $value: map.get(palette.$colors, $color-name);
+  $name: $color-name;
+  @if meta.type-of($value) == "map" {
+    @if $color-variant == null {
+      $color-variant: "base";
+    }
+    $value: map.get($value, $color-variant);
+    $name: "#{$color-name}-#{$color-variant}";
+  } @else if $color-variant != null {
+    $name: "#{$color-name}-#{$color-variant}";
+    $value: map.get(palette.$colors, $name);
+  }
+  @if $value == null {
+    @error "Unknown color: #{$name}";
+  }
+  @if $true-val {
+    @return $value;
+  }
+  @return getColor($name);
+}

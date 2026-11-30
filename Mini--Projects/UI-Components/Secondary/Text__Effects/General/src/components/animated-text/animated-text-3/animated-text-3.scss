@@ -1,0 +1,90 @@
+@use "@/sass/Abstracts/abstracts" as *;
+
+//$ --------------- animatedText3 --------------- $//
+
+.animatedText3 {
+  $clr-primary: #12aa63;
+  $clr-secondary: #eafaf2;
+  $clr-text: #2c2c2c;
+
+  min-height: 80rem;
+
+  .text-wrapper {
+    display: flex;
+    flex-direction: column;
+    color: $clr-text;
+  }
+
+  &__box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-grow: 1;
+    width: 100%;
+    overflow: hidden;
+
+    p {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      opacity: 0;
+      transition: opacity 1s;
+
+      span {
+        &:nth-child(2) {
+          font-size: 10rem;
+          font-weight: 800;
+        }
+      }
+    }
+
+    &--1 {
+      background-color: $clr-primary;
+
+      p {
+        color: $clr-secondary;
+        animation: animatedText3First 6s ease-in-out infinite;
+        // animation-delay: 1s;
+      }
+    }
+
+    &--2 {
+      background-color: $clr-secondary;
+
+      p {
+        color: $clr-primary;
+        animation: animatedText3Second 6s ease-in-out infinite;
+        // animation-delay: 4s;
+      }
+    }
+  }
+
+  @keyframes animatedText3First {
+    0%,
+    100% {
+      transform: translateY(0);
+      opacity: 1;
+    }
+    45%,
+    55% {
+      transform: translateY(170%);
+      opacity: 0;
+    }
+  }
+
+  @keyframes animatedText3Second {
+    0%,
+    100% {
+      transform: translateY(-170%);
+      opacity: 0;
+    }
+
+    45%,
+    55% {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+}
+
+//$ --------------- End of animatedText3 --------------- $//

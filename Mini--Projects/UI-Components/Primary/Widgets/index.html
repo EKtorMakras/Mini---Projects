@@ -1,0 +1,206 @@
+<!doctype html>
+<html
+  lang="en"
+  data-theme="light"
+>
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Baloo+Tamma+2:wght@400;500;600;700;800&family=Indie+Flower&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Js -->
+    <script
+      src="./src/app.js"
+      defer
+      type="module"
+    ></script>
+
+    <title>Widgets</title>
+  </head>
+
+  <body>
+    <div class="container">
+      <h1 class="heading--main">Widgets</h1>
+
+      <div class="projects-container">
+        <div class="separator">Disclosure</div>
+
+        <!--* -------------- Disclosure -------------- *-->
+        <!--& ----- Start Of faqAccordion1 ----- -->
+        <div class="project project-l faqAccordion1">
+          <h2 class="project-title">faqAccordion1</h2>
+
+          <div class="bg">
+            <faq-accordion-1 single>
+              <p data-question="Is your product safe?">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum aliquid quo dolorem amet quis suscipit,
+                repellat impedit iste id aliquam commodi.
+              </p>
+              <p data-question="Are you shipping to Europe?">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum aliquid quo dolorem amet quis suscipit,
+                repellat impedit iste id aliquam commodi.
+              </p>
+              <p data-question="Is there a coupon code I can use?">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum aliquid quo dolorem amet quis suscipit,
+                repellat impedit iste id aliquam commodi.
+              </p>
+            </faq-accordion-1>
+          </div>
+        </div>
+        <!--& ----- End Of faqAccordion1 ----- -->
+        <!--& ----- Start Of tabs1 ----- -->
+        <div class="project project-l tabs1">
+          <h2 class="project-title">tabs1</h2>
+
+          <div class="bg">
+            <tabs-1 active="1">
+              <section data-tab="Step 1">
+                <h3>Step 1</h3>
+                <p>
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum aliquid quo dolorem amet quis suscipit,
+                  repellat impedit iste id aliquam commodi.
+                </p>
+              </section>
+              <section data-tab="Step 2">
+                <h3>Step 2</h3>
+                <p>
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum aliquid quo dolorem amet quis suscipit,
+                  repellat impedit iste id aliquam commodi.
+                </p>
+              </section>
+              <section data-tab="Step 3">
+                <h3>Step 3</h3>
+                <p>
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum aliquid quo dolorem amet quis suscipit,
+                  repellat impedit iste id aliquam commodi.
+                </p>
+              </section>
+            </tabs-1>
+          </div>
+        </div>
+        <!--& ----- End Of tabs1 ----- -->
+        <!--* -------------- End Of Disclosure -------------- *-->
+
+        <div class="separator">Overlays</div>
+
+        <!--* -------------- Overlays -------------- *-->
+        <!--& ----- Start Of modal1 ----- -->
+        <div class="project modal1">
+          <h2 class="project-title">modal1</h2>
+
+          <div class="bg">
+            <modal-1
+              button-label="Show modal"
+              heading="I'm a modal window"
+            >
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum aliquid quo dolorem amet quis suscipit,
+                repellat impedit iste id aliquam commodi.
+              </p>
+            </modal-1>
+          </div>
+        </div>
+        <!--& ----- End Of modal1 ----- -->
+        <!--& ----- Start Of sidebar1 ----- -->
+        <div class="project sidebar1">
+          <h2 class="project-title">sidebar1</h2>
+
+          <div class="bg">
+            <sidebar-1>
+              <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Contact</a></li>
+              </ul>
+            </sidebar-1>
+          </div>
+        </div>
+        <!--& ----- End Of sidebar1 ----- -->
+        <!--& ----- Start Of selectMenu1 ----- -->
+        <div class="project selectMenu1">
+          <h2 class="project-title">selectMenu1</h2>
+
+          <div class="bg">
+            <select-menu-1 placeholder="Social media">
+              <option value="facebook">Facebook</option>
+              <option value="twitter">Twitter</option>
+              <option value="youtube">YouTube</option>
+              <option value="linkedin">LinkedIn</option>
+            </select-menu-1>
+          </div>
+        </div>
+        <!--& ----- End Of selectMenu1 ----- -->
+        <!--* -------------- End Of Overlays -------------- *-->
+
+        <div class="separator">Media &amp; Theme</div>
+
+        <!--* -------------- Media & Theme -------------- *-->
+        <!--& ----- Start Of imageCarousel1 ----- -->
+        <div class="project project-l imageCarousel1">
+          <h2 class="project-title">imageCarousel1</h2>
+
+          <div class="bg">
+            <image-carousel-1
+              autoplay
+              interval="3000"
+            >
+              <img
+                src="https://picsum.photos/id/1/600/400"
+                alt="Laptop on a desk"
+              />
+              <img
+                src="https://picsum.photos/id/132/600/400"
+                alt="Coastline"
+              />
+              <img
+                src="https://picsum.photos/id/14/600/400"
+                alt="Beach at sunset"
+              />
+              <img
+                src="https://picsum.photos/id/45/600/400"
+                alt="Old car"
+              />
+            </image-carousel-1>
+          </div>
+        </div>
+        <!--& ----- End Of imageCarousel1 ----- -->
+        <!--& ----- Start Of themeToggle1 ----- -->
+        <div class="project themeToggle1">
+          <h2 class="project-title">themeToggle1</h2>
+
+          <div class="bg">
+            <theme-toggle-1 storage-key="widgets-theme-toggle-1">Dark Mode Toggle</theme-toggle-1>
+          </div>
+        </div>
+        <!--& ----- End Of themeToggle1 ----- -->
+        <!--* -------------- End Of Media & Theme -------------- *-->
+      </div>
+    </div>
+  </body>
+</html>
+
+<!-- ----------------------------------- Comments ----------------------------------- -->
+
+<!--* ----------------------------- Header ----------------------------- *-->
+<!--* ----------------------------- End Of Header ----------------------------- *-->
+
+<!--$ --------------- Showcase/Hero Section --------------- $-->
+<!--$ --------------- End Of Showcase/Hero Section --------------- $-->
+
+<!--& -------- Hero -------- -->
+<!--& -------- End Of Hero -------- -->
+
+<!--% ----- Hero----- -->
+<!--% ----- End Of Hero ----- -->
+
+<!--# --- Hero--- -->
+<!--# --- End Of Hero --- -->

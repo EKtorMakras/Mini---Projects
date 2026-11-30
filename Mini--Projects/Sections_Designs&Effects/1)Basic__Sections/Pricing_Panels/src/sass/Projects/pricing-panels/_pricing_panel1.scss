@@ -1,0 +1,105 @@
+@use "sass:color";
+@use "../../Abstracts/abstracts";
+
+.pricing_panel1 {
+  $clr-primary: #60a9ff;
+  $clr-secondary: #016ff9;
+
+  background-color: $clr-primary;
+  padding: 4rem 4.5rem;
+
+  &__container {
+    background-color: abstracts.color(grey-light-8);
+    @include abstracts.flex($direction: column);
+    gap: 4rem;
+    padding: 3rem 3.5rem;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: abstracts.shadow(shadow-lg-2);
+
+    @include abstracts.media-min(870px) {
+      flex-direction: row;
+      flex-wrap: wrap;
+    }
+  }
+
+  &__plan {
+    @include abstracts.flex($direction: column);
+    gap: 2.2rem;
+    padding: 2rem 1rem;
+    box-shadow: abstracts.shadow(shadow-rg-1);
+
+    &:not(:last-child) {
+      border-bottom: 1px solid abstracts.color(grey-light-7);
+    }
+
+    &.main {
+      box-shadow: abstracts.shadow(shadow-lg-3);
+    }
+
+    @include abstracts.media-min(870px) {
+      flex: 0 1 30rem;
+      border: none;
+    }
+
+    &-title {
+      color: $clr-secondary;
+      font-weight: 600;
+      letter-spacing: 1px;
+      font-size: 2rem;
+    }
+
+    &-img {
+      // height: 20rem;
+    }
+
+    &-features {
+      color: #888;
+
+      &-item {
+        font-size: 1.2rem;
+        font-weight: 600;
+        line-height: 1.5;
+        padding: 1rem 0;
+        border-top: 1px solid abstracts.color(grey-light-7);
+
+        &:last-child {
+          border-bottom: 1px solid abstracts.color(grey-light-7);
+        }
+      }
+    }
+
+    &-price {
+      font-size: 2rem;
+      color: $clr-secondary;
+      font-weight: 600;
+    }
+
+    &-btn {
+      border: 1px solid #9dd1ff;
+      border-radius: 10px;
+      color: #348efe;
+      padding: 0.8rem 2.2rem;
+      box-shadow: abstracts.shadow(shadow-rg-1);
+
+      &:hover,
+      &:focus {
+        box-shadow: abstracts.shadow(shadow-lg-1);
+        background-color: #9dd1ff;
+        color: $clr-secondary;
+      }
+
+      &.main {
+        background-color: #329efc;
+        color: abstracts.color(grey-light-7);
+        box-shadow: abstracts.shadow(shadow-rg-3);
+
+        &:hover,
+        &:focus {
+          background-color: color.adjust(#329efc, $lightness: -10%);
+          box-shadow: abstracts.shadow(shadow-lg-3);
+        }
+      }
+    }
+  }
+}

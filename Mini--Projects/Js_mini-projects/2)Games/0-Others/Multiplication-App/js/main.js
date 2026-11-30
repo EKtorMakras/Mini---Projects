@@ -1,15 +1,13 @@
-import { dom } from './DOM.js';
-import { randomNumberBetween } from './utils.js';
+import { dom } from "./DOM.js";
+import { randomNumberBetween } from "./utils.js";
 import { getDomElement } from "./utils.js";
-
-
 
 //  ================ Variables ================ //
 const difficultyThresholds = {
   easy: 20,
   normal: 50,
-  hard: 100
-}
+  hard: 100,
+};
 const totalTime = 120;
 let timeLeft = totalTime;
 let timerInterval;
@@ -17,31 +15,24 @@ let upperLimit = difficultyThresholds.easy;
 let rightAnswer;
 let score = 0;
 
-
-
 //  ================ Init ================ //
-document.addEventListener('DOMContentLoaded', initApp);
+document.addEventListener("DOMContentLoaded", initApp);
 
-
-function initApp() { 
+function initApp() {
   loadEventListeners();
   setInitialNumbers();
   updateScore();
   timerInterval = setInterval(updateTimer, 1000);
 }
 
-
-
 //  ================ Listeners ================ //
-function loadEventListeners() { 
-  dom.difficulty.addEventListener('input', updateDifficulty);
-  dom.form.addEventListener('submit', checkAnswer);
+function loadEventListeners() {
+  dom.difficulty.addEventListener("input", updateDifficulty);
+  dom.form.addEventListener("submit", checkAnswer);
 }
 
-
-
 //  ================ Calculate ================ //
-function setInitialNumbers() { 
+function setInitialNumbers() {
   const num1 = randomNumberBetween(2, upperLimit);
   const num2 = randomNumberBetween(2, upperLimit);
 
@@ -51,7 +42,6 @@ function setInitialNumbers() {
   rightAnswer = num1 * num2;
 }
 
-
 function updateDifficulty(evt) {
   const value = evt.target.value;
   upperLimit = difficultyThresholds[value];
@@ -60,22 +50,20 @@ function updateDifficulty(evt) {
   score = 0;
   updateScore();
   setInitialNumbers();
- }
-
+}
 
 function updateTimer() {
   if (timeLeft > 0) {
     timeLeft--;
     const minutes = Math.floor(timeLeft / 60);
     const seconds = timeLeft % 60;
-    dom.timer.textContent = `${minutes}:${seconds.toString().padStart(2, '0')}`;
+    dom.timer.textContent = `${minutes}:${seconds.toString().padStart(2, "0")}`;
   } else {
     // Game over if time runs out
     clearInterval(timerInterval);
     showGameOver("Time's up! You lost.");
   }
 }
-
 
 function checkAnswer(evt) {
   evt.preventDefault();
@@ -84,8 +72,7 @@ function checkAnswer(evt) {
 
   if (enteredValue === rightAnswer) {
     score++;
-  }
-  else {
+  } else {
     score--;
   }
 
@@ -101,7 +88,7 @@ function updateScore() {
 }
 
 function clearInput() {
-  dom.answer.value = '';
+  dom.answer.value = "";
 }
 
 function checkIfWon() {
@@ -109,11 +96,11 @@ function checkIfWon() {
     dom.calculator.innerHTML = `
       <h1 class="gameOver__text">You Won!!</h1>
       <button class="btn gameOver__btn">Play Again</button>
-    `
-    const playAgainBtn = getDomElement('.gameOver__btn');
-    playAgainBtn.addEventListener('click', () => {
-      window.location.reload()
-    })
+    `;
+    const playAgainBtn = getDomElement(".gameOver__btn");
+    playAgainBtn.addEventListener("click", () => {
+      window.location.reload();
+    });
   }
 }
 
@@ -124,9 +111,9 @@ function showGameOver(message) {
     <button class="btn gameOver__btn">Play Again</button>
   `;
 
-  const playAgainBtn = getDomElement('.gameOver__btn');
+  const playAgainBtn = getDomElement(".gameOver__btn");
 
-  playAgainBtn.addEventListener('click', () => {
+  playAgainBtn.addEventListener("click", () => {
     window.location.reload();
   });
 }

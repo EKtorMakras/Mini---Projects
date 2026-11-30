@@ -1,0 +1,41 @@
+@use "../../Abstracts/abstracts" as *;
+
+.animatedText1 {
+  &__bg {
+    @include flex;
+    background: linear-gradient(to right bottom, rgb(12, 226, 112), rgb(95, 171, 142));
+    height: 100%;
+    padding-block: 10rem;
+  }
+
+  &__text {
+    font-size: 12rem;
+    letter-spacing: 15px;
+    line-height: 1.2;
+    text-align: center;
+    color: #fff;
+    font-weight: bold;
+    text-shadow:
+      0 1px 0 #efefef,
+      0 2px 0 #efefef,
+      0 3px 0 #efefef,
+      0 4px 0 #efefef,
+      0 30px 5px rgba(0, 0, 0, 0.1);
+
+    animation: float 3s linear infinite;
+    animation-direction: alternate;
+  }
+
+  @keyframes float {
+    from {
+      transform: rotate(5deg);
+    }
+
+    to {
+      transform: rotate(-5deg);
+    }
+  }
+}
+
+.animatedText1 {
+}

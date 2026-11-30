@@ -1,0 +1,73 @@
+@use "abstracts" as *;
+
+.header {
+  height: 100vh;
+  position: relative;
+  display: grid;
+  place-items: center;
+
+  &::after {
+    @include pseudo;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4));
+    z-index: -1;
+  }
+
+  &__video {
+    height: 100vh;
+    width: 100vw;
+    position: absolute;
+    top: 0;
+    left: 0;
+    object-fit: cover;
+    z-index: -2;
+    filter: brightness(40%);
+  }
+
+  &__title {
+    color: rgb(255, 230, 220);
+    margin: 0;
+    z-index: 2;
+    font-size: 4rem;
+  }
+
+  &__btn {
+    padding: 0.8rem 1.2rem;
+  }
+
+  &__icon {
+    font-size: 1.6rem;
+  }
+}
+
+.preloader {
+  position: fixed;
+  inset: 0;
+  background-color: #fff;
+  display: grid;
+  place-items: center;
+  z-index: 3;
+  transition: 0.3s linear;
+}
+
+// -------------------------------------------- Comments --------------------------------------------------- //
+
+//* ***************************************   Comment  *************************************** //
+//* ***************************************  End Of Comment  *************************************** //
+
+//& ********************************  Comment  ******************************** //
+//& ********************************  End Of Comment  ******************************** //
+
+//$ *******************  Comment  ******************* $//
+//$ *******************  End Of Comment  ******************* $//
+
+//% ***************  Comment  *************** //
+//% ***************  End Of Comment  *************** //
+
+//@ ************  Comment  ************ //
+//@ ************  End Of Comment  ************ //
+
+//# ********  Comment  ******** //
+//# ********  End Of Comment  ******** //
+
+//^ *****  Comment  ***** //
+//^ *****  End Of Comment  ***** //

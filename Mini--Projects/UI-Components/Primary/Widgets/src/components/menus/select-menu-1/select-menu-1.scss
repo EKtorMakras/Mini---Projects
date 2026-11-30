@@ -1,0 +1,78 @@
+@use "@/sass/Abstracts/abstracts" as *;
+
+.selectMenu1 {
+  $clr-border: rgb(199, 199, 199);
+  $clr-hover: rgb(213, 213, 213);
+  $clr-text: #555;
+  $radius: 0.6rem;
+
+  &__menu {
+    position: relative;
+    width: min(26rem, 100%);
+  }
+
+  &__btn {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.2rem 1.6rem;
+    border: 1px solid $clr-border;
+    border-radius: $radius;
+    background-color: #fff;
+    color: $clr-text;
+    font: inherit;
+    cursor: pointer;
+
+    &:focus-visible {
+      outline: 2px solid $clr-text;
+      outline-offset: 2px;
+    }
+  }
+
+  // A chevron that flips while the list is open.
+  &__icon {
+    width: 0.8rem;
+    height: 0.8rem;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    transform: rotate(45deg);
+    transition: transform 0.3s ease;
+  }
+
+  &__btn[aria-expanded="true"] &__icon {
+    transform: rotate(-135deg);
+  }
+
+  &__list {
+    position: absolute;
+    z-index: 1;
+    inset: calc(100% + 0.6rem) 0 auto;
+    margin: 0;
+    padding: 0.6rem 0;
+    list-style: none;
+    border: 1px solid $clr-border;
+    border-radius: $radius;
+    background-color: #fff;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+
+    &:focus-visible {
+      outline: none;
+    }
+  }
+
+  &__item {
+    padding: 0.8rem 1.6rem;
+    color: $clr-text;
+    cursor: pointer;
+
+    &:hover,
+    &.is-active {
+      background-color: $clr-hover;
+    }
+
+    &[aria-selected="true"] {
+      font-weight: 700;
+    }
+  }
+}

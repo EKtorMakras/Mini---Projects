@@ -1,0 +1,53 @@
+@use "@/sass/Abstracts/abstracts" as *;
+
+//$ --------------- menu3 --------------- $//
+
+.menu3 {
+  &__list {
+    background-color: var(--clr-grey-light-9);
+  }
+
+  &__link {
+    z-index: 1;
+    transition: all 0.4s ease-in-out;
+
+    span {
+      position: absolute;
+      width: 25%;
+      height: 100%;
+      background-color: #262626;
+      z-index: -1;
+      left: 0;
+      top: 0;
+      transform: scaleY(0);
+      transition: $transition;
+      transform-origin: top;
+
+      &:nth-child(2) {
+        left: 25%;
+        transition-delay: 0.15s;
+      }
+
+      &:nth-child(3) {
+        left: 50%;
+        transition-delay: 0.3s;
+      }
+
+      &:nth-child(4) {
+        left: 75%;
+        transition-delay: 0.45s;
+      }
+    }
+
+    &:hover span {
+      transform: scaleY(1);
+    }
+
+    &:hover {
+      color: var(--clr-grey-light-9);
+      transition-delay: 0.15s;
+    }
+  }
+}
+
+//$ --------------- End Of menu3 --------------- $//

@@ -1,293 +1,289 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <meta
+      http-equiv="X-UA-Compatible"
+      content="ie=edge"
+    />
     <title>Navigation Menus</title>
 
     <!-- Normalize -->
-    <link rel="stylesheet" href="https://necolas.github.io/normalize.css/8.0.0/normalize.css">
+    <link
+      rel="stylesheet"
+      href="https://necolas.github.io/normalize.css/8.0.0/normalize.css"
+    />
 
     <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css?family=IBM+Plex+Serif" rel="stylesheet">
+    <link
+      href="https://fonts.googleapis.com/css?family=IBM+Plex+Serif"
+      rel="stylesheet"
+    />
 
     <!-- Fontawesome -->
-    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.5.0/css/all.css"
-        integrity="sha384-B4dIYHKNBt8Bc12p+WXckhzcICo0wtJAoU8YZTY5qE0Id1GSseTk6S+L3BlXeVIU" crossorigin="anonymous">
+    <link
+      rel="stylesheet"
+      href="https://use.fontawesome.com/releases/v5.5.0/css/all.css"
+      integrity="sha384-B4dIYHKNBt8Bc12p+WXckhzcICo0wtJAoU8YZTY5qE0Id1GSseTk6S+L3BlXeVIU"
+      crossorigin="anonymous"
+    />
 
     <!-- Css -->
-    <link rel="stylesheet" href="css/style.css">
-</head>
+    <link
+      rel="stylesheet"
+      href="./css/style.css"
+    />
+  </head>
 
-
-<body>
-
+  <body>
     <div class="container">
+      <!--* -------- Simple Menu --------  *-->
 
+      <h1>Simple Menu</h1>
 
-        <!--* -------- Simple Menu --------  *-->
+      <nav class="simple">
+        <ul>
+          <li>
+            <a href="#">Home</a>
+          </li>
 
-        <h1>Simple Menu</h1>
+          <li>
+            <a href="#">About Us</a>
+          </li>
 
-        <nav class="simple">
+          <li>
+            <a href="#">Services</a>
+          </li>
 
+          <li>
+            <a href="#">Contact</a>
+          </li>
+
+          <li>
+            <a href="#">Online Store</a>
+          </li>
+
+          <li>
+            <a href="#">Assistance</a>
+          </li>
+        </ul>
+      </nav>
+
+      <!--* -------- End Of Simple Menu --------  *-->
+
+      <!--* -------- Icons Menu --------  *-->
+
+      <h2>With icons</h2>
+
+      <nav class="simple-icons">
+        <ul>
+          <li>
+            <a href="#">
+              <div class="icon"><i class="fas fa-home"></i></div>
+              <div class="text">
+                Home
+                <span class="text-small">Learn About us</span>
+              </div>
+            </a>
+          </li>
+
+          <li>
+            <a href="#">
+              <div class="icon"><i class="fas fa-envelope"></i></div>
+              <div class="text">
+                Contact
+                <span class="text-small">Drop us a line</span>
+              </div>
+            </a>
+          </li>
+
+          <li>
+            <a href="#">
+              <div class="icon"><i class="fas fa-dollar-sign"></i></div>
+              <div class="text">
+                Store
+                <span class="text-small">Buy our products</span>
+              </div>
+            </a>
+          </li>
+
+          <li>
+            <a href="#">
+              <div class="icon"><i class="fas fa-question-circle"></i></div>
+              <div class="text">
+                Assistance
+                <span class="text-small">Need Help?</span>
+              </div>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <!--* -------- End Of Icons Menu --------  *-->
+
+      <!--* -------- Dropdown Menu --------  *-->
+
+      <h2>Dropdown Menu</h2>
+
+      <nav class="dropdown">
+        <ul>
+          <li>
+            <a href="#">Home</a>
+          </li>
+
+          <li>
+            <a href="#">About Us</a>
             <ul>
-
-                <li>
-                    <a href="#">Home</a>
-                </li>
-
-                <li>
-                    <a href="#">About Us</a>
-                </li>
-
-                <li>
-                    <a href="#">Services</a>
-                </li>
-
-                <li>
-                    <a href="#">Contact</a>
-                </li>
-
-                <li>
-                    <a href="#">Online Store</a>
-                </li>
-
-                <li>
-                    <a href="#">Assistance</a>
-                </li>
-
+              <li><a href="#">Mission</a></li>
+              <li><a href="#">Vision</a></li>
+              <li><a href="#">Values</a></li>
             </ul>
+          </li>
 
-        </nav>
-
-        <!--* -------- End Of Simple Menu --------  *-->
-
-
-
-
-        <!--* -------- Icons Menu --------  *-->
-
-        <h2>With icons</h2>
-
-        <nav class="simple-icons">
-
+          <li>
+            <a href="#">Online Store</a>
             <ul>
-
-                <li>
-                    <a href="#">
-                        <div class="icon"><i class="fas fa-home"></i></div>
-                        <div class="text">
-                            Home
-                            <span class="text-small">Learn About us</span>
-                        </div>
-                    </a>
-                </li>
-
-                <li>
-                    <a href="#">
-                        <div class="icon"><i class="fas fa-envelope"></i></div>
-                        <div class="text">
-                            Contact
-                            <span class="text-small">Drop us a line</span>
-                        </div>
-                    </a>
-                </li>
-
-                <li>
-                    <a href="#">
-                        <div class="icon"><i class="fas fa-dollar-sign"></i></div>
-                        <div class="text">
-                            Store
-                            <span class="text-small">Buy our products</span>
-                        </div>
-                    </a>
-                </li>
-
-                <li>
-                    <a href="#">
-                        <div class="icon"><i class="fas fa-question-circle"></i></div>
-                        <div class="text">
-                            Assistance
-                            <span class="text-small">Need Help?</span>
-                        </div>
-                    </a>
-                </li>
-
+              <li><a href="#">Product 1</a></li>
+              <li><a href="#">Product 2</a></li>
+              <li><a href="#">Product 3</a></li>
             </ul>
+          </li>
 
-        </nav>
+          <li>
+            <a href="#">Assistance</a>
+          </li>
+        </ul>
+      </nav>
 
-        <!--* -------- End Of Icons Menu --------  *-->
+      <!--* -------- End Of Dropdown Menu --------  *-->
 
+      <!--* -------- Social --------  *-->
 
+      <h2>Social Menu</h2>
 
+      <nav class="social">
+        <ul>
+          <li>
+            <a
+              href="http://facebook.com"
+              class="facebook"
+              target="_blank"
+            >
+              <span> Facebook</span>
+            </a>
+          </li>
 
-        <!--* -------- Dropdown Menu --------  *-->
+          <li>
+            <a
+              href="http://twitter.com"
+              class="twitter"
+              target="_blank"
+            >
+              <span> Twitter</span>
+            </a>
+          </li>
 
-        <h2>Dropdown Menu</h2>
+          <li>
+            <a
+              href="http://youtube.com"
+              class="youtube"
+              target="_blank"
+            >
+              <span> YouTube</span>
+            </a>
+          </li>
 
+          <li>
+            <a
+              href="http://instagram.com"
+              class="instagram"
+              target="_blank"
+            >
+              <span> Instagram</span>
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="http://pinterest.com"
+              class="pinterest"
+              target="_blank"
+            >
+              <span> Pinterest</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <!--* -------- End Of Social --------  *-->
+
+      <!--* -------- Dropdown With Social Menu --------  *-->
+
+      <h2>Dropdown Menu With Social</h2>
+
+      <div class="dropdown-icons-container">
+        <!-- Nav-Dropdown -->
         <nav class="dropdown">
+          <ul>
+            <li>
+              <a href="#">Home</a>
+            </li>
 
-            <ul>
+            <li>
+              <a href="#">About Us</a>
+              <ul>
+                <li><a href="#">Mission</a></li>
+                <li><a href="#">Vision</a></li>
+                <li><a href="#">Values</a></li>
+              </ul>
+            </li>
 
-                <li>
-                    <a href="#">Home</a>
-                </li>
+            <li>
+              <a href="#">Online Store</a>
+              <ul>
+                <li><a href="#">Product 1</a></li>
+                <li><a href="#">Product 2</a></li>
+                <li><a href="#">Product 3</a></li>
+              </ul>
+            </li>
 
-                <li><a href="#">About Us</a>
-                    <ul>
-                        <li><a href="#">Mission</a></li>
-                        <li><a href="#">Vision</a></li>
-                        <li><a href="#">Values</a></li>
-                    </ul>
-                </li>
-
-                <li>
-                    <a href="#">Online Store</a>
-                    <ul>
-                        <li><a href="#">Product 1</a></li>
-                        <li><a href="#">Product 2</a></li>
-                        <li><a href="#">Product 3</a></li>
-                    </ul>
-                </li>
-
-                <li>
-                    <a href="#">Assistance</a>
-                </li>
-
-            </ul>
-
+            <li>
+              <a href="#">Assistance</a>
+            </li>
+          </ul>
         </nav>
 
-        <!--* -------- End Of Dropdown Menu --------  *-->
-
-
-
-
-        <!--* -------- Social --------  *-->
-
-        <h2>Social Menu</h2>
-
+        <!-- Nav-Social -->
         <nav class="social">
+          <ul>
+            <li>
+              <a href="http://facebook.com"><span> Facebook</span></a>
+            </li>
 
-            <ul>
+            <li>
+              <a href="http://twitter.com"><span> Twitter</span></a>
+            </li>
 
-                <li>
-                    <a href="http://facebook.com" class="facebook" target="_blank">
-                        <span> Facebook</span>
-                    </a>
-                </li>
+            <li>
+              <a href="http://youtube.com"><span> YouTube</span></a>
+            </li>
 
-                <li>
-                    <a href="http://twitter.com" class="twitter" target="_blank">
-                        <span> Twitter</span>
-                    </a>
-                </li>
+            <li>
+              <a href="http://instagram.com"><span> Instagram</span></a>
+            </li>
 
-                <li>
-                    <a href="http://youtube.com" class="youtube" target="_blank">
-                        <span> YouTube</span>
-                    </a>
-                </li>
-
-                <li>
-                    <a href="http://instagram.com" class="instagram" target="_blank">
-                        <span> Instagram</span>
-                    </a>
-                </li>
-
-                <li>
-                    <a href="http://pinterest.com" class="pinterest" target="_blank">
-                        <span> Pinterest</span>
-                    </a>
-                </li>
-
-            </ul>
-
+            <li>
+              <a href="http://pinterest.com"><span> Pinterest</span></a>
+            </li>
+          </ul>
         </nav>
+      </div>
 
-        <!--* -------- End Of Social --------  *-->
-
-
-
-
-        <!--* -------- Dropdown With Social Menu --------  *-->
-
-        <h2>Dropdown Menu With Social</h2>
-
-        <div class="dropdown-icons-container">
-
-
-            <!-- Nav-Dropdown -->
-            <nav class="dropdown">
-
-                <ul>
-
-                    <li>
-                        <a href="#">Home</a>
-                    </li>
-
-                    <li>
-                        <a href="#">About Us</a>
-                        <ul>
-                            <li><a href="#">Mission</a></li>
-                            <li><a href="#">Vision</a></li>
-                            <li><a href="#">Values</a></li>
-                        </ul>
-                    </li>
-
-                    <li><a href="#">Online Store</a>
-                        <ul>
-                            <li><a href="#">Product 1</a></li>
-                            <li><a href="#">Product 2</a></li>
-                            <li><a href="#">Product 3</a></li>
-                        </ul>
-                    </li>
-
-                    <li>
-                        <a href="#">Assistance</a>
-                    </li>
-
-                </ul>
-            </nav>
-
-            <!-- Nav-Social -->
-            <nav class="social">
-                <ul>
-                    <li>
-                        <a href="http://facebook.com"><span> Facebook</span></a>
-                    </li>
-
-                    <li>
-                        <a href="http://twitter.com"><span> Twitter</span></a>
-                    </li>
-
-                    <li>
-                        <a href="http://youtube.com"><span> YouTube</span></a>
-                    </li>
-
-                    <li>
-                        <a href="http://instagram.com"><span> Instagram</span></a>
-                    </li>
-
-                    <li>
-                        <a href="http://pinterest.com"><span> Pinterest</span></a>
-                    </li>
-
-                </ul>
-            </nav>
-
-            </nav>
-
-        </div>
-
-        <!--* -------- End Of Dropdown With Social Menu --------  *-->
-
+      <!--* -------- End Of Dropdown With Social Menu --------  *-->
     </div>
-
-</body>
-
+  </body>
 </html>
